@@ -30,7 +30,7 @@ WORKDIR /app
 
 COPY requirements.runtime.txt .
 RUN --mount=type=cache,target=/root/.cache/pip \
-    python -m pip install --only-binary=:all: -r requirements.runtime.txt \
+    python -m pip install --timeout 120 --retries 5 --only-binary=:all: -r requirements.runtime.txt \
     && python -m pip check
 
 COPY signbridge/ signbridge/
