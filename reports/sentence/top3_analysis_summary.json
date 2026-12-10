@@ -1,0 +1,8 @@
+{
+    "test_videos": 8,
+    "top1_correct": 6,
+    "top1_accuracy": 0.75,
+    "actual_class_in_top3": 8,
+    "top3_recall": 1.0,
+    "note": "Filtered to the eight model classes, one test video per class. This is diagnostic analysis on the same held-out test set used for the 75% result; it is not a new independent evaluation."
+}

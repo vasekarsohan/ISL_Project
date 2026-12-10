@@ -1,0 +1,8 @@
+
+-r requirements.runtime.txt
+
+# Full training, analysis, and legacy-model environment.
+tensorflow==2.15.1
+pandas==2.2.2
+seaborn==0.13.2
+tqdm==4.66.5

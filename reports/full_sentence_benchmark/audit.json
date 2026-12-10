@@ -1,0 +1,20 @@
+{
+  "raw_clips": 687,
+  "raw_folders": 101,
+  "previously_mapped_clips": 487,
+  "included_newly_mapped_clips": 198,
+  "gloss_classes": 97,
+  "splits": {
+    "train": 481,
+    "test": 97,
+    "validation": 97
+  },
+  "inventory_status": {
+    "usable": 675,
+    "duplicate_label_conflict": 8,
+    "insufficient_unique_clips": 2,
+    "label_review": 1,
+    "duplicate_recording": 1
+  },
+  "evaluation_unit": "clip; the corpus lacks verified signer IDs for this benchmark"
+}

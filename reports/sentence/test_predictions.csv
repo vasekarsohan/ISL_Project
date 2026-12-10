@@ -1,0 +1,9 @@
+landmark_path,actual_gloss,predicted_gloss,confidence,correct
+data/sentences/landmarks/sentence_0085_sleep.npy,GO SLEEP,GO SLEEP,0.2732487070854651,True
+data/sentences/landmarks/sentence_0249_enjoyed.npy,I ENJOYED A LOT,I ENJOYED A LOT,0.2556697559422053,True
+data/sentences/landmarks/sentence_0016_cannot_help.npy,I HELP YOU,I HELP YOU,0.22601374710704702,True
+data/sentences/landmarks/sentence_0259_MVI_6814.npy,I LIKE YOU I LOVE YOU,I LIKE YOU I LOVE YOU,0.6131621414323511,True
+data/sentences/landmarks/sentence_0330_serve_5.npy,SERVE FOOD,SERVE FOOD,0.2167233546880972,True
+data/sentences/landmarks/sentence_0343_softly_1.npy,SPEAK SOFTLY,WHAT YOU DO,0.3703735293201251,False
+data/sentences/landmarks/sentence_0390_what_are_you_doing_3.npy,WHAT YOU DO,WHAT YOU DO,0.4612516210342937,True
+data/sentences/landmarks/sentence_0459_bad_3.npy,YOU BAD,WHAT YOU DO,0.4969426177191644,False

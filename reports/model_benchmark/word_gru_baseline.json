@@ -1,0 +1,9 @@
+{
+  "held_out_gru_refit": {
+    "accuracy": 0.6573033707865169,
+    "macro_f1": 0.6556718791412669,
+    "correct": 117,
+    "clips": 178
+  },
+  "epochs": 80
+}

@@ -1,0 +1,17 @@
+label,video_path,candidate_prediction,baseline_prediction
+GO SLEEP,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (2).MP4,I ENJOYED A LOT,SERVE FOOD
+GO SLEEP,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (5).MP4,SERVE FOOD,GO SLEEP
+I ENJOYED A LOT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (4).MP4,SERVE FOOD,I HELP YOU
+I LIKE YOU I LOVE YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6682.MP4,I LIKE YOU I LOVE YOU,I LIKE YOU I LOVE YOU
+I LIKE YOU I LOVE YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6207.MP4,I ENJOYED A LOT,I HELP YOU
+SERVE FOOD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve food.MP4,SERVE FOOD,SERVE FOOD
+SPEAK SOFTLY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (5).MP4,WHAT YOU DO,YOU BAD
+SPEAK SOFTLY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly.MP4,SPEAK SOFTLY,YOU BAD
+WHAT YOU DO,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (1).MP4,SERVE FOOD,YOU BAD
+YOU BAD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad.MP4,YOU BAD,YOU BAD
+I ENJOYED A LOT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (3).MP4,I ENJOYED A LOT,GO SLEEP
+I HELP YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (3).MP4,I HELP YOU,WHAT YOU DO
+WHAT YOU DO,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (1).MP4,WHAT YOU DO,WHAT YOU DO
+I HELP YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/cannot help.MP4,I HELP YOU,SERVE FOOD
+SERVE FOOD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (5).MP4,SERVE FOOD,SERVE FOOD
+YOU BAD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (3).MP4,YOU BAD,WHAT YOU DO

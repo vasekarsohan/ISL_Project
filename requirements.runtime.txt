@@ -1,0 +1,13 @@
+# The deployed v2 classifiers use scikit-learn. Keep training tools in requirements.txt.
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.21
+jax==0.4.34
+jaxlib==0.4.34
+scikit-learn==1.5.1
+matplotlib==3.9.2
+fastapi==0.166.0
+uvicorn==0.56.0
+joblib==1.4.2
+Pillow==10.4.0
+SpeechRecognition==3.18.0

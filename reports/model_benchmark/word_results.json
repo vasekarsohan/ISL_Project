@@ -1,0 +1,37 @@
+{
+  "selected_on_development_cv": "motion_trees",
+  "features": "motion",
+  "cv_folds": 3,
+  "development_cv": [
+    {
+      "name": "motion_trees",
+      "mean_accuracy": 0.5881542699724518,
+      "std_accuracy": 0.0203372218460515,
+      "mean_macro_f1": 0.5757815869160406
+    },
+    {
+      "name": "motion_svm",
+      "mean_accuracy": 0.46831955922865015,
+      "std_accuracy": 0.03543989071699338,
+      "mean_macro_f1": 0.46797368346248763
+    },
+    {
+      "name": "combined_svm",
+      "mean_accuracy": 0.45454545454545453,
+      "std_accuracy": 0.033229581492602786,
+      "mean_macro_f1": 0.4512287137463295
+    },
+    {
+      "name": "temporal_svm",
+      "mean_accuracy": 0.3677685950413223,
+      "std_accuracy": 0.03711348095126028,
+      "mean_macro_f1": 0.3627572418688865
+    }
+  ],
+  "held_out_candidate": {
+    "accuracy": 0.6741573033707865,
+    "macro_f1": 0.6779809759401596,
+    "correct": 120,
+    "clips": 178
+  }
+}

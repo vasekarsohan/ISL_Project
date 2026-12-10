@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #111827; font: 14px 'Segoe UI', sans-serif; }
+    .stage { overflow: hidden; border: 1px solid #e0e2ee; border-radius: 11px; background: #f6f6fe radial-gradient(#dbdef0 1px, transparent 1px) center / 14px 14px; }
+    canvas { display: block; width: 100%; height: 216px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px; background: #fff; }
+    button { min-height: 36px; padding: 0 11px; border: 1px solid #d9dbea; border-radius: 7px; background: #fff; color: #111827; font: inherit; cursor: pointer; }
+    #play { min-width: 65px; background: #4f46e5; border-color: #4f46e5; color: #fff; }
+    input[type=range] { flex: 1 1 68px; min-width: 64px; accent-color: #4f46e5; }
+    output { min-width: 48px; color: #3730a3; text-align: center; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <canvas id="signer" role="img" aria-label="Animated signing figure showing upper-body and hand landmarks"></canvas>
+    <div class="controls">
+      <button id="play" type="button">Play</button>
+      <button id="restart" type="button">Restart</button>
+      <input id="frame" type="range" min="0" value="0" aria-label="Animation position">
+      <output id="gloss" aria-live="polite"></output>
+    </div>
+  </div>
+  <script id="motion" type="application/json">__SIGN_ANIMATION__</script>
+  <script>
+    const animation = JSON.parse(document.querySelector('#motion').textContent);
+    const canvas = document.querySelector('#signer');
+    const context = canvas.getContext('2d');
+    const play = document.querySelector('#play');
+    const slider = document.querySelector('#frame');
+    const gloss = document.querySelector('#gloss');
+    const fingers = [[0,1,2,3,4], [0,5,6,7,8], [0,9,10,11,12], [0,13,14,15,16], [0,17,18,19,20], [5,9,13,17]];
+    const torso = [[1,2,8,7,1], [1,3,5], [2,4,6]];
+    const lastFrame = animation.frames.length - 1;
+    slider.max = lastFrame;
+    let position = 0;
+    let startedAt = null;
+    let request = 0;
+
+    function line(points, indices, color, width) {
+      context.strokeStyle = color;
+      context.lineWidth = width;
+      context.beginPath();
+      let previous = false;
+      for (const index of indices) {
+        const point = points[index];
+        if (point) {
+          if (previous) context.lineTo(...point);
+          else context.moveTo(...point);
+        }
+        previous = Boolean(point);
+      }
+      context.stroke();
+    }
+
+    function draw(index) {
+      const {width, height} = canvas.getBoundingClientRect();
+      const ratio = window.devicePixelRatio || 1;
+      const pixelWidth = Math.round(width * ratio);
+      const pixelHeight = Math.round(height * ratio);
+      if (canvas.width !== pixelWidth || canvas.height !== pixelHeight) {
+        canvas.width = pixelWidth;
+        canvas.height = pixelHeight;
+      }
+      context.setTransform(ratio, 0, 0, ratio, 0, 0);
+      context.clearRect(0, 0, width, height);
+      context.lineCap = 'round';
+      context.lineJoin = 'round';
+      const unit = Math.min(width * 0.27, height * 0.34);
+      const points = animation.frames[index].map(([x,y]) => x === null || y === null ? null : [width/2 + x*unit, height*0.43 + y*unit]);
+      const face = points.slice(51);
+      for (const path of torso) line(points, path, '#646f8d', 5);
+      if (points[0]) {
+        const [x, y] = points[0];
+        context.fillStyle = '#e2e1f6';
+        context.beginPath();
+        context.ellipse(x, y - unit * 0.03, unit * 0.21, unit * 0.27, 0, 0, 2 * Math.PI);
+        context.fill();
+      }
+      for (const path of animation.face_paths) line(face, path, '#433d73', 1.5);
+      for (const [offset, wrist, color] of [[9, 5, '#167966'], [30, 6, '#4a46c3']]) {
+        const hand = points.slice(offset, offset + 21);
+        line([points[wrist], hand[0]], [0, 1], color, 3.1);
+        for (const path of fingers) line(hand, path, color, 2.5);
+        context.fillStyle = color;
+        for (const tip of [4, 8, 12, 16, 20]) {
+          if (!hand[tip]) continue;
+          context.beginPath();
+          context.arc(...hand[tip], 2.1, 0, 2 * Math.PI);
+          context.fill();
+        }
+      }
+      slider.value = index;
+      if (gloss.textContent !== animation.labels[index]) gloss.textContent = animation.labels[index];
+    }
+
+    function stop() {
+      cancelAnimationFrame(request);
+      request = 0;
+      play.textContent = 'Play';
+    }
+
+    function tick(now) {
+      if (startedAt === null) startedAt = now - position * 1000 / animation.fps;
+      position = Math.min(lastFrame, Math.floor((now - startedAt) * animation.fps / 1000));
+      draw(position);
+      if (position === lastFrame) stop();
+      else request = requestAnimationFrame(tick);
+    }
+
+    play.addEventListener('click', () => {
+      if (request) { stop(); return; }
+      if (position === lastFrame) position = 0;
+      startedAt = null;
+      play.textContent = 'Pause';
+      request = requestAnimationFrame(tick);
+    });
+    document.querySelector('#restart').addEventListener('click', () => {
+      stop(); position = 0; draw(position);
+    });
+    slider.addEventListener('input', () => {
+      stop(); position = Number(slider.value); draw(position);
+    });
+    new ResizeObserver(() => draw(position)).observe(canvas);
+    draw(position);
+  </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+    "feature_method": "Temporal_Segments",
+    "feature_count": 1548,
+    "classifier": "RandomForestClassifier",
+    "classifier_parameters": {
+        "n_estimators": 300,
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced",
+        "random_state": 42
+    },
+    "training_videos_before_refit": 36,
+    "validation_videos_added_for_final_fit": 8,
+    "final_fit_videos": 44,
+    "held_out_test_videos": 8,
+    "classes": [
+        "WHAT YOU DO",
+        "SERVE FOOD",
+        "I LIKE YOU I LOVE YOU",
+        "SPEAK SOFTLY",
+        "GO SLEEP",
+        "YOU BAD",
+        "I HELP YOU",
+        "I ENJOYED A LOT"
+    ],
+    "cross_validation": {
+        "mean_train_accuracy": 1.0,
+        "mean_cv_accuracy": 0.6666666666666667,
+        "std_cv_accuracy": 0.1756820922315766,
+        "mean_cv_balanced_accuracy": 0.625,
+        "mean_cv_macro_f1": 0.5510416666666667,
+        "std_cv_macro_f1": 0.21510605830483817
+    },
+    "test_metrics": {
+        "test_videos": 8,
+        "test_accuracy": 0.75,
+        "test_balanced_accuracy": 0.75,
+        "test_macro_f1": 0.6875,
+        "mean_max_probability": 0.36417318429109363,
+        "correct_predictions": 6
+    },
+    "model_path": "models/sentence/sentence_temporal_segments_rf.joblib"
+}

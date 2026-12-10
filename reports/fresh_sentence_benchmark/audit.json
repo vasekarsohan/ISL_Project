@@ -1,0 +1,24 @@
+{
+  "source_clips": 675,
+  "reused_from_fresh_run": 0,
+  "fresh_extraction_status": {
+    "extracted": 675
+  },
+  "previous_split": {
+    "train": 481,
+    "test": 97,
+    "validation": 97
+  },
+  "fresh_split": {
+    "train": 481,
+    "test": 97,
+    "validation": 97
+  },
+  "same_clips_as_previous": true,
+  "identical_landmark_arrays": 198,
+  "comparable_landmark_arrays": 675,
+  "clips_with_more_hand_frames": 0,
+  "clips_with_fewer_hand_frames": 0,
+  "mean_frames_with_hands_previous": 12.471111111111112,
+  "mean_frames_with_hands_fresh": 12.471111111111112
+}

@@ -1,0 +1,905 @@
+array_index,label,video_path,old_split,duplicate_group,split
+0,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/0403(77).mp4,development,0,train
+1,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/0403(78).mp4,development,1,train
+3,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/Bird -1.mp4,development,3,train
+4,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/Bird -2.mp4,development,4,validation
+5,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/Bird -3.mp4,development,5,train
+6,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/Bird1.mp4,development,6,train
+7,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/Bird2.mp4,test,7,test
+9,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/krishnarajbird.mp4,development,9,train
+10,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/krishnarajbird_2.mp4,development,10,train
+11,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/krishnarajbird_3.mp4,development,11,validation
+12,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/manideepbird-1.mp4,development,12,validation
+13,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/manideepbird-2.mp4,test,13,test
+14,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/manideepbird-3.mp4,test,14,train
+15,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/NachikethBird1.mp4,test,15,train
+16,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/NachikethBird2.mp4,development,16,train
+17,1.bird,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/NachikethBird3.mp4,development,17,test
+18,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/0403(21).mp4,test,18,validation
+19,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/0403(22).mp4,development,19,train
+20,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/0403(23).mp4,development,20,train
+21,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/krishnarajyouareperfect.mp4,development,21,train
+22,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/krishnarajyouareperfect_1.mp4,development,22,validation
+23,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/krishnarajyouareperfect_2.mp4,development,23,test
+24,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/manideepyouareperfect-1.mp4,test,24,train
+25,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/manideepyouareperfect-2.mp4,development,25,train
+26,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/manideepyouareperfect-3.mp4,development,26,validation
+27,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/NachikethYouArePerfect1.mp4,development,27,train
+28,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/NachikethYouArePerfect2.mp4,development,28,train
+29,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/NachikethYouArePerfect3.mp4,development,29,train
+30,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You are perfect -1.mp4,test,30,train
+31,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You are perfect -2.mp4,development,31,test
+33,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You are perfect 1.mp4,development,33,test
+34,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You are perfect 2.mp4,development,34,train
+35,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You are perfect 3.mp4,development,35,train
+36,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You Are Perfect_1.mp4,development,36,train
+37,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You Are Perfect_2.mp4,development,37,train
+38,10.youareperfect,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/You Are Perfect_3.mp4,development,38,test
+39,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/0403(24).mp4,development,39,train
+40,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/0403(25).mp4,development,40,test
+41,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/0403(26).mp4,development,41,train
+42,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/krishnarajmonsoon.mp4,development,42,train
+43,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/krishnarajmonsoon_1.mp4,development,43,train
+44,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/krishnarajmonsoon_2.mp4,development,44,test
+45,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/manideepmonsoon-1.mp4,test,45,train
+46,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/manideepmonsoon-2.mp4,development,46,train
+47,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/manideepmonsoon-3.mp4,test,47,test
+48,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon -1.mp4,development,48,train
+49,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon -2.mp4,development,49,validation
+50,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon -3.mp4,development,50,test
+51,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon 1.mp4,development,51,validation
+52,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon 2.mp4,development,52,train
+53,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon 3.mp4,development,53,train
+54,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon_1.mp4,development,54,train
+55,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon_2.mp4,development,55,train
+56,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/Monsoon_3.mp4,development,56,train
+57,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/NachikethMonsoon1.mp4,development,57,train
+58,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/NachikethMonsoon2.mp4,test,58,validation
+59,11.monsoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/NachikethMonsoon3.mp4,test,59,train
+60,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/0403(83).mp4,test,60,train
+61,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/0403(84).mp4,development,61,train
+62,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/0403(85).mp4,test,62,train
+63,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/Afternoon -1.mp4,development,63,test
+64,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/Afternoon -2.mp4,development,64,test
+66,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/Afternoon 1.mp4,development,66,train
+68,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/Afternoon 3.mp4,development,68,train
+69,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/Afternoon_1.mp4,development,69,train
+70,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/Afternoon_2.mp4,development,70,train
+71,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/Afternoon_3.mp4,development,71,validation
+72,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/manideepafternoon-1.mp4,development,72,train
+73,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/manideepafternoon-2.mp4,test,73,validation
+74,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/manideepafternoon-3.mp4,test,74,test
+75,12.afternoon,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/NachikethAfternoon1.mov,development,75,train
+78,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/0403(27).mp4,development,78,train
+79,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/0403(28).mp4,development,79,train
+80,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/0403(29).mp4,development,80,test
+81,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry -1.mp4,development,81,train
+82,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry -2.mp4,development,82,test
+84,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry 1.mp4,test,84,train
+85,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry 2.mp4,development,85,validation
+86,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry 3.mp4,development,86,train
+87,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry_1.mp4,development,87,validation
+88,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry_2.mp4,test,88,validation
+89,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/Angry_3.mp4,development,89,train
+90,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/krishnarajangry1.mp4,test,90,test
+91,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/krishnarajangry2.mp4,development,91,train
+93,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/manideepangry-1.mp4,development,93,train
+94,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/manideepangry-2.mp4,development,94,train
+95,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/manideepangry-3.mp4,development,95,train
+96,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/NachikethAngry1.mov,development,96,test
+97,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/NachikethAngry2.mov,development,97,train
+98,13.angry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry/NachikethAngry3.mov,development,98,train
+99,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/0403(30).mp4,test,99,test
+100,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/0403(31).mp4,development,100,test
+102,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/Bad -1.mp4,development,102,train
+103,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/Bad -2.mp4,development,103,train
+105,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/Bad1.mp4,test,105,validation
+108,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/Bad_1.mp4,development,108,train
+109,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/Bad_2.mp4,test,109,train
+110,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/Bad_3.mp4,development,110,train
+112,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/krishnarajbad2.mp4,development,112,test
+114,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/manideepbad-1.mp4,development,114,train
+115,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/manideepbad-2.mp4,development,115,validation
+116,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/manideepbad-3.mp4,development,116,train
+117,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/NachikethBad1.mov,test,117,train
+118,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/NachikethBad2.mov,development,118,train
+119,14.bad,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad/NachikethBad3.mov,development,119,train
+120,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/0403(33).mp4,development,120,train
+121,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/0403(34).mp4,development,121,train
+122,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/0403(35).mp4,development,122,test
+123,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy -1.mp4,development,123,train
+125,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy -3.mp4,development,125,test
+126,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy1.mp4,development,126,train
+127,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy2.mp4,development,127,train
+128,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy3.mp4,test,128,train
+129,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy_1.mp4,development,129,train
+130,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy_2.mp4,development,130,train
+131,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/Boy_3.mp4,development,131,test
+132,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/krishnarajboy1.mp4,development,132,train
+133,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/krishnarajboy2.mp4,development,133,train
+134,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/krishnarajboy3.mp4,development,134,validation
+138,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/NachikethBoy1.mov,test,138,validation
+140,15.boy,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/NachikethBoy3.mov,development,140,validation
+141,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/0403(36).mp4,test,141,train
+142,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/0403(37).mp4,test,142,train
+143,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/0403(38).mp4,development,143,train
+144,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Eat -1.mp4,development,144,test
+146,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Eat -3.mp4,development,146,validation
+147,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Eat_1.mp4,development,147,train
+148,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Eat_2.mp4,development,148,train
+149,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Eat_3.mp4,development,149,train
+150,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Food1.mp4,development,150,test
+151,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Food2.mp4,development,151,train
+152,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/Food3.mp4,development,152,train
+153,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/krishnarajeat1.mp4,development,153,train
+154,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/krishnarajeat2.mp4,development,154,validation
+155,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/krishnarajeat3.mp4,development,155,train
+156,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/manideepeat-1.mp4,development,156,train
+157,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/manideepeat-2.mp4,development,157,validation
+158,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/manideepeat-3.mp4,development,158,test
+159,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/NachikethEat1.mov,development,159,train
+160,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/NachikethEat2.mov,test,160,test
+161,16.eat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/NachikethEat3.mov,development,161,train
+162,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/0403(39).mp4,test,162,train
+163,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/0403(40).mp4,development,163,train
+164,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/0403(41).mp4,development,164,train
+165,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend -1.mp4,development,165,train
+167,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend -3.mp4,development,167,train
+168,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend1.mp4,development,168,validation
+169,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend2.mp4,development,169,validation
+170,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend3.mp4,development,170,test
+171,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend_1.mp4,development,171,test
+172,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend_2.mp4,test,172,train
+173,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/Friend_3.mp4,development,173,train
+174,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/KrishnarajFriend1.mp4,development,174,validation
+175,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/KrishnarajFriend2.mp4,development,175,test
+176,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/KrishnarajFriend3.mp4,development,176,train
+177,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/manideepfriend-1.mp4,test,177,train
+178,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/manideepfriend-2.mp4,development,178,train
+179,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/manideepfriend-3.mp4,development,179,train
+180,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/NachikethFriend1.mov,development,180,train
+181,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/NachikethFriend2.mov,test,181,train
+182,17.friend,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend/NachikethFriend3.mov,development,182,test
+183,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/0403(42).mp4,test,183,train
+184,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/0403(43).mp4,development,184,train
+185,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/0403(44).mp4,development,185,train
+186,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drink 1.mp4,development,186,train
+187,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drink 2.mp4,development,187,validation
+188,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drink3.mp4,development,188,train
+189,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drink_1.mp4,test,189,test
+190,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drink_2.mp4,test,190,validation
+191,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drink_3.mp4,test,191,train
+192,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drinking -1.mp4,development,192,train
+194,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drinking -3.mp4,development,194,validation
+195,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/krishnarajdrink1.mp4,development,195,train
+196,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/krishnarajdrink2.mp4,development,196,train
+197,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/krishnarajdrink3.mp4,development,197,train
+198,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/manideepdrinking-1.mp4,development,198,train
+199,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/manideepdrinking-2.mp4,development,199,test
+200,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/manideepdrinking-3.mp4,development,200,test
+201,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/NachikethDrinking1.mov,development,201,train
+202,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/NachikethDrinking2.mov,development,202,test
+203,18.drinking,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/NachikethDrinking3.mov,development,203,train
+204,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/0403(86).mp4,test,204,train
+205,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/0403(87).mp4,development,205,validation
+206,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/0403(88).mp4,development,206,train
+207,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl -1.mp4,development,207,validation
+208,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl -2.mp4,test,208,validation
+210,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl 1.mp4,development,210,test
+211,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl 2.mp4,development,211,test
+212,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl 3.mp4,development,212,test
+213,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl_1.mp4,development,213,train
+214,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl_2.mp4,development,214,train
+215,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/Girl_3.mp4,test,215,train
+216,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/KrishnarajGirl1.mp4,development,216,train
+217,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/KrishnarajGirl2.mp4,development,217,train
+218,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/KrishnarajGirl3.mp4,development,218,train
+219,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/manideep girl-1.mp4,test,219,test
+220,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/manideep girl-2.mp4,development,220,train
+221,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/manideep girl-3.mp4,development,221,train
+222,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/NachikethGirl1.mov,development,222,train
+223,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/NachikethGirl2.mov,development,223,train
+224,19.girl,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/NachikethGirl3.mov,development,224,train
+225,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/0403(80).mp4,development,225,train
+226,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/0403(81).mp4,development,226,train
+227,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/0403(82).mp4,development,227,train
+228,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/Black -1.mp4,test,228,test
+230,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/Black -3.mp4,test,230,train
+231,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/Black1.mp4,development,231,train
+232,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/Black2.mp4,test,232,train
+233,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/Black3.mp4,development,233,validation
+234,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/krishnarajblack.mp4,development,234,train
+235,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/krishnarajblack_1.mp4,development,235,test
+236,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/krishnarajblack_2.mp4,development,236,train
+237,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/manideepblack-1.mp4,development,237,test
+238,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/manideepblack-2.mp4,development,238,validation
+239,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/manideepblack-3.mp4,development,239,train
+240,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/NachikethBlack1.mp4,development,240,train
+241,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/NachikethBlack2.mp4,development,241,train
+242,2.black,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/NachikethBlack3.mp4,test,242,validation
+243,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/0403(89).mp4,test,243,train
+244,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/0403(90).mp4,development,244,train
+245,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/0403(91).mp4,development,245,train
+246,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother -1.mp4,test,246,test
+247,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother -2.mp4,development,247,train
+249,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother 1.mp4,development,249,train
+250,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother 2.mp4,development,250,validation
+251,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother 3.mp4,test,251,train
+252,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother_1.mp4,development,252,validation
+253,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother_2.mp4,development,253,test
+254,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/Brother_3.mp4,development,254,validation
+255,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/krishnarajBrother1.mp4,development,255,train
+256,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/krishnarajBrother2.mp4,development,256,train
+257,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/krishnarajBrother3.mp4,development,257,train
+261,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/NachikethBrother1.mov,development,261,test
+262,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/NachikethBrother2.mov,test,262,train
+263,20.brother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/NachikethBrother3.mov,development,263,train
+264,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/0403(92).mp4,development,264,train
+265,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/0403(93).mp4,development,265,train
+266,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/0403(94).mp4,development,266,train
+267,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/Good -1.mp4,development,267,test
+268,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/Good -2.mp4,development,268,test
+270,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/GOOD 1.mp4,development,270,train
+271,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/GOOD 2.mp4,development,271,train
+272,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/GOOD 3.mp4,development,272,train
+273,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/Good1.mp4,development,273,validation
+274,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/Good2.mp4,development,274,train
+275,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/Good3.mp4,development,275,train
+276,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/KrishnarajGood1.mp4,test,276,train
+277,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/KrishnarajGood2.mp4,test,277,validation
+278,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/KrishnarajGood3.mp4,development,278,train
+279,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/manideepgood-1.mp4,development,279,validation
+280,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/manideepgood-2.mp4,development,280,train
+281,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/manideepgood-3.mp4,development,281,test
+282,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/NachikethGood1.mov,development,282,train
+283,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/NachikethGood2.mov,test,283,test
+284,21.good,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good/NachikethGood3.mov,development,284,train
+285,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/0403(95).mp4,development,285,validation
+286,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/0403(96).mp4,development,286,train
+287,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/0403(97).mp4,test,287,test
+288,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father -1.mp4,development,288,train
+289,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father -2.mp4,development,289,train
+291,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father 3.mp4,development,291,train
+292,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father1.mp4,development,292,train
+293,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father2.mp4,test,293,train
+294,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father_1.mp4,development,294,train
+295,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father_2.mp4,development,295,test
+296,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/Father_3.mp4,development,296,train
+297,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/KrishnarajFather1.mp4,development,297,validation
+298,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/KrishnarajFather2.mp4,test,298,train
+299,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/KrishnarajFather3.mp4,development,299,train
+300,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/manideepfather-1.mp4,development,300,train
+301,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/manideepfather-2.mp4,development,301,test
+302,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/manideepfather-3.mp4,development,302,train
+303,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/NachikethFather1.mov,development,303,train
+304,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/NachikethFather2.mov,development,304,test
+305,22.father,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/NachikethFather3.mov,development,305,validation
+306,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/0403(100).mp4,development,306,test
+307,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/0403(98).mp4,development,307,train
+308,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/0403(99).mp4,test,308,train
+309,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening -1.mp4,development,309,validation
+310,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening -2.mp4,development,310,validation
+312,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening 1.mp4,development,312,train
+313,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening 2.mp4,test,313,train
+314,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening 3.mp4,development,314,train
+315,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening_1.mp4,test,315,train
+316,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening_2.mp4,development,316,train
+317,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/Evening_3.mp4,development,317,train
+318,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/KrishnarajEvening1.mp4,development,318,train
+319,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/KrishnarajEvening2.mp4,test,319,test
+320,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/KrishnarajEvening3.mp4,development,320,test
+321,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/manideepevening-1.mp4,development,321,test
+322,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/manideepevening-2.mp4,development,322,train
+324,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/NachikethEvening1.mov,development,324,train
+325,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/NachikethEvening2.mov,development,325,train
+326,23.evening,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/NachikethEvening3.mov,development,326,validation
+327,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/0403(45).mp4,development,327,validation
+328,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/0403(46).mp4,development,328,train
+330,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/Help -1.mp4,development,330,train
+331,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/Help -2.mp4,development,331,test
+333,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/Help1.mp4,development,333,train
+334,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/Help2.mp4,development,334,train
+336,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/Help_1.mp4,test,336,train
+337,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/Help_2.mp4,development,337,train
+338,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/Help_3.mp4,development,338,validation
+339,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/KrishnarajHelp1.mp4,test,339,validation
+340,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/KrishnarajHelp2.mp4,development,340,train
+341,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/KrishnarajHelp3.mp4,development,341,test
+342,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/manideephelp-1.mp4,development,342,train
+343,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/manideephelp-2.mp4,development,343,train
+345,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/NachikethHelp1.mov,development,345,test
+346,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/NachikethHelp2.mov,development,346,train
+347,24.help,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help/NachikethHelp3.mov,development,347,train
+348,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/0403(47).mp4,development,348,test
+349,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/0403(48).mp4,development,349,validation
+350,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/0403(49).mp4,development,350,train
+351,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/KrishnarajMother1.mp4,development,351,train
+352,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/KrishnarajMother2.mp4,development,352,train
+353,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/KrishnarajMother3.mp4,test,353,train
+354,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/manideepmother-1.mp4,development,354,validation
+355,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/manideepmother-2.mp4,development,355,train
+356,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/manideepmother-3.mp4,development,356,test
+357,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/Mother -1.mp4,test,357,train
+358,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/Mother -2.mp4,development,358,train
+360,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/Mother 1.mp4,development,360,test
+361,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/Mother 2.mp4,development,361,train
+363,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/Mother_1.mp4,development,363,test
+364,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/Mother_2.mp4,test,364,validation
+365,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/Mother_3.mp4,development,365,train
+366,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/NachikethMother1.mov,test,366,train
+367,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/NachikethMother2.mov,development,367,train
+368,25.mother,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/NachikethMother3.mov,development,368,train
+369,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/0403(71).mp4,development,369,train
+370,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/0403(72).mp4,development,370,train
+371,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/0403(73).mp4,test,371,train
+372,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/KrishnarajName1.mp4,test,372,validation
+373,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/KrishnarajName2.mp4,development,373,train
+374,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/KrishnarajName3.mp4,development,374,validation
+375,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/manideepname-1.mp4,development,375,train
+377,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/manideepname-3.mp4,development,377,train
+378,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name -1.mp4,development,378,train
+379,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name -2.mp4,development,379,train
+381,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name1.mov,test,381,validation
+382,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name1.mp4,development,382,test
+383,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name2.mov,development,383,test
+384,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name2.mp4,development,384,test
+385,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name3.mov,development,385,train
+386,26.NAME,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME/Name3.mp4,development,386,train
+387,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/0403(74).mp4,test,387,validation
+388,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/0403(75).mp4,development,388,train
+389,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/0403(76).mp4,development,389,train
+390,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/KrishnarajNight1.mp4,development,390,train
+391,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/KrishnarajNight2.mp4,development,391,train
+392,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/KrishnarajNight3.mp4,development,392,train
+393,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/manideepnight-1.mp4,development,393,train
+394,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/manideepnight-2.mp4,development,394,test
+395,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/manideepnight-3.mp4,test,395,train
+396,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night -1.mp4,development,396,train
+397,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night -2.mp4,development,397,train
+399,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night 1.mp4,development,399,test
+400,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night 2.mp4,development,400,train
+401,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night 3.mp4,development,401,test
+402,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night1.mov,development,402,validation
+403,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night2.mov,development,403,train
+404,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night3.mov,development,404,train
+405,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night_1.mp4,development,405,validation
+406,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night_2.mp4,development,406,test
+407,27.Night,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/Night_3.mp4,test,407,train
+408,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/0403(62).mp4,development,408,validation
+409,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/0403(63).mp4,development,409,train
+410,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/0403(64).mp4,development,410,train
+411,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/manideepmusic-1.mp4,development,411,train
+412,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/manideepmusic-2.mp4,test,412,validation
+413,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/manideepmusic-3.mp4,test,413,train
+414,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music -1.mp4,development,414,test
+416,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music -3.mp4,test,416,test
+417,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music 1.mp4,development,417,validation
+418,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music1.mov,development,418,train
+419,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music2.mov,development,419,train
+420,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music2.mp4,development,420,train
+421,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music3.mov,development,421,train
+422,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music3.mp4,development,422,train
+423,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music_1.mp4,test,423,train
+424,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music_2.mp4,development,424,test
+425,28.Music,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/Music_3.mp4,development,425,train
+426,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/0403(50).mp4,development,426,train
+427,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/0403(51).mp4,development,427,test
+428,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/0403(52).mp4,development,428,train
+429,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/KrishnarajNose1.mp4,test,429,train
+430,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/KrishnarajNose2.mp4,test,430,validation
+431,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/KrishnarajNose3.mp4,development,431,train
+432,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/manideepnose-1.mp4,development,432,train
+433,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/manideepnose-2.mp4,development,433,test
+434,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/manideepnose-3.mp4,development,434,test
+435,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose 1.mp4,test,435,train
+436,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose 2.mp4,development,436,validation
+437,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose 3.mp4,development,437,train
+438,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose-1.mp4,development,438,train
+439,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose-2.mp4,development,439,train
+441,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose1.mov,development,441,train
+442,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose2.mov,development,442,train
+443,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose3.mov,development,443,test
+444,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose_1.mp4,development,444,train
+445,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose_2.mp4,development,445,train
+446,29.nose,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/Nose_3.mp4,test,446,validation
+447,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/0403(1).mp4,test,447,validation
+448,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/0403(2).mp4,development,448,train
+449,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/0403.mp4,test,449,validation
+450,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/Cat-1.mp4,development,450,validation
+451,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/Cat-2.mp4,development,451,test
+453,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/Cat1.mp4,development,453,train
+454,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/Cat2.mp4,development,454,train
+456,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/krishnarajcat.mp4,development,456,train
+457,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/krishnarajcat_1.mp4,development,457,train
+458,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/krishnarajcat_2.mp4,test,458,train
+459,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/manideepcat-1.mp4,development,459,train
+460,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/manideepcat-2.mp4,development,460,test
+461,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/manideepcat-3.mp4,development,461,train
+462,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/NachikethCat1.mp4,development,462,test
+463,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/NachikethCat2.mp4,development,463,train
+464,3.cat,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/NachikethCat3.mp4,test,464,train
+465,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/KrishnarajSleep1.mp4,development,465,test
+466,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/KrishnarajSleep2.mp4,test,466,train
+467,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/KrishnarajSleep3.mp4,development,467,train
+468,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/manideepsleep-1.mp4,development,468,train
+469,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/manideepsleep-2.mp4,development,469,test
+470,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/manideepsleep-3.mp4,development,470,train
+471,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep -1.mp4,development,471,train
+472,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep -2.mp4,development,472,train
+474,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep1.mov,development,474,validation
+475,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep1.mp4,development,475,train
+476,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep2.mov,test,476,train
+477,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep2.mp4,test,477,train
+478,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep3.mov,test,478,train
+479,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep3.mp4,development,479,validation
+480,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep_1.mp4,development,480,test
+481,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep_2.mp4,development,481,validation
+482,30.sleep,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep/Sleep_3.mp4,development,482,train
+483,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/0403(53).mp4,development,483,validation
+484,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/0403(54).mp4,development,484,train
+485,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/0403(55).mp4,development,485,train
+486,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/KrishnarajSit1.mp4,test,486,test
+487,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/KrishnarajSit2.mp4,development,487,test
+488,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/KrishnarajSit3.mp4,development,488,train
+489,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/manideepsit-1.mp4,test,489,train
+490,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/manideepsit-2.mp4,development,490,train
+491,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/manideepsit-3.mp4,test,491,train
+492,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit-1.mp4,development,492,train
+494,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit-3.mp4,development,494,train
+495,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit1.mov,development,495,train
+496,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit1.mp4,development,496,test
+497,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit2.mov,development,497,train
+498,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit2.mp4,development,498,validation
+499,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit3.mov,development,499,train
+500,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit3.mp4,test,500,test
+501,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit_1.mp4,development,501,validation
+502,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit_2.mp4,development,502,train
+503,31.sit,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/Sit_3.mp4,development,503,train
+504,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/0403(59).mp4,development,504,train
+505,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/0403(60).mp4,development,505,train
+506,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/0403(61).mp4,development,506,test
+507,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/KrishnarajSorry1.mp4,test,507,train
+508,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/KrishnarajSorry2.mp4,development,508,train
+509,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/KrishnarajSorry3.mp4,development,509,train
+510,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/manideepsorry-1.mp4,test,510,validation
+511,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/manideepsorry-2.mp4,test,511,train
+512,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/manideepsorry-3.mp4,development,512,validation
+513,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/Sorry -1.mp4,development,513,train
+514,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/Sorry -2.mp4,development,514,validation
+516,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/SORRY 1.mp4,development,516,train
+517,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/SORRY 2.mp4,development,517,train
+518,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/SORRY 3.mp4,development,518,test
+519,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/Sorry1.mov,development,519,train
+520,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/Sorry2.mov,test,520,train
+521,32.sorry,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry/Sorry3.mov,development,521,test
+522,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/0403(68).mp4,development,522,test
+523,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/0403(69).mp4,development,523,validation
+524,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/0403(70).mp4,development,524,train
+525,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/KrishnarajStand1.mp4,development,525,train
+526,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/KrishnarajStand2.mp4,development,526,test
+527,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/KrishnarajStand3.mp4,development,527,train
+528,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/manideepstand-1.mp4,development,528,test
+529,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/manideepstand-2.mp4,development,529,train
+530,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/manideepstand-3.mp4,development,530,train
+531,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand -1.mp4,development,531,train
+532,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand -2.mp4,development,532,train
+534,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/STAND 1.mp4,test,534,train
+535,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand 2(1).mp4,development,535,train
+536,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/STAND 2.mp4,development,536,validation
+537,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand 3(1).mp4,test,537,validation
+538,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/STAND 3.mp4,test,538,test
+539,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand1.mov,development,539,train
+540,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand1.mp4,test,540,train
+541,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand2.mov,development,541,train
+542,33.stand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/Stand3.mov,development,542,train
+543,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/0403(65).mp4,development,543,validation
+544,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/0403(66).mp4,development,544,train
+546,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/KrishnarajStop1.mp4,test,546,train
+547,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/KrishnarajStop2.mp4,development,547,train
+548,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/KrishnarajStop3.mp4,development,548,train
+549,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/manideepstop-1.mp4,test,549,train
+550,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/manideepstop-2.mp4,development,550,test
+551,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/manideepstop-3.mp4,development,551,train
+552,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop -1.mp4,development,552,validation
+554,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop -3.mp4,development,554,test
+555,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop 1(1).mp4,development,555,train
+556,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/STOP 1.mp4,development,556,train
+557,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop 2(1).mp4,development,557,train
+558,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/STOP 2.mp4,test,558,validation
+559,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop 3(1).mp4,development,559,train
+560,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/STOP 3.mp4,development,560,test
+561,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop1.mov,development,561,test
+562,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop2.mov,development,562,train
+563,34.stop,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop/Stop3.mov,test,563,train
+564,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/0403(101).mp4,development,564,validation
+565,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/0403(102).mp4,development,565,train
+566,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/0403(103).mp4,development,566,train
+567,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/KrishnarajStudent1.mp4,development,567,test
+568,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/KrishnarajStudent2.mp4,development,568,train
+569,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/KrishnarajStudent3.mp4,test,569,train
+570,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/manideepstudent-1.mp4,test,570,train
+571,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/manideepstudent-2.mp4,development,571,validation
+572,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/manideepstudent3.mp4,development,572,train
+573,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/Student -1.mp4,development,573,train
+574,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/Student -2.mp4,development,574,train
+576,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/Student 1(1).mp4,development,576,train
+577,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/STUDENT 1.mp4,development,577,test
+578,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/Student 2(1).mp4,development,578,test
+579,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/STUDENT 2.mp4,development,579,train
+580,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/Student 3(1).mp4,test,580,validation
+581,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/STUDENT 3.mp4,development,581,test
+582,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/Student1.mov,development,582,train
+583,35.student,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/Student2.mov,development,583,train
+585,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/0403(104).mp4,development,585,train
+586,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/0403(105).mp4,development,586,test
+587,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/0403(106).mp4,development,587,validation
+588,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/KrishnarajStudy1.mp4,development,588,train
+589,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/KrishnarajStudy2.mp4,development,589,test
+590,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/KrishnarajStudy3.mp4,development,590,train
+591,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/manideepstudy-1.mp4,test,591,train
+592,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/manideepstudy-2.mp4,development,592,test
+593,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/manideepstudy-3.mp4,development,593,train
+594,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study -1.mp4,development,594,train
+595,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study -2.mp4,development,595,validation
+597,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/STUDY 01.mp4,test,597,train
+598,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study 1.mp4,development,598,validation
+599,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study 2(1).mp4,development,599,train
+600,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/STUDY 2.mp4,development,600,train
+601,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study 3(1).mp4,test,601,train
+602,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/STUDY 3.mp4,development,602,train
+603,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study1.mov,development,603,train
+604,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study2.mov,test,604,train
+605,36.study,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/Study3.mov,development,605,test
+606,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/0403(107).mp4,test,606,train
+607,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/0403(108).mp4,development,607,train
+608,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/0403(109).mp4,development,608,validation
+609,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/manideepteacher-1.mp4,development,609,train
+610,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/manideepteacher-2.mp4,development,610,validation
+611,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/manideepteacher-3.mp4,development,611,train
+612,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher -1.mp4,test,612,test
+613,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher -2.mp4,test,613,test
+615,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher 1(1).mp4,development,615,validation
+616,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/TEACHER 1.mp4,development,616,train
+617,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher 2(1).mp4,development,617,train
+618,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/TEACHER 2.mp4,development,618,train
+619,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher 3(1).mp4,development,619,train
+620,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/TEACHER 3.mp4,development,620,train
+621,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher1.mov,development,621,train
+622,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher2.mov,development,622,train
+623,37.teacher,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/Teacher3.mov,development,623,test
+624,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/0403(110).mp4,development,624,test
+625,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/0403(111).mp4,development,625,train
+626,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/0403(112).mp4,development,626,train
+627,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/KrishnarajThankyou1.mp4,development,627,test
+628,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/KrishnarajThankyou2.mp4,development,628,validation
+629,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/KrishnarajThankyou3.mp4,development,629,validation
+630,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/manideepthankyou-1.mp4,development,630,train
+631,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/manideepthankyou-2.mp4,development,631,train
+632,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/manideepthankyou-3.mp4,development,632,train
+633,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/Thank you 1.mp4,development,633,train
+634,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/Thank you 2.mp4,development,634,validation
+635,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/Thank you 3.mp4,development,635,test
+636,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/Thankyou -1.mp4,test,636,train
+637,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/Thankyou -2.mp4,development,637,test
+639,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/THANKYOU 1.mp4,test,639,train
+640,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/THANKYOU 2.mp4,development,640,train
+641,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/THANKYOU 3.mp4,development,641,train
+642,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/ThankYou1.mov,development,642,train
+643,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/ThankYou2.mov,development,643,train
+644,38.thankyou,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/ThankYou3.mov,test,644,train
+645,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/0403(116).mp4,development,645,test
+646,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/0403(117).mp4,development,646,train
+647,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/0403(118).mp4,test,647,train
+648,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/krishnarajtoday_1.mp4,development,648,train
+649,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/krishnarajtoday_2.mp4,development,649,test
+650,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/krishnarajtoday_3.mp4,development,650,train
+651,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/manideeptoday-1.mp4,development,651,train
+652,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/manideeptoday-2.mp4,development,652,train
+653,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/manideeptoday-3.mp4,development,653,train
+654,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today -1.mp4,development,654,test
+655,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today -2.mp4,test,655,train
+657,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today 1(1).mp4,development,657,validation
+658,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/TODAY 1.mp4,development,658,train
+659,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/TODAY 2.mp4,development,659,train
+660,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/TODAY 3.mp4,test,660,train
+661,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today1.mov,development,661,test
+662,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today2.mov,development,662,train
+663,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today2.mp4,development,663,validation
+664,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today3.mov,development,664,train
+665,39.today,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today/Today3.mp4,development,665,validation
+666,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/0403(3).mp4,test,666,train
+667,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/0403(4).mp4,development,667,test
+668,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/0403(5).mp4,development,668,train
+669,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/Cow -1.mp4,test,669,validation
+670,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/Cow-2.mp4,development,670,train
+672,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/Cow1.mp4,development,672,test
+673,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/Cow2.mp4,development,673,train
+674,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/Cow3.mp4,test,674,validation
+675,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/krishnarajcow.mp4,development,675,train
+676,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/krishnarajcow_1.mp4,development,676,train
+677,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/krishnarajcow_2.mp4,development,677,train
+678,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/manideepcow-1.mp4,development,678,test
+679,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/manideepcow-2.mp4,development,679,train
+680,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/manideepcow-3.mp4,development,680,train
+681,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/NachikethCow1.mp4,development,681,train
+682,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/NachikethCow2.mp4,test,682,train
+683,4.cow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/NachikethCow3.mp4,development,683,validation
+684,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/0403(119).mp4,test,684,train
+685,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/0403(120).mp4,development,685,train
+686,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/0403(121).mp4,development,686,train
+687,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/krishnarajtommorow_1.mp4,development,687,test
+688,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/krishnarajtommorow_2.mp4,test,688,train
+689,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/krishnarajtommorow_3.mp4,development,689,validation
+690,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/manideeptomorrow-1.mp4,development,690,train
+691,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/manideeptomorrow-2.mp4,development,691,train
+692,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/manideeptomorrow-3.mp4,development,692,validation
+693,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow -1.mp4,development,693,validation
+694,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow -2.mp4,development,694,train
+696,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow 1(1).mp4,test,696,train
+697,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/TOMORROW 1.mp4,development,697,test
+698,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow 2(1).mp4,development,698,test
+699,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/TOMORROW 2.mp4,development,699,train
+700,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow 3(1).mp4,development,700,train
+701,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/TOMORROW 3.mp4,development,701,train
+702,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow1.mov,test,702,train
+703,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow2.mov,development,703,train
+704,40.tommorow,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/Tomorrow3.mov,development,704,test
+705,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/0403(122).mp4,development,705,train
+706,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/0403(123).mp4,development,706,train
+707,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/0403(124).mp4,development,707,validation
+708,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/krishnarajwelcome_1.mp4,development,708,test
+709,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/krishnarajwelcome_2.mp4,test,709,train
+710,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/krishnarajwelcome_3.mp4,test,710,train
+711,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/manideepwelcome-1.mp4,development,711,test
+712,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/manideepwelcome-2.mp4,development,712,train
+713,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/manideepwelcome-3.mp4,development,713,train
+714,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome -1.mp4,development,714,test
+715,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome -2.mp4,development,715,train
+717,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome 1(1).mp4,development,717,train
+718,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/WELCOME 1.mp4,development,718,validation
+719,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome 2(1).mp4,development,719,test
+720,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/WELCOME 2.mp4,development,720,train
+721,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome 3(1).mp4,test,721,train
+722,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/WELCOME 3.mp4,development,722,validation
+723,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome1.mov,development,723,train
+724,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome2.mov,test,724,train
+725,41.welcome,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome/Welcome3.mov,development,725,train
+726,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/0403(125).mp4,test,726,train
+727,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/0403(126).mp4,development,727,train
+728,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/0403(127).mp4,development,728,train
+729,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/krishnarajwork_1.mp4,test,729,test
+730,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/krishnarajwork_2.mp4,development,730,test
+731,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/krishnarajwork_3.mp4,development,731,train
+732,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/manideepwork-1.mp4,development,732,train
+733,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/manideepwork-2.mp4,development,733,train
+734,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/manideepwork-3.mp4,development,734,train
+735,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work -1.mp4,development,735,train
+736,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work -2.mp4,development,736,train
+738,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/WORK 1.mp4,test,738,validation
+739,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work 2(1).mp4,development,739,validation
+740,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/WORK 2.mp4,development,740,train
+741,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/WORK 3.mp4,development,741,train
+742,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work1.mov,development,742,train
+743,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work1.mp4,development,743,train
+744,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work2.mov,development,744,test
+745,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work3.mov,development,745,test
+746,42.work,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/Work3.mp4,test,746,validation
+747,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/0403(131).mp4,development,747,train
+748,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/0403(132).mp4,development,748,train
+749,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/0403(133).mp4,development,749,test
+750,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/krishnarajyesterday_1.mp4,development,750,train
+751,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/krishnarajyesterday_2.mp4,test,751,validation
+752,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/krishnarajyesterday_3.mp4,development,752,test
+753,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/manideepyesterday-1.mp4,development,753,train
+754,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/manideepyesterday-2.mp4,development,754,test
+755,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/manideepyesterday-3.mp4,development,755,validation
+756,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday -1.mp4,development,756,validation
+757,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday -2.mp4,development,757,train
+759,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday 1(1).mp4,development,759,train
+760,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/YESTERDAY 1.mp4,development,760,train
+761,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday 2(1).mp4,development,761,train
+762,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/YESTERDAY 2.mp4,test,762,train
+763,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday 3(1).mp4,test,763,train
+764,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/YESTERDAY 3.mp4,development,764,train
+765,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday1.mov,development,765,train
+766,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday2.mov,development,766,train
+767,43.yesterday,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/Yesterday3.mov,development,767,test
+768,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/0403(134).mp4,development,768,test
+769,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/0403(135).mp4,test,769,test
+770,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/0403(136).mp4,development,770,train
+771,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/KrishnarajTeeth1.mp4,development,771,train
+772,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/KrishnarajTeeth2.mp4,development,772,validation
+773,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/KrishnarajTeeth3.mp4,test,773,test
+774,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/manideepteeth-1.mp4,development,774,train
+775,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/manideepteeth-2.mp4,development,775,validation
+776,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/manideepteeth-3.mp4,development,776,train
+777,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/Teeth -1.mp4,development,777,test
+778,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/Teeth -2.mp4,development,778,train
+779,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/TEETH 1.mp4,development,779,train
+780,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/Teeth 2(1).mp4,development,780,train
+781,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/TEETH 2.mp4,development,781,train
+782,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/Teeth 3(1).mp4,test,782,train
+783,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/TEETH 3.mp4,development,783,train
+785,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/Teeth1.mov,development,785,train
+787,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/Teeth2.mov,development,787,validation
+788,44.teeth,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/Teeth3.mov,development,788,train
+789,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/0403(128).mp4,development,789,train
+790,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/0403(129).mp4,test,790,train
+791,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/0403(130).mp4,development,791,train
+792,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/Hand -1.mp4,development,792,test
+793,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/Hand -3.mp4,test,793,train
+794,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/HAND 1.mp4,test,794,train
+795,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/HAND 2.mp4,development,795,train
+796,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/HAND 3.mp4,development,796,test
+798,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/Hand1.mov,development,798,train
+799,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/Hand1.mp4,development,799,train
+800,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/Hand2.mov,development,800,train
+802,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/Hand3.mov,development,802,test
+803,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/Hand3.mp4,development,803,validation
+804,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/krishnarajhand3.mp4,development,804,validation
+805,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/krishnarajhand_1.mp4,development,805,validation
+806,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/krishnarajhand_2.mp4,development,806,test
+807,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/manideephand-1.mp4,development,807,train
+808,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/manideephand-2.mp4,test,808,train
+809,45.hand,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/manideephand-3.mp4,development,809,train
+810,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/0403(137).mp4,development,810,test
+811,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/0403(138).mp4,development,811,train
+812,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/0403(139).mp4,test,812,train
+813,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Krish3narajWrite.mp4,development,813,train
+814,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/KrishnarajWrite1.mp4,test,814,train
+815,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/KrishnarajWrite2.mp4,development,815,test
+816,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/manideepwrite-1.mp4,development,816,validation
+818,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/manideepwrite-3.mp4,development,818,test
+819,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write -1.mp4,development,819,test
+821,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write -3.mp4,development,821,train
+822,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/WRITE 1.mp4,development,822,train
+823,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/WRITE 2.mp4,development,823,validation
+824,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write 3(1).mp4,development,824,train
+825,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/WRITE 3.mp4,development,825,validation
+826,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write1.mov,development,826,train
+827,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write1.mp4,test,827,train
+828,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write2.mov,test,828,train
+829,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write2.mp4,development,829,train
+830,46.write,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/Write3.mov,development,830,train
+831,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/KrishnarajUmbrella1.mp4,development,831,validation
+832,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/KrishnarajUmbrella2.mp4,development,832,test
+834,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/manideepumbrella-1.mp4,development,834,validation
+835,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/manideepumbrella-2.mp4,development,835,train
+836,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/manideepumbrella-3.mp4,development,836,train
+837,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/UMBRELLA 1.mp4,development,837,test
+838,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella 2(1).mp4,test,838,train
+839,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/UMBRELLA 2.mp4,development,839,train
+840,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella 3(1).mp4,development,840,train
+841,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/UMBRELLA 3.mp4,development,841,test
+842,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella-1.mp4,development,842,train
+844,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella-3.mp4,test,844,train
+845,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella1.mov,test,845,train
+846,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella1.mp4,development,846,train
+847,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella2.mov,development,847,validation
+848,47.umberlla,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/Umbrella3.mov,test,848,train
+849,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/0403(140).mp4,development,849,train
+850,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/0403(141).mp4,test,850,train
+851,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/0403(142).mp4,development,851,train
+852,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/KrishnarajRing1.mp4,development,852,train
+853,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/KrishnarajRing2.mp4,development,853,validation
+854,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/KrishnarajRing3.mp4,development,854,train
+855,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/manideepring-1.mp4,development,855,validation
+856,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/manideepring-2.mp4,development,856,train
+857,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/manideepring-3.mp4,development,857,train
+858,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/RING 1.mp4,development,858,train
+859,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/RING 2.mp4,development,859,train
+860,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring 3(1).mp4,development,860,test
+861,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/RING 3.mp4,test,861,train
+862,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring-1.mp4,test,862,train
+863,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring-2.mp4,development,863,validation
+864,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring-3.mp4,development,864,test
+865,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring1.mov,development,865,test
+866,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring1.mp4,development,866,train
+867,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring2.mov,development,867,train
+868,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring2.mp4,development,868,test
+869,48.ring,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/Ring3.mov,test,869,train
+870,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/0403(6).mp4,development,870,train
+871,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/0403(7).mp4,development,871,validation
+872,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/0403(8).mp4,development,872,test
+873,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/Dog-1.mp4,development,873,test
+874,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/Dog-2.mp4,development,874,train
+875,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/Dog-3.mp4,test,875,train
+876,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/Dog1.mp4,test,876,train
+877,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/Dog2.mp4,development,877,train
+878,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/Dog3.mp4,development,878,train
+879,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/krishnarajdog.mp4,test,879,validation
+880,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/krishnarajdog_1.mp4,development,880,train
+881,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/krishnarajdog_2.mp4,development,881,validation
+882,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/manideepdog-1.mp4,development,882,train
+883,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/manideepdog-2.mp4,development,883,train
+884,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/manideepdog-3.mp4,development,884,test
+885,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/NachikethDog1.mov,development,885,train
+886,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/NachikethDog2.mp4,test,886,train
+887,5.dog,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/NachikethDog3.mov,development,887,test
+888,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/KrishnarajPower1.mp4,development,888,train
+889,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/KrishnarajPower2.mp4,test,889,train
+890,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/KrishnarajPower3.mp4,development,890,train
+891,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/manideeppower-1.mp4,test,891,train
+892,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/manideeppower-2.mp4,development,892,train
+893,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/manideeppower-3.mp4,test,893,test
+894,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power -1.mp4,development,894,validation
+895,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power -2.mp4,development,895,train
+896,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power -3.mp4,development,896,train
+897,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power 1(1).mp4,development,897,validation
+898,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/POWER 1.mp4,development,898,test
+900,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/POWER 2.mp4,development,900,validation
+901,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power 3(1).mp4,development,901,test
+902,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/POWER 3.mp4,test,902,train
+903,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power1.mov,development,903,train
+904,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power2.mov,development,904,train
+905,50.power,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/Power3.mov,development,905,train
+906,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/0403(10).mp4,development,906,train
+907,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/0403(11).mp4,development,907,train
+908,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/0403(9).mp4,development,908,train
+909,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/Fish -1.mp4,development,909,test
+910,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/Fish -2.mp4,test,910,train
+911,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/Fish -3.mp4,test,911,train
+912,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/Fish 2.mp4,development,912,train
+914,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/Fish1.mp4,test,914,train
+915,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/krishnarajfish1.mp4,development,915,validation
+916,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/krishnarajfish2.mp4,development,916,train
+917,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/krishnarajfish3.mp4,development,917,test
+918,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/manideepfish-1.mp4,test,918,train
+919,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/manideepfish-2.mp4,development,919,train
+920,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/manideepfish-3.mp4,development,920,train
+921,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/NachikethFish1.mp4,development,921,validation
+922,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/NachikethFish2.mp4,development,922,test
+923,6.fish,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/NachikethFish3.mp4,development,923,validation
+924,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/0403(12).mp4,development,924,train
+925,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/0403(13).mp4,development,925,test
+926,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/0403(14).mp4,test,926,train
+927,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/Good morning -1.mp4,development,927,train
+928,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/Good morning -2.mp4,development,928,train
+929,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/Good morning -3.mp4,development,929,validation
+930,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/Good morning 1.mp4,development,930,train
+932,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/Good morning 3.mp4,test,932,train
+933,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/krishnarajgoodmorning.mp4,development,933,train
+934,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/krishnarajgoodmorning_1.mp4,development,934,train
+935,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/krishnarajgoodmorning_2.mp4,development,935,train
+936,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/manideepgoodmorning-1.mp4,development,936,validation
+937,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/manideepgoodmorning-2.mp4,development,937,test
+938,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/manideepgoodmorning-3.mp4,test,938,train
+939,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/NachikethGoodMorning1.mp4,development,939,validation
+940,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/NachikethGoodMorning2.mp4,test,940,train
+941,7.goodmorning,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/NachikethGoodMorning3.mp4,development,941,test
+942,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/0403(15).mp4,development,942,train
+943,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/0403(16).mp4,development,943,validation
+944,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/0403(17).mp4,test,944,validation
+945,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/Grey -1.mp4,development,945,train
+946,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/Grey -2.mp4,development,946,test
+947,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/Grey -3.mp4,test,947,train
+948,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/Grey1.mp4,development,948,test
+949,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/Grey2.mp4,development,949,validation
+950,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/Grey3.mp4,development,950,train
+951,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/krishnarajgrey.mp4,development,951,train
+952,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/krishnarajgrey_1.mp4,development,952,test
+953,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/krishnarajgrey_2.mp4,development,953,train
+954,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/manideepgrey-1.mp4,development,954,train
+955,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/manideepgrey-2.mp4,test,955,train
+956,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/manideepgrey-3.mp4,development,956,test
+957,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/NachikethGrey1.mp4,development,957,train
+958,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/NachikethGrey2.mp4,test,958,train
+959,8.grey,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/NachikethGrey3.mp4,development,959,train
+960,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/0403(18).mp4,test,960,train
+961,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/0403(19).mp4,development,961,validation
+962,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/0403(20).mp4,development,962,test
+963,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/Hello -1.mp4,development,963,test
+964,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/Hello -2.mp4,development,964,validation
+965,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/Hello -3.mp4,development,965,train
+966,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/Hello1.mp4,development,966,train
+967,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/Hello2.mp4,development,967,train
+968,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/Hello3.mp4,development,968,train
+969,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/krishnarajhello.mp4,development,969,train
+970,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/krishnarajhello_1.mp4,development,970,test
+971,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/krishnarajhello_2.mp4,test,971,train
+972,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/manideephello-1.mp4,development,972,train
+973,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/manideephello-2.mp4,development,973,train
+974,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/manideephello-3.mp4,test,974,validation
+975,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/NachikethHello1.mp4,development,975,test
+976,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/NachikethHello2.mp4,test,976,train
+977,9.hello,dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello/Nachikethhello3.mp4,development,977,train

@@ -1,0 +1,40 @@
+name: VaniSetu CI/CD
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vanisetu-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Check Python and fresh-video benchmark reports
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - run: python3 -m compileall -q app.py signbridge scripts apps
+      - run: python3 -m scripts.check_sentence_reports
+
+  verify:
+    needs: checks
+    if: github.event_name != 'push' || github.ref_type != 'branch' || github.ref_name != github.event.repository.default_branch
+    uses: ./.github/workflows/build-image.yml
+
+  release:
+    needs: checks
+    if: github.event_name == 'push' && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    permissions:
+      contents: read
+      packages: write
+    uses: ./.github/workflows/build-image.yml
+    with:
+      publish: true

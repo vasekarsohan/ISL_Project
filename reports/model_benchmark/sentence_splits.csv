@@ -1,0 +1,52 @@
+video_path,sentence,label,landmark_path,old_split,duplicate_group,split
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (4).MP4,go and sleep,GO SLEEP,data/sentences/landmarks/sentence_0082_sleep_4.npy,train,0,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (3).MP4,go and sleep,GO SLEEP,data/sentences/landmarks/sentence_0081_sleep_3.npy,train,1,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (2).MP4,go and sleep,GO SLEEP,data/sentences/landmarks/sentence_0080_sleep_2.npy,train,2,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (5).MP4,go and sleep,GO SLEEP,data/sentences/landmarks/sentence_0083_sleep_5.npy,train,3,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (2).MP4,i enjoyed a lot,I ENJOYED A LOT,data/sentences/landmarks/sentence_0246_enjoyed_2.npy,train,4,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoy.MP4,i enjoyed a lot,I ENJOYED A LOT,data/sentences/landmarks/sentence_0245_enjoy.npy,train,5,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (4).MP4,i enjoyed a lot,I ENJOYED A LOT,data/sentences/landmarks/sentence_0248_enjoyed_4.npy,train,6,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoy (2).MP4,i enjoyed a lot,I ENJOYED A LOT,data/sentences/landmarks/sentence_0244_enjoy_2.npy,train,7,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help.MP4,can i help you,I HELP YOU,data/sentences/landmarks/sentence_0021_help.npy,train,8,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (4).MP4,can i help you,I HELP YOU,data/sentences/landmarks/sentence_0019_help_4.npy,train,9,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (2).MP4,can i help you,I HELP YOU,data/sentences/landmarks/sentence_0017_help_2.npy,train,10,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (5).MP4,can i help you,I HELP YOU,data/sentences/landmarks/sentence_0020_help_5.npy,train,11,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6682.MP4,i like you i love you,I LIKE YOU I LOVE YOU,data/sentences/landmarks/sentence_0258_MVI_6682.npy,train,12,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6505.MP4,i like you i love you,I LIKE YOU I LOVE YOU,data/sentences/landmarks/sentence_0257_MVI_6505.npy,train,13,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6956.MP4,i like you i love you,I LIKE YOU I LOVE YOU,data/sentences/landmarks/sentence_0260_MVI_6956.npy,train,14,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6207.MP4,i like you i love you,I LIKE YOU I LOVE YOU,data/sentences/landmarks/sentence_0256_MVI_6207.npy,train,15,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve food.MP4,serve the food,SERVE FOOD,data/sentences/landmarks/sentence_0332_serve_food.npy,train,16,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve.MP4,serve the food,SERVE FOOD,data/sentences/landmarks/sentence_0333_serve.npy,train,17,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (3).MP4,serve the food,SERVE FOOD,data/sentences/landmarks/sentence_0328_serve_3.npy,train,18,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (4).MP4,serve the food,SERVE FOOD,data/sentences/landmarks/sentence_0329_serve_4.npy,train,19,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve 1.MP4,serve the food,SERVE FOOD,data/sentences/landmarks/sentence_0331_serve_1.npy,train,20,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (5).MP4,speak softly,SPEAK SOFTLY,data/sentences/landmarks/sentence_0342_softly_5.npy,train,21,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly.MP4,speak softly,SPEAK SOFTLY,data/sentences/landmarks/sentence_0344_softly.npy,train,22,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (3).MP4,speak softly,SPEAK SOFTLY,data/sentences/landmarks/sentence_0340_softly_3.npy,train,23,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (4).MP4,speak softly,SPEAK SOFTLY,data/sentences/landmarks/sentence_0341_softly_4.npy,train,24,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (4).MP4,what are you doing,WHAT YOU DO,data/sentences/landmarks/sentence_0391_what_are_you_doing_4.npy,train,25,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (4).MP4,what do you do,WHAT YOU DO,data/sentences/landmarks/sentence_0401_what_do_you_do_4.npy,train,26,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (1).MP4,what are you doing,WHAT YOU DO,data/sentences/landmarks/sentence_0389_what_are_you_doing_1.npy,train,27,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (5).MP4,what do you do,WHAT YOU DO,data/sentences/landmarks/sentence_0402_what_do_you_do_5.npy,train,28,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (5).MP4,what are you doing,WHAT YOU DO,data/sentences/landmarks/sentence_0392_what_are_you_doing_5.npy,train,29,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (3).MP4,what do you do,WHAT YOU DO,data/sentences/landmarks/sentence_0400_what_do_you_do_3.npy,train,30,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (6).MP4,what are you doing,WHAT YOU DO,data/sentences/landmarks/sentence_0393_what_are_you_doing_6.npy,train,31,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad 1.MP4,you are bad,YOU BAD,data/sentences/landmarks/sentence_0462_bad_1.npy,train,32,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (2).MP4,you are bad,YOU BAD,data/sentences/landmarks/sentence_0458_bad_2.npy,train,33,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad.MP4,you are bad,YOU BAD,data/sentences/landmarks/sentence_0463_bad.npy,train,34,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (5).MP4,you are bad,YOU BAD,data/sentences/landmarks/sentence_0461_bad_5.npy,train,35,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (6).MP4,go and sleep,GO SLEEP,data/sentences/landmarks/sentence_0084_sleep_6.npy,validation,36,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (3).MP4,i enjoyed a lot,I ENJOYED A LOT,data/sentences/landmarks/sentence_0247_enjoyed_3.npy,validation,37,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/help (3).MP4,can i help you,I HELP YOU,data/sentences/landmarks/sentence_0018_help_3.npy,validation,38,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/love.MP4,i like you i love you,I LIKE YOU I LOVE YOU,data/sentences/landmarks/sentence_0255_love.npy,validation,39,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (2).MP4,serve the food,SERVE FOOD,data/sentences/landmarks/sentence_0327_serve_2.npy,validation,40,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly (2).MP4,speak softly,SPEAK SOFTLY,data/sentences/landmarks/sentence_0339_softly_2.npy,validation,41,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (1).MP4,what do you do,WHAT YOU DO,data/sentences/landmarks/sentence_0399_what_do_you_do_1.npy,validation,42,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (4).MP4,you are bad,YOU BAD,data/sentences/landmarks/sentence_0460_bad_4.npy,validation,43,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep.MP4,go and sleep,GO SLEEP,data/sentences/landmarks/sentence_0085_sleep.npy,test,44,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed.MP4,i enjoyed a lot,I ENJOYED A LOT,data/sentences/landmarks/sentence_0249_enjoyed.npy,test,45,train
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/cannot help.MP4,can i help you,I HELP YOU,data/sentences/landmarks/sentence_0016_cannot_help.npy,test,46,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve (5).MP4,serve the food,SERVE FOOD,data/sentences/landmarks/sentence_0330_serve_5.npy,test,48,test
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly 1.MP4,speak softly,SPEAK SOFTLY,data/sentences/landmarks/sentence_0343_softly_1.npy,test,49,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (3).MP4,what are you doing,WHAT YOU DO,data/sentences/landmarks/sentence_0390_what_are_you_doing_3.npy,test,50,validation
+dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/bad (3).MP4,you are bad,YOU BAD,data/sentences/landmarks/sentence_0459_bad_3.npy,test,51,test

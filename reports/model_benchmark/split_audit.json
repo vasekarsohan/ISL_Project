@@ -1,0 +1,28 @@
+{
+  "word": {
+    "input_clips": 978,
+    "unique_groups": 908,
+    "cross_label_duplicate_groups_excluded": 4,
+    "old_test_clips_matching_a_development_clip": 20,
+    "split_counts": {
+      "train": 581,
+      "test": 178,
+      "validation": 145
+    },
+    "classes": 49,
+    "signer_metadata": "Unavailable for this benchmark"
+  },
+  "sentence": {
+    "input_clips": 52,
+    "unique_groups": 51,
+    "cross_label_duplicate_groups_excluded": 0,
+    "old_test_clips_matching_a_development_clip": 1,
+    "split_counts": {
+      "train": 27,
+      "test": 16,
+      "validation": 8
+    },
+    "classes": 8,
+    "signer_metadata": "Unavailable for this benchmark"
+  }
+}

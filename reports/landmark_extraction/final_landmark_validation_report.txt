@@ -1,0 +1,10 @@
+FINAL SENTENCE LANDMARK VALIDATION
+=============================================
+Manifest rows: 487
+Rows selected: 487
+Files checked: 487
+Valid files: 487
+Missing files: 0
+Wrong shapes: 0
+Invalid values: 0
+All-zero files: 0

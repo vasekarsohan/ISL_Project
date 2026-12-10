@@ -1,0 +1,417 @@
+mapping_row,video_name,gloss,sample_number,source_frame_index,frame_read,left_hand_detected,right_hand_detected,any_hand_detected,both_hands_detected,pose_detected,detection_method
+1,free (2).MP4,YOU FREE TODAY,1,0,True,False,False,False,False,True,none
+1,free (2).MP4,YOU FREE TODAY,2,5,True,False,False,False,False,True,none
+1,free (2).MP4,YOU FREE TODAY,3,10,True,False,False,False,False,True,none
+1,free (2).MP4,YOU FREE TODAY,4,15,True,False,False,False,False,True,none
+1,free (2).MP4,YOU FREE TODAY,5,20,True,False,True,True,False,True,full_frame
+1,free (2).MP4,YOU FREE TODAY,6,25,True,False,True,True,False,True,full_frame
+1,free (2).MP4,YOU FREE TODAY,7,30,True,False,False,False,False,True,none
+1,free (2).MP4,YOU FREE TODAY,8,35,True,False,False,False,False,True,none
+1,free (2).MP4,YOU FREE TODAY,9,41,True,True,True,True,True,True,full_frame+right_wrist_crop
+1,free (2).MP4,YOU FREE TODAY,10,46,True,True,True,True,True,True,full_frame
+1,free (2).MP4,YOU FREE TODAY,11,51,True,True,True,True,True,True,full_frame+right_wrist_crop
+1,free (2).MP4,YOU FREE TODAY,12,56,True,True,True,True,True,True,full_frame
+1,free (2).MP4,YOU FREE TODAY,13,61,True,True,True,True,True,True,full_frame
+1,free (2).MP4,YOU FREE TODAY,14,66,True,True,True,True,True,True,full_frame
+1,free (2).MP4,YOU FREE TODAY,15,71,True,False,False,False,False,True,none
+1,free (2).MP4,YOU FREE TODAY,16,77,True,False,False,False,False,True,none
+2,free (3).MP4,YOU FREE TODAY,1,0,True,False,False,False,False,True,none
+2,free (3).MP4,YOU FREE TODAY,2,6,True,False,False,False,False,True,none
+2,free (3).MP4,YOU FREE TODAY,3,12,True,False,False,False,False,True,none
+2,free (3).MP4,YOU FREE TODAY,4,19,True,False,True,True,False,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,5,25,True,True,True,True,True,True,full_frame+left_wrist_crop
+2,free (3).MP4,YOU FREE TODAY,6,32,True,False,True,True,False,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,7,38,True,True,True,True,True,True,full_frame+left_wrist_crop
+2,free (3).MP4,YOU FREE TODAY,8,45,True,True,True,True,True,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,9,51,True,True,True,True,True,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,10,58,True,True,True,True,True,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,11,64,True,True,True,True,True,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,12,71,True,True,True,True,True,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,13,77,True,True,True,True,True,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,14,84,True,True,True,True,True,True,full_frame
+2,free (3).MP4,YOU FREE TODAY,15,90,True,True,False,True,False,True,left_wrist_crop
+2,free (3).MP4,YOU FREE TODAY,16,97,True,False,False,False,False,True,none
+3,free (4).MP4,YOU FREE TODAY,1,0,True,False,False,False,False,True,none
+3,free (4).MP4,YOU FREE TODAY,2,5,True,False,False,False,False,True,none
+3,free (4).MP4,YOU FREE TODAY,3,10,True,False,False,False,False,True,none
+3,free (4).MP4,YOU FREE TODAY,4,16,True,False,False,False,False,True,none
+3,free (4).MP4,YOU FREE TODAY,5,21,True,False,True,True,False,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,6,27,True,True,True,True,True,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,7,32,True,True,True,True,True,True,full_frame+left_wrist_crop
+3,free (4).MP4,YOU FREE TODAY,8,37,True,True,True,True,True,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,9,43,True,True,True,True,True,True,full_frame+left_wrist_crop
+3,free (4).MP4,YOU FREE TODAY,10,48,True,True,True,True,True,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,11,54,True,False,False,False,False,True,none
+3,free (4).MP4,YOU FREE TODAY,12,59,True,True,True,True,True,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,13,64,True,True,True,True,True,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,14,70,True,True,True,True,True,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,15,75,True,True,True,True,True,True,full_frame
+3,free (4).MP4,YOU FREE TODAY,16,81,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,1,0,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,2,7,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,3,15,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,4,23,True,True,True,True,True,True,full_frame+right_wrist_crop
+4,free (5).MP4,YOU FREE TODAY,5,30,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,6,38,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,7,46,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,8,54,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,9,61,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,10,69,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,11,77,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,12,85,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,13,92,True,True,False,True,False,True,left_wrist_crop
+4,free (5).MP4,YOU FREE TODAY,14,100,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,15,108,True,True,True,True,True,True,full_frame
+4,free (5).MP4,YOU FREE TODAY,16,116,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,1,0,True,False,False,False,False,True,none
+5,free.MP4,YOU FREE TODAY,2,6,True,False,False,False,False,True,none
+5,free.MP4,YOU FREE TODAY,3,13,True,True,False,True,False,True,left_wrist_crop
+5,free.MP4,YOU FREE TODAY,4,20,True,True,False,True,False,True,left_wrist_crop
+5,free.MP4,YOU FREE TODAY,5,26,True,True,False,True,False,True,left_wrist_crop
+5,free.MP4,YOU FREE TODAY,6,33,True,True,True,True,True,True,full_frame+left_wrist_crop
+5,free.MP4,YOU FREE TODAY,7,40,True,True,True,True,True,True,full_frame+left_wrist_crop
+5,free.MP4,YOU FREE TODAY,8,46,True,True,True,True,True,True,full_frame+left_wrist_crop
+5,free.MP4,YOU FREE TODAY,9,53,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,10,60,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,11,66,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,12,73,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,13,80,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,14,86,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,15,93,True,True,True,True,True,True,full_frame
+5,free.MP4,YOU FREE TODAY,16,100,True,True,True,True,True,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,1,0,True,True,True,True,True,True,full_frame+left_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,2,6,True,True,True,True,True,True,full_frame+left_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,3,12,True,True,True,True,True,True,full_frame+left_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,4,18,True,True,True,True,True,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,5,25,True,True,True,True,True,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,6,31,True,False,True,True,False,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,7,37,True,True,True,True,True,True,full_frame+right_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,8,43,True,True,True,True,True,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,9,50,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,10,56,True,True,False,True,False,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,11,62,True,True,False,True,False,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,12,68,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,13,75,True,False,True,True,False,True,full_frame
+6,MVI_6209.MP4,YOU HIDE SOMETHING,14,81,True,True,True,True,True,True,full_frame+right_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,15,87,True,True,True,True,True,True,full_frame+left_wrist_crop
+6,MVI_6209.MP4,YOU HIDE SOMETHING,16,94,True,True,True,True,True,True,full_frame+left_wrist_crop
+7,MVI_6507.MP4,YOU HIDE SOMETHING,1,0,True,False,False,False,False,True,none
+7,MVI_6507.MP4,YOU HIDE SOMETHING,2,5,True,False,False,False,False,True,none
+7,MVI_6507.MP4,YOU HIDE SOMETHING,3,10,True,False,False,False,False,True,none
+7,MVI_6507.MP4,YOU HIDE SOMETHING,4,16,True,False,False,False,False,True,none
+7,MVI_6507.MP4,YOU HIDE SOMETHING,5,21,True,False,True,True,False,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,6,27,True,False,True,True,False,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,7,32,True,False,True,True,False,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,8,38,True,True,True,True,True,True,full_frame+right_wrist_crop
+7,MVI_6507.MP4,YOU HIDE SOMETHING,9,43,True,True,True,True,True,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,10,49,True,True,True,True,True,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,11,54,True,True,True,True,True,True,full_frame+left_wrist_crop
+7,MVI_6507.MP4,YOU HIDE SOMETHING,12,60,True,True,True,True,True,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,13,65,True,True,True,True,True,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,14,71,True,False,True,True,False,True,full_frame
+7,MVI_6507.MP4,YOU HIDE SOMETHING,15,76,True,False,False,False,False,True,none
+7,MVI_6507.MP4,YOU HIDE SOMETHING,16,82,True,False,False,False,False,True,none
+8,MVI_6685.MP4,YOU HIDE SOMETHING,1,0,True,False,False,False,False,True,none
+8,MVI_6685.MP4,YOU HIDE SOMETHING,2,5,True,False,False,False,False,True,none
+8,MVI_6685.MP4,YOU HIDE SOMETHING,3,11,True,False,False,False,False,True,none
+8,MVI_6685.MP4,YOU HIDE SOMETHING,4,17,True,False,False,False,False,True,none
+8,MVI_6685.MP4,YOU HIDE SOMETHING,5,22,True,False,False,False,False,True,none
+8,MVI_6685.MP4,YOU HIDE SOMETHING,6,28,True,False,True,True,False,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,7,34,True,False,True,True,False,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,8,40,True,False,True,True,False,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,9,45,True,True,True,True,True,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,10,51,True,False,True,True,False,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,11,57,True,True,True,True,True,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,12,63,True,True,True,True,True,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,13,68,True,False,False,False,False,True,none
+8,MVI_6685.MP4,YOU HIDE SOMETHING,14,74,True,True,True,True,True,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,15,80,True,True,True,True,True,True,full_frame
+8,MVI_6685.MP4,YOU HIDE SOMETHING,16,86,True,True,False,True,False,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,1,0,True,False,False,False,False,True,none
+9,MVI_6817.MP4,YOU HIDE SOMETHING,2,6,True,False,False,False,False,True,none
+9,MVI_6817.MP4,YOU HIDE SOMETHING,3,13,True,False,False,False,False,True,none
+9,MVI_6817.MP4,YOU HIDE SOMETHING,4,20,True,False,True,True,False,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,5,26,True,True,True,True,True,True,full_frame+right_wrist_crop
+9,MVI_6817.MP4,YOU HIDE SOMETHING,6,33,True,False,True,True,False,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,7,40,True,True,True,True,True,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,8,46,True,True,True,True,True,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,9,53,True,True,False,True,False,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,10,60,True,True,True,True,True,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,11,66,True,True,False,True,False,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,12,73,True,True,False,True,False,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,13,80,True,True,True,True,True,True,full_frame
+9,MVI_6817.MP4,YOU HIDE SOMETHING,14,86,True,False,False,False,False,True,none
+9,MVI_6817.MP4,YOU HIDE SOMETHING,15,93,True,False,False,False,False,True,none
+9,MVI_6817.MP4,YOU HIDE SOMETHING,16,100,True,False,False,False,False,True,none
+10,MVI_6958.MP4,YOU HIDE SOMETHING,1,0,True,False,False,False,False,True,none
+10,MVI_6958.MP4,YOU HIDE SOMETHING,2,7,True,False,False,False,False,True,none
+10,MVI_6958.MP4,YOU HIDE SOMETHING,3,14,True,False,False,False,False,True,none
+10,MVI_6958.MP4,YOU HIDE SOMETHING,4,21,True,False,True,True,False,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,5,28,True,True,True,True,True,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,6,35,True,True,True,True,True,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,7,42,True,True,True,True,True,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,8,49,True,True,True,True,True,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,9,56,True,True,False,True,False,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,10,63,True,True,True,True,True,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,11,70,True,True,True,True,True,True,full_frame+right_wrist_crop
+10,MVI_6958.MP4,YOU HIDE SOMETHING,12,77,True,True,True,True,True,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,13,84,True,True,False,True,False,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,14,91,True,False,True,True,False,True,full_frame
+10,MVI_6958.MP4,YOU HIDE SOMETHING,15,98,True,False,False,False,False,True,none
+10,MVI_6958.MP4,YOU HIDE SOMETHING,16,105,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,1,0,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,2,7,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,3,15,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,4,23,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,5,30,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,6,38,True,False,True,True,False,True,right_wrist_crop
+11,bring water for me (1).MP4,BRING WATER ME,7,46,True,False,True,True,False,True,full_frame
+11,bring water for me (1).MP4,BRING WATER ME,8,53,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,9,61,True,False,True,True,False,True,full_frame
+11,bring water for me (1).MP4,BRING WATER ME,10,69,True,False,True,True,False,True,full_frame
+11,bring water for me (1).MP4,BRING WATER ME,11,76,True,False,True,True,False,True,full_frame
+11,bring water for me (1).MP4,BRING WATER ME,12,84,True,False,True,True,False,True,full_frame
+11,bring water for me (1).MP4,BRING WATER ME,13,92,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,14,99,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,15,107,True,False,False,False,False,True,none
+11,bring water for me (1).MP4,BRING WATER ME,16,115,True,False,False,False,False,True,none
+12,bring water for me (3).MP4,BRING WATER ME,1,0,True,False,False,False,False,True,none
+12,bring water for me (3).MP4,BRING WATER ME,2,6,True,False,False,False,False,True,none
+12,bring water for me (3).MP4,BRING WATER ME,3,12,True,False,False,False,False,True,none
+12,bring water for me (3).MP4,BRING WATER ME,4,18,True,False,False,False,False,True,none
+12,bring water for me (3).MP4,BRING WATER ME,5,24,True,False,True,True,False,True,full_frame
+12,bring water for me (3).MP4,BRING WATER ME,6,30,True,False,True,True,False,True,full_frame
+12,bring water for me (3).MP4,BRING WATER ME,7,36,True,False,False,False,False,True,none
+12,bring water for me (3).MP4,BRING WATER ME,8,42,True,False,False,False,False,True,none
+12,bring water for me (3).MP4,BRING WATER ME,9,48,True,False,True,True,False,True,right_wrist_crop
+12,bring water for me (3).MP4,BRING WATER ME,10,54,True,False,True,True,False,True,full_frame
+12,bring water for me (3).MP4,BRING WATER ME,11,60,True,False,True,True,False,True,full_frame
+12,bring water for me (3).MP4,BRING WATER ME,12,66,True,False,True,True,False,True,full_frame
+12,bring water for me (3).MP4,BRING WATER ME,13,72,True,False,True,True,False,True,full_frame
+12,bring water for me (3).MP4,BRING WATER ME,14,78,True,False,True,True,False,True,full_frame
+12,bring water for me (3).MP4,BRING WATER ME,15,84,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+12,bring water for me (3).MP4,BRING WATER ME,16,90,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,1,0,True,False,False,False,False,True,none
+13,bring water for me (4).MP4,BRING WATER ME,2,5,True,False,False,False,False,True,none
+13,bring water for me (4).MP4,BRING WATER ME,3,11,True,False,False,False,False,True,none
+13,bring water for me (4).MP4,BRING WATER ME,4,17,True,False,False,False,False,True,none
+13,bring water for me (4).MP4,BRING WATER ME,5,23,True,False,False,False,False,True,none
+13,bring water for me (4).MP4,BRING WATER ME,6,29,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,7,35,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,8,41,True,False,False,False,False,True,none
+13,bring water for me (4).MP4,BRING WATER ME,9,47,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,10,53,True,False,True,True,False,True,right_wrist_crop
+13,bring water for me (4).MP4,BRING WATER ME,11,59,True,True,True,True,True,True,full_frame+left_wrist_crop
+13,bring water for me (4).MP4,BRING WATER ME,12,65,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,13,71,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,14,77,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,15,83,True,False,True,True,False,True,full_frame
+13,bring water for me (4).MP4,BRING WATER ME,16,89,True,False,False,False,False,True,none
+14,bring water for me (5).MP4,BRING WATER ME,1,0,True,False,False,False,False,True,none
+14,bring water for me (5).MP4,BRING WATER ME,2,6,True,False,False,False,False,True,none
+14,bring water for me (5).MP4,BRING WATER ME,3,12,True,False,False,False,False,True,none
+14,bring water for me (5).MP4,BRING WATER ME,4,19,True,False,False,False,False,True,none
+14,bring water for me (5).MP4,BRING WATER ME,5,25,True,False,False,False,False,True,none
+14,bring water for me (5).MP4,BRING WATER ME,6,32,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,7,38,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,8,45,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,9,51,True,True,True,True,True,True,full_frame+right_wrist_crop
+14,bring water for me (5).MP4,BRING WATER ME,10,58,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,11,64,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,12,71,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,13,77,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,14,84,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,15,90,True,False,True,True,False,True,full_frame
+14,bring water for me (5).MP4,BRING WATER ME,16,97,True,False,True,True,False,True,full_frame
+15,bring water for me (8).MP4,BRING WATER ME,1,0,True,True,True,True,True,True,full_frame+left_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,2,6,True,True,True,True,True,True,full_frame+left_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,3,12,True,True,True,True,True,True,full_frame+left_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,4,19,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,5,25,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,6,32,True,True,False,True,False,True,left_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,7,38,True,False,True,True,False,True,right_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,8,44,True,True,False,True,False,True,full_frame
+15,bring water for me (8).MP4,BRING WATER ME,9,51,True,True,True,True,True,True,full_frame
+15,bring water for me (8).MP4,BRING WATER ME,10,57,True,True,True,True,True,True,full_frame+left_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,11,64,True,True,True,True,True,True,full_frame+right_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,12,70,True,True,True,True,True,True,full_frame
+15,bring water for me (8).MP4,BRING WATER ME,13,76,True,True,True,True,True,True,full_frame+right_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,14,83,True,True,True,True,True,True,full_frame+right_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,15,89,True,True,True,True,True,True,full_frame+right_wrist_crop
+15,bring water for me (8).MP4,BRING WATER ME,16,96,True,True,True,True,True,True,full_frame+right_wrist_crop
+16,cannot help.MP4,I HELP YOU,1,0,True,True,True,True,True,True,full_frame
+16,cannot help.MP4,I HELP YOU,2,6,True,True,True,True,True,True,full_frame
+16,cannot help.MP4,I HELP YOU,3,12,True,True,True,True,True,True,full_frame
+16,cannot help.MP4,I HELP YOU,4,18,True,True,True,True,True,True,full_frame+right_wrist_crop
+16,cannot help.MP4,I HELP YOU,5,25,True,True,True,True,True,True,full_frame
+16,cannot help.MP4,I HELP YOU,6,31,True,True,False,True,False,True,full_frame
+16,cannot help.MP4,I HELP YOU,7,37,True,True,True,True,True,True,full_frame
+16,cannot help.MP4,I HELP YOU,8,43,True,False,True,True,False,True,full_frame
+16,cannot help.MP4,I HELP YOU,9,50,True,True,True,True,True,True,full_frame
+16,cannot help.MP4,I HELP YOU,10,56,True,True,True,True,True,True,full_frame
+16,cannot help.MP4,I HELP YOU,11,62,True,True,True,True,True,True,full_frame+right_wrist_crop
+16,cannot help.MP4,I HELP YOU,12,68,True,True,True,True,True,True,full_frame+left_wrist_crop
+16,cannot help.MP4,I HELP YOU,13,75,True,True,False,True,False,True,left_wrist_crop
+16,cannot help.MP4,I HELP YOU,14,81,True,True,True,True,True,True,full_frame+right_wrist_crop
+16,cannot help.MP4,I HELP YOU,15,87,True,False,False,False,False,True,none
+16,cannot help.MP4,I HELP YOU,16,94,True,True,True,True,True,True,full_frame+right_wrist_crop
+17,help (2).MP4,I HELP YOU,1,0,True,False,False,False,False,True,none
+17,help (2).MP4,I HELP YOU,2,5,True,False,False,False,False,True,none
+17,help (2).MP4,I HELP YOU,3,10,True,False,False,False,False,True,none
+17,help (2).MP4,I HELP YOU,4,15,True,False,False,False,False,True,none
+17,help (2).MP4,I HELP YOU,5,20,True,False,False,False,False,True,none
+17,help (2).MP4,I HELP YOU,6,25,True,False,True,True,False,True,full_frame
+17,help (2).MP4,I HELP YOU,7,30,True,True,True,True,True,True,full_frame+left_wrist_crop
+17,help (2).MP4,I HELP YOU,8,35,True,True,True,True,True,True,full_frame+left_wrist_crop
+17,help (2).MP4,I HELP YOU,9,40,True,False,False,False,False,True,none
+17,help (2).MP4,I HELP YOU,10,45,True,False,False,False,False,True,none
+17,help (2).MP4,I HELP YOU,11,50,True,True,True,True,True,True,full_frame+left_wrist_crop
+17,help (2).MP4,I HELP YOU,12,55,True,True,True,True,True,True,full_frame+right_wrist_crop
+17,help (2).MP4,I HELP YOU,13,60,True,True,True,True,True,True,full_frame+right_wrist_crop
+17,help (2).MP4,I HELP YOU,14,65,True,True,True,True,True,True,full_frame+right_wrist_crop
+17,help (2).MP4,I HELP YOU,15,70,True,True,True,True,True,True,full_frame+right_wrist_crop
+17,help (2).MP4,I HELP YOU,16,75,True,True,False,True,False,True,full_frame
+18,help (3).MP4,I HELP YOU,1,0,True,True,False,True,False,True,full_frame
+18,help (3).MP4,I HELP YOU,2,6,True,False,False,False,False,True,none
+18,help (3).MP4,I HELP YOU,3,13,True,False,False,False,False,True,none
+18,help (3).MP4,I HELP YOU,4,20,True,False,False,False,False,True,none
+18,help (3).MP4,I HELP YOU,5,27,True,False,True,True,False,True,full_frame
+18,help (3).MP4,I HELP YOU,6,34,True,False,True,True,False,True,full_frame
+18,help (3).MP4,I HELP YOU,7,41,True,True,True,True,True,True,full_frame+left_wrist_crop
+18,help (3).MP4,I HELP YOU,8,48,True,True,True,True,True,True,full_frame+right_wrist_crop
+18,help (3).MP4,I HELP YOU,9,55,True,True,True,True,True,True,full_frame+right_wrist_crop
+18,help (3).MP4,I HELP YOU,10,62,True,True,True,True,True,True,full_frame+left_wrist_crop
+18,help (3).MP4,I HELP YOU,11,69,True,True,True,True,True,True,full_frame+left_wrist_crop
+18,help (3).MP4,I HELP YOU,12,76,True,False,True,True,False,True,full_frame
+18,help (3).MP4,I HELP YOU,13,83,True,True,True,True,True,True,full_frame
+18,help (3).MP4,I HELP YOU,14,90,True,True,True,True,True,True,full_frame
+18,help (3).MP4,I HELP YOU,15,97,True,True,True,True,True,True,full_frame+right_wrist_crop
+18,help (3).MP4,I HELP YOU,16,104,True,True,True,True,True,True,full_frame
+19,help (4).MP4,I HELP YOU,1,0,True,False,False,False,False,True,none
+19,help (4).MP4,I HELP YOU,2,6,True,False,False,False,False,True,none
+19,help (4).MP4,I HELP YOU,3,12,True,False,False,False,False,True,none
+19,help (4).MP4,I HELP YOU,4,18,True,True,True,True,True,True,full_frame+left_wrist_crop
+19,help (4).MP4,I HELP YOU,5,24,True,True,True,True,True,True,full_frame+left_wrist_crop
+19,help (4).MP4,I HELP YOU,6,30,True,False,False,False,False,True,none
+19,help (4).MP4,I HELP YOU,7,36,True,True,True,True,True,True,full_frame+left_wrist_crop
+19,help (4).MP4,I HELP YOU,8,42,True,True,True,True,True,True,full_frame
+19,help (4).MP4,I HELP YOU,9,48,True,False,False,False,False,True,none
+19,help (4).MP4,I HELP YOU,10,54,True,True,True,True,True,True,full_frame
+19,help (4).MP4,I HELP YOU,11,60,True,True,True,True,True,True,full_frame
+19,help (4).MP4,I HELP YOU,12,66,True,False,True,True,False,True,full_frame
+19,help (4).MP4,I HELP YOU,13,72,True,True,True,True,True,True,full_frame
+19,help (4).MP4,I HELP YOU,14,78,True,True,True,True,True,True,full_frame
+19,help (4).MP4,I HELP YOU,15,84,True,True,False,True,False,True,left_wrist_crop
+19,help (4).MP4,I HELP YOU,16,91,True,True,True,True,True,True,full_frame+right_wrist_crop
+20,help (5).MP4,I HELP YOU,1,0,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+20,help (5).MP4,I HELP YOU,2,6,True,True,True,True,True,True,full_frame+left_wrist_crop
+20,help (5).MP4,I HELP YOU,3,13,True,True,True,True,True,True,full_frame+left_wrist_crop
+20,help (5).MP4,I HELP YOU,4,19,True,True,True,True,True,True,full_frame+left_wrist_crop
+20,help (5).MP4,I HELP YOU,5,26,True,True,True,True,True,True,full_frame+right_wrist_crop
+20,help (5).MP4,I HELP YOU,6,32,True,True,True,True,True,True,full_frame
+20,help (5).MP4,I HELP YOU,7,39,True,False,True,True,False,True,full_frame
+20,help (5).MP4,I HELP YOU,8,45,True,True,True,True,True,True,full_frame
+20,help (5).MP4,I HELP YOU,9,52,True,True,False,True,False,True,left_wrist_crop
+20,help (5).MP4,I HELP YOU,10,58,True,True,True,True,True,True,full_frame+left_wrist_crop
+20,help (5).MP4,I HELP YOU,11,65,True,False,False,False,False,True,none
+20,help (5).MP4,I HELP YOU,12,71,True,True,True,True,True,True,full_frame
+20,help (5).MP4,I HELP YOU,13,78,True,True,True,True,True,True,full_frame+left_wrist_crop
+20,help (5).MP4,I HELP YOU,14,84,True,True,True,True,True,True,full_frame
+20,help (5).MP4,I HELP YOU,15,91,True,True,False,True,False,True,left_wrist_crop
+20,help (5).MP4,I HELP YOU,16,98,True,True,True,True,True,True,full_frame
+21,help.MP4,I HELP YOU,1,0,True,False,False,False,False,True,none
+21,help.MP4,I HELP YOU,2,7,True,False,False,False,False,True,none
+21,help.MP4,I HELP YOU,3,14,True,False,False,False,False,True,none
+21,help.MP4,I HELP YOU,4,21,True,False,False,False,False,True,none
+21,help.MP4,I HELP YOU,5,29,True,False,True,True,False,True,full_frame
+21,help.MP4,I HELP YOU,6,36,True,False,True,True,False,True,full_frame
+21,help.MP4,I HELP YOU,7,43,True,True,True,True,True,True,full_frame
+21,help.MP4,I HELP YOU,8,50,True,False,False,False,False,True,none
+21,help.MP4,I HELP YOU,9,58,True,False,False,False,False,True,none
+21,help.MP4,I HELP YOU,10,65,True,True,True,True,True,True,full_frame
+21,help.MP4,I HELP YOU,11,72,True,True,True,True,True,True,full_frame
+21,help.MP4,I HELP YOU,12,79,True,True,True,True,True,True,full_frame
+21,help.MP4,I HELP YOU,13,87,True,True,True,True,True,True,full_frame
+21,help.MP4,I HELP YOU,14,94,True,False,False,False,False,True,none
+21,help.MP4,I HELP YOU,15,101,True,True,True,True,True,True,full_frame+right_wrist_crop
+21,help.MP4,I HELP YOU,16,109,True,False,False,False,False,True,none
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,1,0,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,2,7,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,3,14,True,True,False,True,False,True,full_frame
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,4,21,True,True,True,True,True,True,full_frame+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,5,29,True,True,True,True,True,True,full_frame+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,6,36,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,7,43,True,True,True,True,True,True,full_frame
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,8,50,True,True,True,True,True,True,full_frame+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,9,58,True,True,True,True,True,True,left_wrist_crop+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,10,65,True,False,False,False,False,True,none
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,11,72,True,True,True,True,True,True,full_frame+left_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,12,79,True,True,True,True,True,True,full_frame
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,13,87,True,True,False,True,False,True,left_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,14,94,True,True,True,True,True,True,full_frame+right_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,15,101,True,True,True,True,True,True,full_frame+left_wrist_crop
+22,can you repeat that please (1).MP4,YOU REPEAT PLEASE,16,109,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,1,0,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,2,7,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,3,14,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,4,21,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,5,28,True,False,True,True,False,True,full_frame
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,6,36,True,False,True,True,False,True,full_frame
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,7,43,True,False,True,True,False,True,full_frame
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,8,50,True,False,True,True,False,True,full_frame
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,9,57,True,False,True,True,False,True,full_frame
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,10,64,True,False,True,True,False,True,full_frame
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,11,72,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,12,79,True,False,True,True,False,True,full_frame
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,13,86,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,14,93,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,15,100,True,False,False,False,False,True,none
+23,can you repeat that please (3).MP4,YOU REPEAT PLEASE,16,108,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,1,0,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,2,6,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,3,12,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,4,18,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,5,24,True,False,True,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,6,30,True,False,True,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,7,36,True,True,False,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,8,42,True,False,True,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,9,48,True,False,True,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,10,54,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,11,60,True,False,True,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,12,66,True,False,True,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,13,72,True,False,True,True,False,True,full_frame
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,14,78,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,15,84,True,False,False,False,False,True,none
+24,can you repeat that please (4).MP4,YOU REPEAT PLEASE,16,91,True,False,False,False,False,True,none
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,1,0,True,False,False,False,False,True,none
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,2,6,True,False,False,False,False,True,none
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,3,13,True,False,False,False,False,True,none
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,4,19,True,False,False,False,False,True,none
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,5,26,True,False,True,True,False,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,6,33,True,False,True,True,False,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,7,39,True,False,True,True,False,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,8,46,True,False,True,True,False,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,9,52,True,True,True,True,True,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,10,59,True,True,True,True,True,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,11,66,True,True,True,True,True,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,12,72,True,True,True,True,True,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,13,79,True,True,False,True,False,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,14,85,True,False,True,True,False,True,full_frame
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,15,92,True,True,True,True,True,True,full_frame+left_wrist_crop
+25,can you repeat that please (5).MP4,YOU REPEAT PLEASE,16,99,True,False,False,False,False,True,none
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,1,0,True,False,False,False,False,True,none
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,2,6,True,False,False,False,False,True,none
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,3,13,True,False,False,False,False,True,none
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,4,20,True,False,False,False,False,True,none
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,5,26,True,False,True,True,False,True,full_frame
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,6,33,True,False,True,True,False,True,full_frame
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,7,40,True,False,False,False,False,True,none
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,8,46,True,False,False,False,False,True,none
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,9,53,True,False,True,True,False,True,full_frame
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,10,60,True,False,True,True,False,True,right_wrist_crop
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,11,66,True,False,True,True,False,True,full_frame
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,12,73,True,False,True,True,False,True,right_wrist_crop
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,13,80,True,False,True,True,False,True,full_frame
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,14,86,True,False,True,True,False,True,full_frame
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,15,93,True,False,True,True,False,True,full_frame
+26,can you repeat that please (6).MP4,YOU REPEAT PLEASE,16,100,True,False,True,True,False,True,full_frame

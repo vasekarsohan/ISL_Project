@@ -1,0 +1,27 @@
+# Include only the application and its serving artifacts.
+**
+!requirements.runtime.txt
+!frontend/
+!frontend/index.html
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/vite.config.js
+!frontend/src/
+!frontend/src/**
+!signbridge/
+!signbridge/**
+!models/
+!models/word/
+!models/word/word_motion_v2.joblib
+!models/sentence/
+!models/sentence/sentence_motion_v2.joblib
+!data/
+!data/production/
+!data/production/isl_motion.npz
+!reports/
+!reports/model_benchmark/
+!reports/model_benchmark/word_results.json
+!reports/model_benchmark/sentence_results.json
+
+**/__pycache__/
+**/*.py[cod]

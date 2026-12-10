@@ -1,0 +1,98 @@
+label,video_path,previously_mapped,extra_trees,bigru,tcn
+YOU FREE TODAY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you free today/are you free today.mp4,False,YOU HIDE SOMETHING,YOU HIDE SOMETHING,YOU HIDE SOMETHING
+YOU HIDE SOMETHING,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you hiding something/MVI_6507.MP4,True,HE SHE MY FRIEND,WHICH COLLEGE SCHOOL YOU FROM,HOW THINGS
+BRING WATER ME,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/bring water for me/bring water for me (5).MP4,True,I HUNGRY,YOU DO IT,YOU DO IT
+I HELP YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/can i help you (2).mp4,False,HOW I HELP YOU,DO YOU NEED SOMETHING,SERVE FOOD
+YOU REPEAT PLEASE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can you repeat that please/can you repeat that please (6).MP4,True,WHY YOU CRY,TURN ON LIGHT TURN OFF LIGHT,TURN ON LIGHT TURN OFF LIGHT
+COMB YOU HAIR,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/comb your hair/comb (2).MP4,True,COMB YOU HAIR,DONOT BE STUBBORN,DO NOT MAKE ME ANGRY
+CONGRATULATIIONS,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/congratulations/congratulations.mp4,False,YOUR FOOD,CONGRATULATIIONS,DO ME FAVOUR
+YOU PLEASE TALK SLOWER,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/could you please talk slower/could you please talk slower (2).mp4,False,HOW I HELP YOU,IT DO NOT MAKE ANY DIFFERENCE TO ME,SERVE FOOD
+DO ME FAVOUR,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do me a favour/do me a favour (2).mp4,False,I STOPPED BY SOMEONE,I HELP YOU,I NOT HELP YOU THERE
+DONOT ABUSE HIM,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not abuse him/abuse (3).MP4,True,TELL ME TRUTH,TELL ME TRUTH,DO NOT MAKE ME ANGRY
+DONOT BE STUBBORN,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not be stubborn/stubborn (4).MP4,True,DONOT BE STUBBORN,LET HIM TAKE TIME,DO NOT TAKE IT HEART
+DONOT HURT ME,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not hurt me/hurt.MP4,True,YOUR FOOD,TURN ON LIGHT TURN OFF LIGHT,DONOT HURT ME
+DO NOT MAKE ME ANGRY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not make me angry/do not make me angry.mp4,False,I AFRAID THAT,I AFRAID THAT,I AFRAID THAT
+DO NOT TAKE IT HEART,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not take it to the heart/heart (5).MP4,True,DO NOT MAKE ME ANGRY,I AFRAID THAT,I SUFFERING FROM FEVER
+DO NOT WORRY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not worry/MVI_6633.MP4,True,DO NOT MAKE ME ANGRY,TAKE CARE OF YOURSELF,DO NOT MAKE ME ANGRY
+DO YOU NEED SOMETHING,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do you need something/something.MP4,True,TRY TO UNDERSTAND,WHAT YOU WANT,HE CAME TRAIN
+GO SLEEP,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/sleep (2).MP4,True,HOW I TRUST YOU,DO NOT MAKE ME ANGRY,DO NOT MAKE ME ANGRY
+YOUR FOOD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/had your food/food (2).MP4,True,YOU BAD,YOU BAD,YOU BAD
+HE CAME TRAIN,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he came by train/he came by train (2).mp4,False,DO YOU NEED SOMETHING,COMB YOU HAIR,SERVE FOOD
+HE GO  INTO  ROOM,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/He is going into the room/room.MP4,True,DO NOT MAKE ME ANGRY,YOU PLEASE TALK SLOWER,POUR SOME MORE WATER INTO THE GLASS
+HE ON WAY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he is on the way/he is on the way (2).mp4,False,HE CAME TRAIN,YOU FREE TODAY,HE CAME TRAIN
+HE SHE MY FRIEND,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he she is my friend/heshe is my friend.mp4,False,WHERE YOU FROM,COMB YOU HAIR,I LIKE YOU I LOVE YOU
+HE COMING TODAY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he would be coming today/today (3).MP4,True,HE COMING TODAY,HE SHE MY FRIEND,HE COMING TODAY
+HELP ME,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/help me/help me (1).MP4,True,HELP ME,WE ALL WITH YOU,WE GO OUTSIDE
+HI HOW YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/hi how are you/hi how are you (2).mp4,False,I REALLY APPRECIATE IT,BRING WATER ME,IT DO NOT MAKE ANY DIFFERENCE TO ME
+HOW THINGS,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how are things/things (4).MP4,True,DONOT ABUSE HIM,I AFRAID THAT,I SUFFERING FROM FEVER
+HOW I HELP YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i help you/how can i help you (4).MP4,True,I NOT HELP YOU THERE,I HELP YOU,I HELP YOU
+HOW I TRUST YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i trust you/trust (2).MP4,True,TAKE CARE OF YOURSELF,DO NOT WORRY,I AM SO SORRY TO HEAR THAT
+HOW DARE YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how dare you/dare (3).MP4,True,HOW DARE YOU,I PROMISE,HELP ME
+HOW OLD YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how old are you/how old are you (7).MP4,True,WHAT DO YOU THINK,WHAT YOU DO,WHAT DO YOU THINK
+I (AGE),dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am (age)/i am (age) (2).MP4,True,I FEELING COLD,I (AGE),I (AGE)
+I AFRAID THAT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am afraid of that/i am afraid of that.mp4,False,WHY YOU ANGRY,YOU GOOD,WHAT YOUR PHONE NUMBER
+I CRY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am crying/i am crying (5).MP4,True,CONGRATULATIIONS,YOU GOOD,I (AGE)
+I FEELING BORED,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling bored/bored (2).MP4,True,I HELP YOU,I TIRED,I TIRED
+I FEELING COLD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling cold/i am feeling cold.mp4,False,CONGRATULATIIONS,YOU GOOD,YOU GOOD
+I FINE. THANK YOU SIR,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am fine. thank you sir/fine thank (2).MP4,True,I FINE. THANK YOU SIR,I FINE. THANK YOU SIR,I FINE. THANK YOU SIR
+I HUNGRY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am hungry/i am hungry   (6).MP4,True,I NEED WATER,I HUNGRY,I FEELING COLD
+I IN DILEMMA WHAT TO DO,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am in dilemma what to do/dilemma (3).MP4,True,COMB YOU HAIR,COMB YOU HAIR,HE SHE MY FRIEND
+I NOT REALLY SURE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am not really sure/really sure (3).MP4,True,WHO YOU,I NOT REALLY SURE,I NOT REALLY SURE
+I REALLY GRATEFUL,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am really grateful/MVI_6395.MP4,True,I REALLY GRATEFUL,I REALLY GRATEFUL,I REALLY GRATEFUL
+I SITTING IN THE CLASS,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am sitting in the class/sitting (2).MP4,True,I SITTING IN THE CLASS,I ENJOYED A LOT,I PROMISE
+I AM SO SORRY TO HEAR THAT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am so sorry to hear that/sorry hear (5).MP4,True,I AM SO SORRY TO HEAR THAT,HOW OLD YOU,I AM SO SORRY TO HEAR THAT
+I SUFFERING FROM FEVER,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am suffering from fever/fever (2).MP4,True,DO NOT TAKE IT HEART,I AM SO SORRY TO HEAR THAT,I GOT HURT
+I TIRED,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am tired/tired (3).MP4,True,I FEELING BORED,I TIRED,YOU HIDE SOMETHING
+I VERY HAPPY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am very happy/very happy (4).MP4,True,I REALLY GRATEFUL,I REALLY GRATEFUL,HELP ME
+I NOT HELP YOU THERE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i can not help you there/MVI_6854.MP4,True,I NOT HELP YOU THERE,DO ME FAVOUR,I REALLY GRATEFUL
+I DONOT AGREE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not agree/agree (4).MP4,True,YOU FREE TODAY,"YOU DO ANYTHING, I DO NOT CARE",I SUFFERING FROM FEVER
+I DO NOT LIKE IT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not like it/i do not like it.mp4,False,DONOT ABUSE HIM,I HELP YOU,HOW I HELP YOU
+I DO NOT MEAN IT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not mean it/i do not mean it.mp4,False,DONOT ABUSE HIM,HE CAME TRAIN,WHICH COLLEGE SCHOOL YOU FROM
+I ENJOYED A LOT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/enjoyed (2).MP4,True,THANK YOU SO MUCH,I ENJOYED A LOT,THANK YOU SO MUCH
+I GOT HURT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i got hurt/got hurt (4).MP4,True,I NEED WATER,I AM SO SORRY TO HEAR THAT,I GOT HURT
+I LIKE YOU I LOVE YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/MVI_6956.MP4,True,IT NICE CHAT WITH YOU,I LIKE YOU I LOVE YOU,I SUFFERING FROM FEVER
+I NEED WATER,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i need water/i need water 2.mp4,False,I VERY HAPPY,BRING WATER ME,BRING WATER ME
+I PROMISE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i promise/promise (3).MP4,True,I PROMISE,I PROMISE,I PROMISE
+I REALLY APPRECIATE IT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i really appreciate it/i really appreciate it (1).mp4,False,I STOPPED BY SOMEONE,I NOT HELP YOU THERE,YOU REPEAT PLEASE
+I SOMEHOW GOT KNOW ABOUT IT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i somehow got to know about it/somehow (3).MP4,True,I NEED WATER,POUR SOME MORE WATER INTO THE GLASS,YOU REPEAT PLEASE
+I STOPPED BY SOMEONE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i was stopped by some one/MVI_6504.MP4,True,HI HOW YOU,I SITTING IN THE CLASS,THANK YOU SO MUCH
+IT DO NOT MAKE ANY DIFFERENCE TO ME,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/it does not make any difference to me/difference (2).MP4,True,"YOU DO ANYTHING, I DO NOT CARE",WHY YOU CRY,WHAT YOU TELL HIM
+IT NICE CHAT WITH YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/it was nice chatting with you/MVI_6724.MP4,True,IT NICE CHAT WITH YOU,IT NICE CHAT WITH YOU,IT NICE CHAT WITH YOU
+LET HIM TAKE TIME,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/let him take time/let him take time (2).mp4,False,TRY TO UNDERSTAND,POUR SOME MORE WATER INTO THE GLASS,SPEAK SOFTLY
+MY NAME XXXXXXXX,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/my name is xxxxxxxx/my name is xxxxxxxx (6).mp4,False,I GOT HURT,YOU GOOD,HOW I HELP YOU
+NICE MEET YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/nice to meet you/nice to meet you (5).MP4,True,I REALLY GRATEFUL,I REALLY GRATEFUL,I REALLY GRATEFUL
+NOW ONWARDS HE NEVER HURT YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/now onwards he will never hurt you/now onwards he will never hurt you.mp4,False,NICE MEET YOU,DO NOT WORRY,I STOPPED BY SOMEONE
+POUR SOME MORE WATER INTO THE GLASS,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/pour some more water into the glass/pour (4).MP4,True,WE ALL WITH YOU,LET HIM TAKE TIME,POUR SOME MORE WATER INTO THE GLASS
+PREPARE BED,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/prepare the bed/prepare the bed.mp4,False,I IN DILEMMA WHAT TO DO,GO SLEEP,"YOU DO ANYTHING, I DO NOT CARE"
+SERVE FOOD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve.MP4,True,SERVE FOOD,SERVE FOOD,SERVE FOOD
+WE GO OUTSIDE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/shall we go outside/outside.MP4,True,"YOU NEED A MEDICINE, TAKE THIS ONE","YOU DO ANYTHING, I DO NOT CARE",WE GO OUTSIDE
+SPEAK SOFTLY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/softly.MP4,True,SPEAK SOFTLY,SPEAK SOFTLY,WHAT DO YOU THINK
+TAKE CARE OF YOURSELF,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/take care of yourself/take care.MP4,True,TAKE CARE OF YOURSELF,I SOMEHOW GOT KNOW ABOUT IT,DONOT BE STUBBORN
+TELL ME TRUTH,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/tell me truth/truth (4).MP4,True,I ENJOYED A LOT,DONOT ABUSE HIM,DONOT ABUSE HIM
+THANK YOU SO MUCH,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/thank you so much/thank you so much (1).MP4,True,HE CAME TRAIN,YOU WELCOME,HOW I HELP YOU
+THAT KIND YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/that is so kind of you/MVI_6722.MP4,True,DONOT HURT ME,THAT KIND YOU,I AM SO SORRY TO HEAR THAT
+THIS PLACE BEAUTIFUL,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/This place is beautiful/beautiful (3).MP4,True,THIS PLACE BEAUTIFUL,HOW DARE YOU,HOW DARE YOU
+TRY TO UNDERSTAND,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/try to understand/try to understand.mp4,False,TRY TO UNDERSTAND,TRY TO UNDERSTAND,WHAT YOU DO
+TURN ON LIGHT TURN OFF LIGHT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/turn on light turn off light/turn on lightturn off light.mp4,False,WHAT DO YOU WANT BECOME,TURN ON LIGHT TURN OFF LIGHT,I STOPPED BY SOMEONE
+WE ALL WITH YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/we are all with you/we are all with you.mp4,False,POUR SOME MORE WATER INTO THE GLASS,HE COMING TODAY,HE COMING TODAY
+WEAR SHIRT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/wear the shirt/shirt (4).MP4,True,HI HOW YOU,THIS PLACE BEAUTIFUL,THIS PLACE BEAUTIFUL
+WHAT YOU DO,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (6).MP4,True,WHAT YOU DO,WHAT YOU DO,HOW I TRUST YOU
+WHAT YOU TELL HIM,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what did you tell him/tell him (2).MP4,True,YOU DO IT,WHAT YOU TELL HIM,YOU DO IT
+WHAT DO YOU THINK,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you think/what do you think (5).MP4,True,WHAT YOU DO,WHICH COLLEGE SCHOOL YOU FROM,I SOMEHOW GOT KNOW ABOUT IT
+WHAT DO YOU WANT BECOME,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you want to become/become (2).MP4,True,WHY YOU ANGRY,I DO NOT LIKE IT,HE CAME TRAIN
+WHAT HAPPENED,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what happened/happen.MP4,True,HOW I TRUST YOU,WHAT YOUR PHONE NUMBER,HOW I TRUST YOU
+WHAT YOUR PHONE NUMBER,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what is your phone number/what is your phone number (4).MP4,True,WHAT YOU DO,WHAT YOU DO,WHAT YOU DO
+WHAT YOU WANT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what you want/what you want (4).MP4,True,WHAT DO YOU THINK,I DO NOT LIKE IT,WHAT YOU DO
+WHEN TRAIN LEAVE,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/when will the train leave/leave.MP4,True,WHEN TRAIN LEAVE,LET HIM TAKE TIME,WHICH COLLEGE SCHOOL YOU FROM
+WHERE YOU FROM,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/where are you from/where are you from (1).MP4,True,HOW I HELP YOU,I DO NOT LIKE IT,"YOU NEED A MEDICINE, TAKE THIS ONE"
+WHICH COLLEGE SCHOOL YOU FROM,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/which collegeschool are you from/which collegeschool are you from.mp4,False,HE GO  INTO  ROOM,HOW I HELP YOU,WHERE YOU FROM
+WHO YOU,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/who are you/who are you (7).mp4,False,HE GO  INTO  ROOM,I NOT REALLY SURE,I NOT REALLY SURE
+WHY YOU ANGRY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you angry/angry (3).MP4,True,DO NOT MAKE ME ANGRY,I DO NOT MEAN IT,TRY TO UNDERSTAND
+WHY YOU CRY,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you crying/why are you crying.mp4,False,YOUR FOOD,HOW I HELP YOU,WHERE YOU FROM
+WHY YOU DISAPPOINTED,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you disappointed/disappointed (2).MP4,True,YOU DO IT,DONOT HURT ME,YOU DO IT
+YOU BAD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/you are bad.mp4,False,I VERY HAPPY,YOU GOOD,YOU GOOD
+YOU GOOD,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are good/good (4).MP4,True,WHAT YOU DO,I REALLY APPRECIATE IT,YOU DO IT
+YOU WELCOME,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are welcome/welcome.MP4,True,HOW I TRUST YOU,I NOT REALLY SURE,CONGRATULATIIONS
+YOU DO IT,dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you can do it/can do (4).MP4,True,WHAT YOU DO,YOU DO IT,YOU DO IT
+"YOU DO ANYTHING, I DO NOT CARE","dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you do anything, i do not care/donotcare.MP4",True,DONOT BE STUBBORN,DO NOT TAKE IT HEART,DONOT BE STUBBORN
+"YOU NEED A MEDICINE, TAKE THIS ONE","dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you need a medicine, take this one/medicine (3).MP4",True,"YOU NEED A MEDICINE, TAKE THIS ONE","YOU NEED A MEDICINE, TAKE THIS ONE","YOU NEED A MEDICINE, TAKE THIS ONE"

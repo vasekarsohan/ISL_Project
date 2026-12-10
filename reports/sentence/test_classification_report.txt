@@ -1,0 +1,14 @@
+                       precision    recall  f1-score   support
+
+          WHAT YOU DO       0.33      1.00      0.50         1
+           SERVE FOOD       1.00      1.00      1.00         1
+I LIKE YOU I LOVE YOU       1.00      1.00      1.00         1
+         SPEAK SOFTLY       0.00      0.00      0.00         1
+             GO SLEEP       1.00      1.00      1.00         1
+              YOU BAD       0.00      0.00      0.00         1
+           I HELP YOU       1.00      1.00      1.00         1
+      I ENJOYED A LOT       1.00      1.00      1.00         1
+
+             accuracy                           0.75         8
+            macro avg       0.67      0.75      0.69         8
+         weighted avg       0.67      0.75      0.69         8
