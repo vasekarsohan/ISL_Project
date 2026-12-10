@@ -9,32 +9,214 @@ permissions:
   contents: read
 
 concurrency:
-  group: vanisetu-${{ github.workflow }}-${{ github.ref }}
+  group: vanisetu-${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  checks:
-    name: Check Python and fresh-video benchmark reports
+  quality:
+    name: Code Quality
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: python3 -m compileall -q app.py signbridge scripts apps
-      - run: python3 -m scripts.check_sentence_reports
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.runtime.txt
+      - name: Compile Python sources
+        run: python -m compileall -q app.py signbridge scripts apps
+      - name: Check for Python errors and undefined names
+        run: |
+          python -m pip install ruff==0.17.6
+          ruff check --select E9,F63,F7,F82 app.py signbridge scripts apps
 
-  verify:
-    needs: checks
-    if: github.event_name != 'push' || github.ref_type != 'branch' || github.ref_name != github.event.repository.default_branch
-    uses: ./.github/workflows/build-image.yml
+  backend:
+    name: Backend Tests
+    needs: quality
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.runtime.txt
+      - name: Install runtime dependencies
+        run: |
+          python -m pip install --timeout 120 --only-binary=:all: -r requirements.runtime.txt
+          python -m pip check
+      - name: Test FastAPI endpoints, media handling and input validation
+        run: python -m scripts.smoke_test --only backend
 
-  release:
-    needs: checks
+  frontend:
+    name: Frontend Build
+    needs: backend
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install locked dependencies and build React
+        working-directory: frontend
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          test -s dist/index.html
+          grep -q '/assets/' dist/index.html
+      - name: Save the production frontend
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vanisetu-frontend
+          path: frontend/dist/
+          if-no-files-found: error
+          retention-days: 1
+          overwrite: true
+
+  models:
+    name: Model Validation
+    needs: frontend
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.runtime.txt
+      - name: Verify fresh-video splits and recalculate reported test accuracy
+        run: python -m scripts.check_sentence_reports
+      - name: Install runtime dependencies
+        run: |
+          python -m pip install --timeout 120 --only-binary=:all: -r requirements.runtime.txt
+          python -m pip check
+      - name: Exercise both serving classifiers and all animation tracks
+        run: python -m scripts.smoke_test --only models
+
+  build:
+    name: Docker Build
+    needs: models
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Restore the React bundle at the Dockerfile stage path
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vanisetu-frontend
+          path: ${{ runner.temp }}/frontend/build/dist
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - name: Build the Linux image once
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          # Override the frontend stage with the exact bundle from Frontend Build.
+          build-contexts: frontend=${{ runner.temp }}/frontend
+          platforms: linux/amd64
+          outputs: type=docker,dest=${{ runner.temp }}/vanisetu.tar
+          tags: vanisetu:ci
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+          cache-from: type=gha,scope=vanisetu
+          cache-to: type=gha,scope=vanisetu,mode=max
+      - name: Save the image for testing and publication
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vanisetu-image
+          path: ${{ runner.temp }}/vanisetu.tar
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 1
+          overwrite: true
+
+  container:
+    name: Container Testing
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      archive_sha256: ${{ steps.tested.outputs.archive_sha256 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download the image archive
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vanisetu-image
+          path: ${{ runner.temp }}
+      - name: Load the image
+        run: docker load --input "$RUNNER_TEMP/vanisetu.tar"
+      - name: Start the container without external networking
+        run: |
+          docker run --detach --network none --name vanisetu-smoke vanisetu:ci
+          for attempt in {1..30}; do
+            status=$(docker inspect --format '{{.State.Health.Status}}' vanisetu-smoke)
+            if [[ "$status" == healthy ]]; then exit 0; fi
+            if [[ "$status" == unhealthy ]]; then break; fi
+            sleep 2
+          done
+          echo "Container failed its health check"
+          exit 1
+      - name: Test the running frontend, API, recognition, animation and FFmpeg
+        id: tested
+        run: |
+          docker exec -i vanisetu-smoke python - --require-ffmpeg \
+            --live-url http://127.0.0.1:8501 < scripts/smoke_test.py
+          echo "archive_sha256=$(sha256sum "$RUNNER_TEMP/vanisetu.tar" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - name: Show container logs on failure
+        if: failure()
+        run: docker logs vanisetu-smoke
+      - name: Remove the test container
+        if: always()
+        run: docker rm --force vanisetu-smoke || true
+
+  publish:
+    name: Publish to GHCR
+    needs: container
     if: github.event_name == 'push' && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     permissions:
-      contents: read
       packages: write
-    uses: ./.github/workflows/build-image.yml
-    with:
-      publish: true
+    steps:
+      - name: Download the image archive
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vanisetu-image
+          path: ${{ runner.temp }}
+      - name: Verify the tested archive and load the image
+        env:
+          TESTED_SHA256: ${{ needs.container.outputs.archive_sha256 }}
+        run: |
+          printf '%s  %s\n' "$TESTED_SHA256" "$RUNNER_TEMP/vanisetu.tar" | sha256sum --check
+          docker load --input "$RUNNER_TEMP/vanisetu.tar"
+          test "$(docker image inspect --format '{{index .Config.Labels "org.opencontainers.image.revision"}}' vanisetu:ci)" = "$GITHUB_SHA"
+      - name: Publish commit and latest tags
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          image="ghcr.io/${GITHUB_REPOSITORY,,}"
+          for tag in "sha-$GITHUB_SHA" latest; do
+            docker tag vanisetu:ci "$image:$tag"
+            docker push "$image:$tag"
+          done
+          echo "Published \`$image:sha-$GITHUB_SHA\` and \`$image:latest\`" >> "$GITHUB_STEP_SUMMARY"

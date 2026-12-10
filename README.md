@@ -52,14 +52,26 @@ docker run --rm --publish 127.0.0.1:8501:8501 ghcr.io/vasekarsohan/isl_project:l
 
 ## GitHub Actions
 
-The [VaniSetu CI/CD workflow](https://github.com/vasekarsohan/ISL_Project/actions/workflows/ci-cd.yml) runs on pushes, pull requests, and manual runs. It compiles Python, checks the fresh-video benchmark for data leakage across splits, and recalculates test accuracy from the saved predictions. These checks use report metadata and require no training videos.
+Open [VaniSetu CI/CD](https://github.com/vasekarsohan/ISL_Project/actions/workflows/ci-cd.yml) and select a run to see the seven jobs. Select a job to view its logs and timing.
 
-CI builds the image and runs it with external networking disabled. It verifies container health, the served React page, the API, both classifiers, every packaged animation track, video handling, and FFmpeg audio decoding. Only the external speech transcription call is mocked. Pushes to the default branch publish the tested image to GHCR with `latest` and `sha-<commit>` tags. Pull requests, other branches, and manual runs only verify the build. Hosting the app requires a separate deployment target.
+| Job | What it does |
+| --- | --- |
+| Code Quality | Compiles Python and runs Ruff to catch errors such as undefined names. |
+| Backend Tests | Tests FastAPI endpoints, input validation, animation, and media handling. |
+| Frontend Build | Builds the React app using the npm lockfile and saves the bundle. |
+| Model Validation | Checks for overlap across benchmark splits, recalculates test accuracy from saved predictions, and exercises both serving models and all 15 motion tracks. |
+| Docker Build | Packages the saved React bundle and Python service into a Linux image archive. |
+| Container Testing | Starts the image with external networking disabled and verifies health, the frontend, API, models, and FFmpeg decoding. The speech service is mocked. |
+| Publish to GHCR | Checks the tested archive's SHA-256 and commit label, then publishes `latest` and `sha-<commit>` tags. |
+
+Pushes to the default branch run all seven jobs. Pull requests, other branches, and manual runs stop after container testing, so GitHub marks publication as skipped. To start a manual check, select **Run workflow** on the workflow page. The frontend bundle and Docker archive are kept as workflow artifacts for one day. Published images remain available from GHCR. Hosting the app requires a separate deployment target.
 
 Run the same report and application checks locally after installing the runtime dependencies and FFmpeg.
 
 ```powershell
 .\.venv\Scripts\python.exe -m scripts.check_sentence_reports
+.\.venv\Scripts\python.exe -m scripts.smoke_test --only backend
+.\.venv\Scripts\python.exe -m scripts.smoke_test --only models
 .\.venv\Scripts\python.exe -m scripts.smoke_test --require-ffmpeg
 ```
 
