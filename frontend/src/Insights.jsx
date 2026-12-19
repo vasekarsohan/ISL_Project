@@ -5,7 +5,7 @@ import { getJson } from './api';
 const stages = [
   { title: 'Multi-Modal Capture', subtitle: 'Camera, video upload & microphone', description: 'Capture a short sign from the browser or upload a clip. The operator can type English or record a response.', details: ['Browser media capture', 'Clip upload', 'English speech transcription'] },
   { title: 'Landmark Extraction', subtitle: 'MediaPipe hands & pose', description: 'Extract hand and body landmarks from 16 sampled video frames to create the recognition input.', details: ['16 sampled frames', '21 landmarks per hand', 'Body-relative motion features'] },
-  { title: 'ISL Recognition', subtitle: 'Word and phrase classifiers', description: 'Use the corresponding model to predict one of the supported ISL classes. The VaniSetu vision-language decoder is a blueprint stage.', details: ['49 word classes', 'Eight phrase classes', 'Top candidate scores'] },
+  { title: 'ISL Recognition', subtitle: 'Word, phrase, and full sentence classifiers', description: 'Choose a 49-class word model, an 8-class phrase model, or a 97-label sentence model. The VaniSetu vision-language decoder is a blueprint stage.', details: ['49 word classes', '8 phrase labels', '97 sentence gloss labels'] },
   { title: 'Bi-Directional Output', subtitle: 'Speech & signing avatar', description: 'Read or speak recognized labels. Translate supported English into glosses and render the corresponding hand, face, and body motion.', details: ['Browser text-to-speech', 'ISL gloss sequence', 'Landmark-driven SVG avatar'] },
 ];
 

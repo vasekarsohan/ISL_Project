@@ -5,11 +5,11 @@ from functools import lru_cache
 import joblib
 import numpy as np
 
-from signbridge.paths import SENTENCE_CLASSES_PATH, SENTENCE_MODEL_PATH, SENTENCE_V2_MODEL_PATH
+from signbridge.paths import FULL_SENTENCE_MODEL_PATH, SENTENCE_CLASSES_PATH, SENTENCE_MODEL_PATH, SENTENCE_V2_MODEL_PATH
 from signbridge.recognition.candidate import predict_candidate
 from signbridge.recognition.pose_landmarks import extract_sentence_video_sequence
 from signbridge.recognition.temporal import TEMPORAL_FEATURE_COUNT, temporal_segment_features
-from signbridge.recognition.video import FEATURES, FRAMES
+from signbridge.recognition.video import FRAMES
 
 
 @lru_cache(maxsize=1)
@@ -69,13 +69,12 @@ def resolve_class_prediction(raw_prediction, class_names):
 
     return str(class_names[index])
 
-def predict_sentence_sequence(sequence):
+def predict_sentence_sequence(sequence, *, full_corpus=False):
 
-    sequence = np.asarray(sequence)
-    if sequence.shape == (FRAMES, FEATURES) and not np.any(sequence[:, :126]):
-        raise ValueError("No hands were detected. Keep your hands in frame and try again.")
-    if SENTENCE_V2_MODEL_PATH.is_file():
-        label, _, top_predictions = predict_candidate(sequence, SENTENCE_V2_MODEL_PATH, 8)
+    model_path = FULL_SENTENCE_MODEL_PATH if full_corpus else SENTENCE_V2_MODEL_PATH
+    class_count = 97 if full_corpus else 8
+    if model_path.is_file():
+        label, _, top_predictions = predict_candidate(sequence, model_path, class_count)
         return label, top_predictions
 
     model, class_names = load_sentence_assets()
@@ -117,10 +116,10 @@ def predict_sentence_sequence(sequence):
 
     return predicted_label, top_predictions
 
-def predict_sentence_video(video_path):
+def predict_sentence_video(video_path, *, full_corpus=False):
 
     sequence = extract_sentence_video_sequence(
         video_path
     )
 
-    return predict_sentence_sequence(sequence)
+    return predict_sentence_sequence(sequence, full_corpus=full_corpus)

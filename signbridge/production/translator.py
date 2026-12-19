@@ -1,7 +1,9 @@
 """A small compositional English-to-ISL grammar grounded in the local corpus."""
 
+import json
 import re
 
+from signbridge.paths import ISL_MOTION_BANK_PATH
 from signbridge.speech.text import clean_text
 
 
@@ -10,6 +12,15 @@ STATES = {"hungry", "thirsty", "tired", "cold", "happy", "bored", "fine", "good"
 WORD_EXAMPLES = ("hello", "water", "food", "happy")
 WORD_GLOSSES = {word: word.upper() for word in STATES | {"bring", "food", "hello", "i", "me", "water", "you"}}
 WORD_GLOSSES["hi"] = "HELLO"
+VOCABULARY_PATH = ISL_MOTION_BANK_PATH.with_name("word_vocabulary.json")
+if VOCABULARY_PATH.exists():
+    WORD_GLOSSES = json.loads(VOCABULARY_PATH.read_text(encoding="utf-8"))["words"]
+    WORD_GLOSSES.update({
+        "goodmorning": WORD_GLOSSES.get("good morning", "GOOD MORNING"),
+        "thankyou": WORD_GLOSSES.get("thank you", "THANK YOU"),
+        "tommorow": WORD_GLOSSES.get("tomorrow", "TOMORROW"),
+        "umberlla": WORD_GLOSSES.get("umbrella", "UMBRELLA"),
+    })
 STATE_PATTERN = re.compile(r"(i am|you are)(?: feeling)? ([a-z]+)")
 REQUEST_PATTERN = re.compile(r"bring (?:me (water|food)|(water|food) (?:for|to) me)")
 MAX_CLAUSES = 4
@@ -17,8 +28,6 @@ MAX_CLAUSES = 4
 
 def translate_word_to_gloss(text):
     word = clean_text(text)
-    if len(word.split()) != 1:
-        raise ValueError("Enter one English word, such as ‘water’.")
     if word not in WORD_GLOSSES:
         raise ValueError(f"‘{word}’ is outside the animated vocabulary. Open Supported words to see the available signs.")
     return ((WORD_GLOSSES[word],),)

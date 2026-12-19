@@ -25,6 +25,7 @@ function FramingGuide({ outline }) {
 
 export function SignToSpeechCard({ mode, onAddTurn }) {
   const [guide, setGuide] = useState(true);
+  const [sentenceScope, setSentenceScope] = useState('phrase');
   const [mirrorPreview, setMirrorPreview] = useState(true);
   const [result, setResult] = useState(null);
   const [busy, setBusy] = useState(false);
@@ -35,6 +36,7 @@ export function SignToSpeechCard({ mode, onAddTurn }) {
   const preview = useRef(null);
   const pending = useRef(null);
   const word = mode === 'word';
+  const recognitionMode = word ? 'word' : sentenceScope;
 
   useEffect(() => {
     if (preview.current) preview.current.srcObject = camera.stream;
@@ -49,7 +51,7 @@ export function SignToSpeechCard({ mode, onAddTurn }) {
     setError('');
     setResult(null);
     try {
-      const response = await sendMedia(`/api/recognize/${mode}`, media, controller.signal);
+      const response = await sendMedia(`/api/recognize/${recognitionMode}`, media, controller.signal);
       setResult(response);
       onAddTurn({ role: 'signer', text: response.text, gloss: `[${response.text.toUpperCase()}]` });
     } catch (failure) {
@@ -71,7 +73,7 @@ export function SignToSpeechCard({ mode, onAddTurn }) {
 
   async function captureSign() {
     setError('');
-    try { await recognize(await camera.record(word ? 3000 : 5000)); } catch (failure) {
+      try { await recognize(await camera.record(word ? 5000 : 8000)); } catch (failure) {
       if (failure.name !== 'AbortError') setError(failure.message);
     }
   }
@@ -104,8 +106,13 @@ export function SignToSpeechCard({ mode, onAddTurn }) {
     <section className="bg-white rounded-2xl border border-[#E5E7EB] shadow-2xs flex flex-col overflow-hidden relative">
       <WireframeBadge id="WF-01" label="ISL Signer Pane" spec="MediaPipe landmarks + recognition model" />
       <div className="px-5 py-3.5 border-b border-[#E5E7EB] flex flex-wrap items-center justify-between gap-2">
-        <h2 className="text-sm font-semibold flex items-center gap-2.5"><span className="w-2.5 h-2.5 rounded-full bg-emerald-600" />{word ? 'ISL Word → Text & Speech' : 'ISL Signer Input → Text & Speech'}</h2>
+        <h2 className="text-sm font-semibold flex items-center gap-2.5"><span className="w-2.5 h-2.5 rounded-full bg-emerald-600" />{word ? 'ISL Word → Text & Speech' : sentenceScope === 'sentence' ? 'ISL Sentence → Gloss & Speech' : 'ISL Phrase → Gloss & Speech'}</h2>
         <div className="flex flex-wrap items-center gap-2">
+          {!word && <select aria-label="Sentence recognition vocabulary" value={sentenceScope} disabled={busy || camera.recording}
+            onChange={event => setSentenceScope(event.target.value)} className={control}>
+            <option value="phrase">8 phrase labels</option>
+            <option value="sentence">97 sentence labels</option>
+          </select>}
           <button onClick={() => setGuide(!guide)} aria-pressed={guide} className={control + (guide ? ' text-indigo-700' : '')}>
             {guide ? <Eye size={14} /> : <EyeOff size={14} />} Framing guide
           </button>
@@ -139,19 +146,19 @@ export function SignToSpeechCard({ mode, onAddTurn }) {
             <input aria-label="Upload video" className="sr-only" type="file" accept=".mp4,.webm,.mov" onChange={upload} disabled={busy || camera.recording || camera.opening} />
           </label>
         </div>
-        <details className="text-xs text-slate-600"><summary className="cursor-pointer">{word ? 'Example signs from the 49-class model' : 'Supported phrases'}</summary>
-          <p className="mt-2">{RECOGNITION_CLASSES[mode].join(' · ')}</p>
+        <details className="text-xs text-slate-600"><summary className="cursor-pointer">{word ? 'All 49 Amrita word labels' : sentenceScope === 'sentence' ? '97 sentence gloss labels' : 'Supported phrases'}</summary>
+          <p className="mt-2">{word ? RECOGNITION_CLASSES.word.join(' · ') : sentenceScope === 'sentence' ? 'ISL-CSLTR sentence-level corpus. The model predicts one of 97 gloss sequences.' : RECOGNITION_CLASSES.phrase.join(' · ')}</p>
         </details>
       </div>
       <div className="p-5 flex-1 flex flex-col justify-between bg-white">
         <div className="flex items-center justify-between gap-2 mb-2.5 text-xs font-semibold text-slate-500">
-          <span>{word ? 'Translated Word' : 'Translated Sentence'}</span><span className="px-2 py-1 rounded-md border border-[#E5E7EB] bg-[#FAFAFA]">English</span>
+          <span>{word ? 'Predicted Word' : sentenceScope === 'sentence' ? 'Predicted Gloss Sequence' : 'Predicted Phrase'}</span><span className="px-2 py-1 rounded-md border border-[#E5E7EB] bg-[#FAFAFA]">{sentenceScope === 'sentence' && !word ? 'ISL gloss' : 'English'}</span>
         </div>
         <p role="status" className="text-base font-medium bg-[#FAFAFA] border border-[#E5E7EB] rounded-xl p-3.5 break-words">
-          {result ? result.text : `Record or upload ${word ? 'one sign' : 'a supported phrase'} to see the translation.`}
+          {result ? result.text : `Record or upload ${word ? 'one sign' : sentenceScope === 'sentence' ? 'one sentence-level sign clip' : 'a supported phrase'} to see the prediction.`}
         </p>
         {error && <p role="alert" className="mt-2 text-sm text-rose-700">{error}</p>}
-        {result?.confidence != null && <p className="mt-2 text-xs text-slate-600">Model score {(result.confidence * 100).toFixed(1)}%{result.confidence < .5 && ' · Check this low-confidence prediction.'}</p>}
+        {result?.confidence != null && <p className="mt-2 text-xs text-slate-600">Model score {(result.confidence * 100).toFixed(1)}%{result.confidence < .5 && ' · Low confidence. Try a steady, well-lit 4–5 second clip with your upper body and both hands in frame.'}</p>}
         {result?.candidates?.length > 1 && <details className="mt-2 text-xs text-slate-600"><summary className="cursor-pointer">Alternative predictions</summary>
           <ul className="mt-2 space-y-1">{result.candidates.map(([name, score]) => <li key={name}>{name} · {(score * 100).toFixed(1)}%</li>)}</ul>
         </details>}

@@ -23,3 +23,9 @@ frontend/node_modules/
 frontend/dist/
 models/word/*_best.keras
 models/experiments/
+
+!data/production/sentence_prompts.json
+!data/production/sentence_motion.npz
+!data/production/word_vocabulary.json
+
+/models/intent/

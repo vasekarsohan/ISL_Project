@@ -16,7 +16,7 @@ export function useCapture(kind) {
 
   useEffect(() => release, []);
 
-  async function open() {
+  async function open(deviceId) {
     if (activeStream.current) return activeStream.current;
     if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
       throw new Error('Media capture requires a supported browser on HTTPS or localhost.');
@@ -25,7 +25,7 @@ export function useCapture(kind) {
     setOpening(true);
     try {
       const constraints = kind === 'audio'
-        ? { audio: true }
+        ? { audio: deviceId ? { deviceId: { exact: deviceId } } : true }
         : { video: {
           width: { ideal: 960 }, height: { ideal: 540 }, aspectRatio: { ideal: 16 / 9 },
           frameRate: { ideal: 24 }, facingMode: { ideal: 'user' },
@@ -41,6 +41,8 @@ export function useCapture(kind) {
     } catch (error) {
       if (error.name === 'NotAllowedError') throw new Error('Allow browser access to your camera or microphone and try again.');
       if (error.name === 'NotFoundError') throw new Error('The browser could not find a camera or microphone.');
+      if (error.name === 'NotReadableError') throw new Error('The selected input could not start. Choose another microphone or close the app using it.');
+      if (error.name === 'OverconstrainedError') throw new Error('The selected microphone is disconnected. Choose another input.');
       throw error;
     } finally {
       if (id === generation.current) setOpening(false);
@@ -57,10 +59,12 @@ export function useCapture(kind) {
     if (activeRecording.current?.state === 'recording') activeRecording.current.stop();
   }
 
-  async function record(milliseconds) {
-    const input = await open();
+  async function record(milliseconds, deviceId) {
+    const input = await open(deviceId);
     const id = generation.current;
-    const recorder = new MediaRecorder(input);
+    const mimeType = kind === 'audio' && ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg;codecs=opus']
+      .find(type => MediaRecorder.isTypeSupported(type));
+    const recorder = new MediaRecorder(input, mimeType ? { mimeType } : undefined);
     activeRecording.current = recorder;
     const chunks = [];
     let timeout;

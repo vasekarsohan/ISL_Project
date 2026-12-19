@@ -1,0 +1,1776 @@
+{
+  "words": {
+    "a lot": "A LOT",
+    "abuse": "ABUSE",
+    "afraid": "AFRAID",
+    "afternoon": "AFTERNOON",
+    "agree": "AGREE",
+    "all": "ALL",
+    "angry": "ANGRY",
+    "anything": "ANYTHING",
+    "appreciate": "APPRECIATE",
+    "bad": "BAD",
+    "beautiful": "BEAUTIFUL",
+    "become": "BECOME",
+    "bed": "BED",
+    "bird": "BIRD",
+    "black": "BLACK",
+    "bored": "BORED",
+    "boy": "BOY",
+    "bring": "BRING",
+    "brother": "BROTHER",
+    "cat": "CAT",
+    "chat": "CHAT",
+    "class": "CLASS",
+    "cold": "COLD",
+    "college": "COLLEGE",
+    "comb": "COMB",
+    "come": "COME",
+    "congratulations": "CONGRATULATIONS",
+    "cow": "COW",
+    "crying": "CRYING",
+    "dare": "DARE",
+    "difference": "DIFFERENCE",
+    "dilemma": "DILEMMA",
+    "disappointed": "DISAPPOINTED",
+    "do": "DO",
+    "do not care": "DO NOT CARE",
+    "dog": "DOG",
+    "drinking": "DRINKING",
+    "eat": "EAT",
+    "enjoy": "ENJOY",
+    "evening": "EVENING",
+    "father": "FATHER",
+    "favour": "FAVOUR",
+    "fever": "FEVER",
+    "fine": "FINE",
+    "fish": "FISH",
+    "food": "FOOD",
+    "free": "FREE",
+    "friend": "FRIEND",
+    "from": "FROM",
+    "girl": "GIRL",
+    "go": "GO",
+    "good": "GOOD",
+    "good morning": "GOOD MORNING",
+    "goodmorning": "GOOD MORNING",
+    "grateful": "GRATEFUL",
+    "grey": "GREY",
+    "had": "HAD",
+    "hand": "HAND",
+    "happened": "HAPPENED",
+    "happy": "HAPPY",
+    "hear": "HEAR",
+    "heart": "HEART",
+    "hello": "HELLO",
+    "help": "HELP",
+    "hi": "HELLO",
+    "hiding": "HIDING",
+    "how": "HOW",
+    "hungry": "HUNGRY",
+    "hurt": "HURT",
+    "i": "I",
+    "kind": "KIND",
+    "leave": "LEAVE",
+    "like": "LIKE",
+    "love": "LOVE",
+    "me": "ME",
+    "mean it": "MEAN IT",
+    "medicine": "MEDICINE",
+    "meet": "MEET",
+    "mine": "MY",
+    "monsoon": "MONSOON",
+    "mother": "MOTHER",
+    "music": "MUSIC",
+    "my": "MY",
+    "name": "NAME",
+    "nice": "NICE",
+    "night": "NIGHT",
+    "nose": "NOSE",
+    "not": "NOT",
+    "number": "NUMBER",
+    "old age": "OLD AGE",
+    "on the way": "ON THE WAY",
+    "outside": "OUTSIDE",
+    "phone": "PHONE",
+    "place": "PLACE",
+    "please": "PLEASE",
+    "pour": "POUR",
+    "power": "POWER",
+    "prepare": "PREPARE",
+    "promise": "PROMISE",
+    "really": "REALLY",
+    "repeat": "REPEAT",
+    "ring": "RING",
+    "room": "ROOM",
+    "school": "COLLEGE",
+    "serve": "SERVE",
+    "shirt": "SHIRT",
+    "sit": "SIT",
+    "sitting": "SITTING",
+    "sleep": "SLEEP",
+    "slower": "SLOWER",
+    "so much": "SO MUCH",
+    "softly": "SOFTLY",
+    "somehow": "SOMEHOW",
+    "someone": "SOMEONE",
+    "something": "SOMETHING",
+    "sorry": "SORRY",
+    "speak": "SPEAK",
+    "stand": "STAND",
+    "stop": "STOP",
+    "stubborn": "STUBBORN",
+    "student": "STUDENT",
+    "study": "STUDY",
+    "sure": "SURE",
+    "take care": "TAKE CARE",
+    "take time": "TAKE TIME",
+    "talk": "TALK",
+    "teacher": "TEACHER",
+    "teeth": "TEETH",
+    "tell": "TELL",
+    "thank": "THANK",
+    "thank you": "THANK YOU",
+    "thankyou": "THANK YOU",
+    "that": "THAT",
+    "things": "THINGS",
+    "think": "THINK",
+    "thirsty": "THIRSTY",
+    "tired": "TIRED",
+    "today": "TODAY",
+    "tommorow": "TOMORROW",
+    "tomorrow": "TOMORROW",
+    "train": "TRAIN",
+    "trust": "TRUST",
+    "truth": "TRUTH",
+    "turn on": "TURN ON",
+    "umberlla": "UMBRELLA",
+    "umbrella": "UMBRELLA",
+    "understand": "UNDERSTAND",
+    "want": "WANT",
+    "water": "WATER",
+    "wear": "WEAR",
+    "welcome": "WELCOME",
+    "what": "WHAT",
+    "where": "WHERE",
+    "who": "WHO",
+    "work": "WORK",
+    "worry": "WORRY",
+    "write": "WRITE",
+    "yesterday": "YESTERDAY",
+    "you": "YOU",
+    "you are perfect": "YOU ARE PERFECT",
+    "youareperfect": "YOU ARE PERFECT"
+  },
+  "tracks": {
+    "I": {
+      "dataset": "ISL-CSLRT",
+      "folder": "I_ME_MINE_MY",
+      "pattern": "I-\\d+\\.jpg",
+      "curated": true
+    },
+    "YOU": {
+      "dataset": "ISL-CSLRT",
+      "folder": "YOU",
+      "pattern": "YOU-1(?: \\(\\d+\\))?\\.jpg",
+      "curated": true
+    },
+    "ME": {
+      "dataset": "ISL-CSLRT",
+      "folder": "I_ME_MINE_MY",
+      "pattern": "ME-(?:222|333|444|555|666|777)\\.jpg",
+      "curated": true
+    },
+    "BRING": {
+      "dataset": "ISL-CSLRT",
+      "folder": "BRING",
+      "pattern": "BRING-\\d+\\.jpg",
+      "curated": true
+    },
+    "FOOD": {
+      "dataset": "ISL-CSLRT",
+      "folder": "FOOD",
+      "pattern": "FOOD-\\d+\\.jpg",
+      "curated": true
+    },
+    "WATER": {
+      "dataset": "ISL-CSLRT",
+      "folder": "WATER",
+      "pattern": "WATER \\((?:8|9|10|11|12|13|14)\\)\\.jpg",
+      "curated": true
+    },
+    "HELLO": {
+      "dataset": "ISL-CSLRT",
+      "folder": "HELLO_HI",
+      "pattern": ".*\\.jpg",
+      "curated": true
+    },
+    "HUNGRY": {
+      "dataset": "ISL-CSLRT",
+      "folder": "HUNGRY",
+      "pattern": "HUNGRY-\\d+\\.jpg",
+      "curated": true
+    },
+    "THIRSTY": {
+      "dataset": "ISL-CSLRT",
+      "folder": "THIRSTY",
+      "pattern": "THIRSTY-\\d+\\.jpg",
+      "curated": true
+    },
+    "TIRED": {
+      "dataset": "ISL-CSLRT",
+      "folder": "TIRED",
+      "pattern": "TIRED \\(\\d+\\)\\.jpg",
+      "curated": true
+    },
+    "COLD": {
+      "dataset": "ISL-CSLRT",
+      "folder": "COLD",
+      "pattern": "COLD \\(\\d+\\)\\.jpg",
+      "curated": true
+    },
+    "HAPPY": {
+      "dataset": "ISL-CSLRT",
+      "folder": "HAPPY",
+      "pattern": "HAPPY \\(\\d+\\)\\.jpg",
+      "curated": true
+    },
+    "BORED": {
+      "dataset": "ISL-CSLRT",
+      "folder": "BORED",
+      "pattern": "BORED \\(\\d+\\)\\.jpg",
+      "curated": true
+    },
+    "FINE": {
+      "dataset": "ISL-CSLRT",
+      "folder": "FINE",
+      "pattern": "FINE \\(\\d+\\)\\.jpg",
+      "curated": true
+    },
+    "GOOD": {
+      "dataset": "ISL-CSLRT",
+      "folder": "GOOD",
+      "pattern": "GOOD \\(\\d+\\)\\.jpg",
+      "curated": true
+    },
+    "A LOT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/A LOT/A LOT (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/A LOT/A LOT (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/A LOT/A LOT (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/A LOT/A LOT (4).jpg"
+      ]
+    },
+    "ABUSE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ABUSE/ABUSE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ABUSE/ABUSE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ABUSE/ABUSE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ABUSE/ABUSE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ABUSE/ABUSE (5).jpg"
+      ]
+    },
+    "AFRAID": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AFRAID/AFRAID (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AFRAID/AFRAID (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AFRAID/AFRAID (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AFRAID/AFRAID (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AFRAID/AFRAID (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AFRAID/AFRAID (6).jpg"
+      ]
+    },
+    "AGREE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE/AGREE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE/AGREE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE/AGREE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE/AGREE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE/AGREE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE/AGREE (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE/AGREE (7).jpg"
+      ]
+    },
+    "ALL": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ALL/ALL (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ALL/ALL (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ALL/ALL (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ALL/ALL (4).jpg"
+      ]
+    },
+    "ANGRY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY/ANGRY (10).jpg"
+      ]
+    },
+    "ANYTHING": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANYTHING/ANYTHING (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANYTHING/ANYTHING (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANYTHING/ANYTHING (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANYTHING/ANYTHING (4).jpg"
+      ]
+    },
+    "APPRECIATE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/APPRECIATE/APPRECIATE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/APPRECIATE/APPRECIATE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/APPRECIATE/APPRECIATE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/APPRECIATE/APPRECIATE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/APPRECIATE/APPRECIATE (5).jpg"
+      ]
+    },
+    "BAD": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BAD/BAD (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BAD/BAD (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BAD/BAD (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BAD/BAD (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BAD/BAD (5).jpg"
+      ]
+    },
+    "BEAUTIFUL": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BEAUTIFUL/BEAUTIFUL (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BEAUTIFUL/BEAUTIFUL (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BEAUTIFUL/BEAUTIFUL (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BEAUTIFUL/BEAUTIFUL (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BEAUTIFUL/BEAUTIFUL (5).jpg"
+      ]
+    },
+    "BECOME": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BECOME/BECOME (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BECOME/BECOME (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BECOME/BECOME (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BECOME/BECOME (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BECOME/BECOME (5).jpg"
+      ]
+    },
+    "BED": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED/BED (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED/BED (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED/BED (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED/BED (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED/BED (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED/BED (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED/BED (7).jpg"
+      ]
+    },
+    "CHAT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CHAT/CHAT (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CHAT/CHAT (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CHAT/CHAT (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CHAT/CHAT (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CHAT/CHAT (6).jpg"
+      ]
+    },
+    "CLASS": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CLASS/CLASS (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CLASS/CLASS (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CLASS/CLASS (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CLASS/CLASS (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CLASS/CLASS (5).jpg"
+      ]
+    },
+    "COLLEGE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLLEGE_SCHOOL/FROM (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLLEGE_SCHOOL/FROM (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLLEGE_SCHOOL/FROM (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLLEGE_SCHOOL/FROM (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLLEGE_SCHOOL/FROM (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLLEGE_SCHOOL/FROM (6).jpg"
+      ]
+    },
+    "COMB": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB/COMB (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB/COMB (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB/COMB (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB/COMB (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB/COMB (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB/COMB (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB/COMB (7).jpg"
+      ]
+    },
+    "COME": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COME/COME (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COME/COME (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COME/COME (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COME/COME (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COME/COME (5).jpg"
+      ]
+    },
+    "CONGRATULATIONS": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS/CONGRATULATIONS (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS/CONGRATULATIONS (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS/CONGRATULATIONS (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS/CONGRATULATIONS (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS/CONGRATULATIONS (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS/CONGRATULATIONS (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS/CONGRATULATIONS (7).jpg"
+      ]
+    },
+    "CRYING": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (10).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (11).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (12).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING/CRYING (13).jpg"
+      ]
+    },
+    "DARE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DARE/DARE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DARE/DARE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DARE/DARE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DARE/DARE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DARE/DARE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DARE/DARE (6).jpg"
+      ]
+    },
+    "DIFFERENCE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DIFFERENCE/DIFFERENCE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DIFFERENCE/DIFFERENCE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DIFFERENCE/DIFFERENCE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DIFFERENCE/DIFFERENCE (4).jpg"
+      ]
+    },
+    "DILEMMA": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DILEMMA/DILEMMA (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DILEMMA/DILEMMA (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DILEMMA/DILEMMA (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DILEMMA/DILEMMA (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DILEMMA/DILEMMA (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DILEMMA/DILEMMA (6).jpg"
+      ]
+    },
+    "DISAPPOINTED": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DISAPPOINTED/DISAPPOINTED (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DISAPPOINTED/DISAPPOINTED (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DISAPPOINTED/DISAPPOINTED (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DISAPPOINTED/DISAPPOINTED (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DISAPPOINTED/DISAPPOINTED (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DISAPPOINTED/DISAPPOINTED (6).jpg"
+      ]
+    },
+    "DO": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DO/DO-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DO/DO-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DO/DO-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DO/DO-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DO/DO-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DO/DO-6.jpg"
+      ]
+    },
+    "DO NOT CARE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DON'T CARE/DONT CARE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DON'T CARE/DONT CARE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DON'T CARE/DONT CARE (3).jpg"
+      ]
+    },
+    "ENJOY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ENJOY/ENJOY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ENJOY/ENJOY (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ENJOY/ENJOY (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ENJOY/ENJOY (8).jpg"
+      ]
+    },
+    "FAVOUR": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FAVOUR/FAVOUR (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FAVOUR/FAVOUR (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FAVOUR/FAVOUR (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FAVOUR/FAVOUR (7).jpg"
+      ]
+    },
+    "FEVER": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER/FEVER (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER/FEVER (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER/FEVER (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER/FEVER (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER/FEVER (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER/FEVER (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER/FEVER (7).jpg"
+      ]
+    },
+    "FREE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE/FREE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE/FREE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE/FREE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE/FREE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE/FREE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE/FREE (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE/FREE (7).jpg"
+      ]
+    },
+    "FRIEND": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FRIEND/FRIEND (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FRIEND/FRIEND (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FRIEND/FRIEND (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FRIEND/FRIEND (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FRIEND/FRIEND (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FRIEND/FRIEND (6).jpg"
+      ]
+    },
+    "FROM": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM/FROM-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM/FROM-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM/FROM-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM/FROM-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM/FROM-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM/FROM-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM/FROM-7.jpg"
+      ]
+    },
+    "GO": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO/GO (9).jpg"
+      ]
+    },
+    "GRATEFUL": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GRATEFUL/GRATEFUL (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GRATEFUL/GRATEFUL (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GRATEFUL/GRATEFUL (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GRATEFUL/GRATEFUL (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GRATEFUL/GRATEFUL (5).jpg"
+      ]
+    },
+    "HAD": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAD/HAD (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAD/HAD (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAD/HAD (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAD/HAD (4).jpg"
+      ]
+    },
+    "HAPPENED": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAPPENED/HAPPENED (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAPPENED/HAPPENED (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAPPENED/HAPPENED (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAPPENED/HAPPENED (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAPPENED/HAPPENED (5).jpg"
+      ]
+    },
+    "HEAR": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR/HEAR (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR/HEAR (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR/HEAR (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR/HEAR (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR/HEAR (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR/HEAR (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR/HEAR (7).jpg"
+      ]
+    },
+    "HEART": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEART/HEART (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEART/HEART (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEART/HEART (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEART/HEART (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEART/HEART (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEART/HEART (6).jpg"
+      ]
+    },
+    "HELP": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (10).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (11).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP/HELP (12).jpg"
+      ]
+    },
+    "HIDING": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HIDING/HIDING (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HIDING/HIDING (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HIDING/HIDING (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HIDING/HIDING (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HIDING/HIDING (5).jpg"
+      ]
+    },
+    "HOW": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (10).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (11).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (12).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (13).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (14).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (15).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW/HOW (16).jpg"
+      ]
+    },
+    "HURT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (10).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (11).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (12).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (13).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT/HURT (14).jpg"
+      ]
+    },
+    "MY": {
+      "dataset": "ISL-CSLRT",
+      "folder": "I_ME_MINE_MY",
+      "pattern": "MY-\\d+\\.jpg"
+    },
+    "KIND": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND/KIND (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND/KIND (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND/KIND (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND/KIND (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND/KIND (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND/KIND (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND/KIND (7).jpg"
+      ]
+    },
+    "LEAVE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LEAVE/LEAVE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LEAVE/LEAVE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LEAVE/LEAVE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LEAVE/LEAVE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LEAVE/LEAVE (5).jpg"
+      ]
+    },
+    "LIKE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE/LIKE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE/LIKE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE/LIKE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE/LIKE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE/LIKE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE/LIKE (6).jpg"
+      ]
+    },
+    "MEAN IT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEAN IT/MEAN (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEAN IT/MEAN (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEAN IT/MEAN (3).jpg"
+      ]
+    },
+    "MEDICINE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEDICINE/MEDICINE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEDICINE/MEDICINE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEDICINE/MEDICINE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEDICINE/MEDICINE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEDICINE/MEDICINE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEDICINE/MEDICINE (6).jpg"
+      ]
+    },
+    "MEET": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEET/MEET-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEET/MEET-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEET/MEET-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEET/MEET-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEET/MEET-6.jpg"
+      ]
+    },
+    "NAME": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME/NAME-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME/NAME-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME/NAME-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME/NAME-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME/NAME-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME/NAME-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME/NAME-7.jpg"
+      ]
+    },
+    "NICE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE/NICE (10).jpg"
+      ]
+    },
+    "NOT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (10).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (11).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (12).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (13).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (14).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT/NOT (15).jpg"
+      ]
+    },
+    "NUMBER": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER/NUMBER (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER/NUMBER (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER/NUMBER (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER/NUMBER (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER/NUMBER (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER/NUMBER (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER/NUMBER (8).jpg"
+      ]
+    },
+    "OLD AGE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OLD_AGE/OLD (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OLD_AGE/OLD (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OLD_AGE/OLD (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OLD_AGE/OLD (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OLD_AGE/OLD (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OLD_AGE/OLD (6).jpg"
+      ]
+    },
+    "ON THE WAY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ON THE WAY/ON THE WAY (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ON THE WAY/ON THE WAY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ON THE WAY/ON THE WAY (3).jpg"
+      ]
+    },
+    "OUTSIDE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OUTSIDE/OUTSIDE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OUTSIDE/OUTSIDE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OUTSIDE/OUTSIDE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OUTSIDE/OUTSIDE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OUTSIDE/OUTSIDE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OUTSIDE/OUTSIDE (6).jpg"
+      ]
+    },
+    "PHONE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE/PHONE-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE/PHONE-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE/PHONE-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE/PHONE-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE/PHONE-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE/PHONE-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE/PHONE-7.jpg"
+      ]
+    },
+    "PLACE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLACE/THIS PLACE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLACE/THIS PLACE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLACE/THIS PLACE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLACE/THIS PLACE (4).jpg"
+      ]
+    },
+    "POUR": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR/POUR (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR/POUR (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR/POUR (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR/POUR (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR/POUR (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR/POUR (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR/POUR (7).jpg"
+      ]
+    },
+    "PREPARE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PREPARE/PREPARE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PREPARE/PREPARE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PREPARE/PREPARE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PREPARE/PREPARE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PREPARE/PREPARE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PREPARE/PREPARE (6).jpg"
+      ]
+    },
+    "PROMISE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE/PROMISE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE/PROMISE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE/PROMISE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE/PROMISE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE/PROMISE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE/PROMISE (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE/PROMISE (7).jpg"
+      ]
+    },
+    "REALLY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REALLY/REALLY (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REALLY/REALLY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REALLY/REALLY (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REALLY/REALLY (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REALLY/REALLY (5).jpg"
+      ]
+    },
+    "REPEAT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REPEAT/REPEAT-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REPEAT/REPEAT-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REPEAT/REPEAT-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REPEAT/REPEAT-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REPEAT/REPEAT-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REPEAT/REPEAT-7.jpg"
+      ]
+    },
+    "ROOM": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ROOM/ROOM (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ROOM/ROOM (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ROOM/ROOM (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ROOM/ROOM (4).jpg"
+      ]
+    },
+    "SERVE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE/SERVE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE/SERVE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE/SERVE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE/SERVE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE/SERVE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE/SERVE (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE/SERVE (7).jpg"
+      ]
+    },
+    "SHIRT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT/SHIRT (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT/SHIRT (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT/SHIRT (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT/SHIRT (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT/SHIRT (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT/SHIRT (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT/SHIRT (7).jpg"
+      ]
+    },
+    "SITTING": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SITTING/SITTING (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SITTING/SITTING (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SITTING/SITTING (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SITTING/SITTING (4).jpg"
+      ]
+    },
+    "SLEEP": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLEEP/SLEEP (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLEEP/SLEEP (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLEEP/SLEEP (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLEEP/SLEEP (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLEEP/SLEEP (5).jpg"
+      ]
+    },
+    "SLOWER": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLOWER/SLOWER-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLOWER/SLOWER-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLOWER/SLOWER-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLOWER/SLOWER-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLOWER/SLOWER-6.jpg"
+      ]
+    },
+    "SO MUCH": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH/SO MUCH-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH/SO MUCH-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH/SO MUCH-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH/SO MUCH-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH/SO MUCH-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH/SO MUCH-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH/SO MUCH-7.jpg"
+      ]
+    },
+    "SOFTLY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOFTLY/SOFTLY (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOFTLY/SOFTLY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOFTLY/SOFTLY (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOFTLY/SOFTLY (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOFTLY/SOFTLY (5).jpg"
+      ]
+    },
+    "SOMEHOW": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW/SOMEHOW (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW/SOMEHOW (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW/SOMEHOW (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW/SOMEHOW (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW/SOMEHOW (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW/SOMEHOW (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW/SOMEHOW (7).jpg"
+      ]
+    },
+    "SOMEONE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE/SOMEONE (10).jpg"
+      ]
+    },
+    "SOMETHING": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOMETHING/SOMETHING (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOMETHING/SOMETHING (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOMETHING/SOMETHING (3).jpg"
+      ]
+    },
+    "SORRY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SORRY/SORRY (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SORRY/SORRY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SORRY/SORRY (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SORRY/SORRY (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SORRY/SORRY (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SORRY/SORRY (6).jpg"
+      ]
+    },
+    "SPEAK": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SPEAK/SPEAK (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SPEAK/SPEAK (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SPEAK/SPEAK (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SPEAK/SPEAK (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SPEAK/SPEAK (5).jpg"
+      ]
+    },
+    "STOP": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STOP/STOP (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STOP/STOP (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STOP/STOP (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STOP/STOP (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STOP/STOP (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STOP/STOP (6).jpg"
+      ]
+    },
+    "STUBBORN": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STUBBORN/STUBBORN (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STUBBORN/STUBBORN (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STUBBORN/STUBBORN (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STUBBORN/STUBBORN (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STUBBORN/STUBBORN (5).jpg"
+      ]
+    },
+    "SURE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SURE/SURE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SURE/SURE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SURE/SURE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SURE/SURE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SURE/SURE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SURE/SURE (6).jpg"
+      ]
+    },
+    "TAKE CARE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE/TAKE CARE (8).jpg"
+      ]
+    },
+    "TAKE TIME": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME/TIME (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME/TIME (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME/TIME (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME/TIME (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME/TIME (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME/TIME (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME/TIME (7).jpg"
+      ]
+    },
+    "TALK": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK/TALK-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK/TALK-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK/TALK-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK/TALK-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK/TALK-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK/TALK-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK/TALK-7.jpg"
+      ]
+    },
+    "TELL": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL  (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL  (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL  (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL/TELL (5).jpg"
+      ]
+    },
+    "THANK": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK/THANK-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK/THANK-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK/THANK-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK/THANK-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK/THANK-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK/THANK-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK/THANK-7.jpg"
+      ]
+    },
+    "THAT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (10).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (11).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT/THAT (12).jpg"
+      ]
+    },
+    "THINGS": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINGS/THINGS (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINGS/THINGS (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINGS/THINGS (3).jpg"
+      ]
+    },
+    "THINK": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK/THINK-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK/THINK-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK/THINK-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK/THINK-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK/THINK-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK/THINK-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK/THINK-7.jpg"
+      ]
+    },
+    "TODAY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY/TODAY (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY/TODAY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY/TODAY (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY/TODAY (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY/TODAY (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY/TODAY (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY/TODAY (7).jpg"
+      ]
+    },
+    "TRAIN": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRAIN/TRAIN (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRAIN/TRAIN (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRAIN/TRAIN (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRAIN/TRAIN (5).jpg"
+      ]
+    },
+    "TRUST": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUST/TRUST (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUST/TRUST (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUST/TRUST (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUST/TRUST (4).jpg"
+      ]
+    },
+    "TRUTH": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUTH/TRUTH (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUTH/TRUTH (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUTH/TRUTH (3).jpg"
+      ]
+    },
+    "TURN ON": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TURN ON/TURN ON (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TURN ON/TURN ON (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TURN ON/TURN ON (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TURN ON/TURN ON (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TURN ON/TURN ON (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TURN ON/TURN ON (6).jpg"
+      ]
+    },
+    "UNDERSTAND": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/UNDERSTAND/UNDERSTAND (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/UNDERSTAND/UNDERSTAND (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/UNDERSTAND/UNDERSTAND (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/UNDERSTAND/UNDERSTAND (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/UNDERSTAND/UNDERSTAND (5).jpg"
+      ]
+    },
+    "WANT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WANT/want-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WANT/want-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WANT/want-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WANT/want-6.jpg"
+      ]
+    },
+    "WEAR": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR/WEAR (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR/WEAR (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR/WEAR (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR/WEAR (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR/WEAR (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR/WEAR (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR/WEAR (7).jpg"
+      ]
+    },
+    "WELCOME": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WELCOME/WELCOME (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WELCOME/WELCOME (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WELCOME/WELCOME (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WELCOME/WELCOME (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WELCOME/WELCOME (5).jpg"
+      ]
+    },
+    "WHAT": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (7).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (8).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (9).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (10).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (11).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (12).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (13).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (14).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (15).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT/WHAT (16).jpg"
+      ]
+    },
+    "WHERE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE/WHERE-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE/WHERE-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE/WHERE-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE/WHERE-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE/WHERE-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE/WHERE-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE/WHERE-7.jpg"
+      ]
+    },
+    "WHO": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO/WHO-1.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO/WHO-2.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO/WHO-3.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO/WHO-4.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO/WHO-5.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO/WHO-6.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO/WHO-7.jpg"
+      ]
+    },
+    "WORRY": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WORRY/WORRY (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WORRY/WORRY (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WORRY/WORRY (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WORRY/WORRY (4).jpg"
+      ]
+    },
+    "BIRD": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird/0403(77).mp4"
+    },
+    "YOU ARE PERFECT": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect/0403(21).mp4"
+    },
+    "MONSOON": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon/0403(25).mp4"
+    },
+    "AFTERNOON": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon/0403(85).mp4"
+    },
+    "BOY": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy/0403(33).mp4"
+    },
+    "EAT": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat/0403(38).mp4"
+    },
+    "DRINKING": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking/Drink_3.mp4"
+    },
+    "GIRL": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl/0403(86).mp4"
+    },
+    "BLACK": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black/0403(80).mp4"
+    },
+    "BROTHER": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother/0403(89).mp4"
+    },
+    "FATHER": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father/0403(95).mp4"
+    },
+    "EVENING": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening/0403(98).mp4"
+    },
+    "MOTHER": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother/0403(47).mp4"
+    },
+    "NIGHT": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night/0403(74).mp4"
+    },
+    "MUSIC": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music/0403(62).mp4"
+    },
+    "NOSE": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose/KrishnarajNose1.mp4"
+    },
+    "CAT": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat/0403.mp4"
+    },
+    "SIT": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit/0403(53).mp4"
+    },
+    "STAND": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand/0403(68).mp4"
+    },
+    "STUDENT": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student/0403(101).mp4"
+    },
+    "STUDY": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study/KrishnarajStudy1.mp4"
+    },
+    "TEACHER": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher/0403(107).mp4"
+    },
+    "THANK YOU": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou/0403(110).mp4"
+    },
+    "COW": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow/0403(3).mp4"
+    },
+    "TOMORROW": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow/0403(119).mp4"
+    },
+    "WORK": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work/0403(125).mp4"
+    },
+    "YESTERDAY": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday/0403(131).mp4"
+    },
+    "TEETH": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth/0403(134).mp4"
+    },
+    "HAND": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand/0403(128).mp4"
+    },
+    "WRITE": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write/0403(137).mp4"
+    },
+    "UMBRELLA": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla/UMBRELLA 1.mp4"
+    },
+    "RING": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring/0403(140).mp4"
+    },
+    "DOG": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog/0403(6).mp4"
+    },
+    "POWER": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power/KrishnarajPower3.mp4"
+    },
+    "FISH": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish/0403(10).mp4"
+    },
+    "GOOD MORNING": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning/0403(12).mp4"
+    },
+    "GREY": {
+      "dataset": "Amrita SLR",
+      "video": "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey/0403(15).mp4"
+    },
+    "LOVE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE/love or like (1).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE/love or like (2).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE/love or like (3).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE/love or like (4).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE/love or like (5).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE/love or like (6).jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE/love or like (7).jpg"
+      ]
+    },
+    "PLEASE": {
+      "dataset": "ISL-CSLRT",
+      "frames": [
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLEASE/PLEASE.jpg",
+        "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLEASE/PLEASE-1.jpg"
+      ]
+    }
+  },
+  "dataset_coverage": {
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/A LOT": "A LOT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ABUSE": "ABUSE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AFRAID": "AFRAID",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/AGREE": "AGREE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ALL": "ALL",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANGRY": "ANGRY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANYTHING": "ANYTHING",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/APPRECIATE": "APPRECIATE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BAD": "BAD",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BEAUTIFUL": "BEAUTIFUL",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BECOME": "BECOME",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BED": "BED",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BORED": "BORED",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/BRING": "BRING",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CHAT": "CHAT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CLASS": "CLASS",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLD": "COLD",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COLLEGE_SCHOOL": "COLLEGE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COMB": "COMB",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/COME": "COME",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CONGRATULATIONS": "CONGRATULATIONS",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/CRYING": "CRYING",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DARE": "DARE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DIFFERENCE": "DIFFERENCE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DILEMMA": "DILEMMA",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DISAPPOINTED": "DISAPPOINTED",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DO": "DO",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/DON'T CARE": "DO NOT CARE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ENJOY": "ENJOY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FAVOUR": "FAVOUR",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FEVER": "FEVER",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FINE": "FINE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FOOD": "FOOD",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FREE": "FREE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FRIEND": "FRIEND",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/FROM": "FROM",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GO": "GO",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GOOD": "GOOD",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GRATEFUL": "GRATEFUL",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAD": "HAD",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAPPENED": "HAPPENED",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HAPPY": "HAPPY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEAR": "HEAR",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HEART": "HEART",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELLO_HI": "HELLO",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HELP": "HELP",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HIDING": "HIDING",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HOW": "HOW",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HUNGRY": "HUNGRY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/HURT": "HURT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/I_ME_MINE_MY": "I, ME, MY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KIND": "KIND",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LEAVE": "LEAVE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE": "LIKE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIKE_LOVE": "LOVE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEAN IT": "MEAN IT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEDICINE": "MEDICINE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MEET": "MEET",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NAME": "NAME",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NICE": "NICE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOT": "NOT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NUMBER": "NUMBER",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OLD_AGE": "OLD AGE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ON THE WAY": "ON THE WAY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/OUTSIDE": "OUTSIDE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PHONE": "PHONE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLACE": "PLACE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLEASE": "PLEASE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/POUR": "POUR",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PREPARE": "PREPARE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PROMISE": "PROMISE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REALLY": "REALLY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/REPEAT": "REPEAT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ROOM": "ROOM",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SERVE": "SERVE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SHIRT": "SHIRT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SITTING": "SITTING",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLEEP": "SLEEP",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SLOWER": "SLOWER",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SO MUCH": "SO MUCH",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOFTLY": "SOFTLY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME HOW": "SOMEHOW",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME ONE": "SOMEONE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOMETHING": "SOMETHING",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SORRY": "SORRY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SPEAK": "SPEAK",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STOP": "STOP",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/STUBBORN": "STUBBORN",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SURE": "SURE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE CARE": "TAKE CARE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TAKE TIME": "TAKE TIME",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TALK": "TALK",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TELL": "TELL",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THANK": "THANK",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THAT": "THAT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINGS": "THINGS",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THINK": "THINK",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THIRSTY": "THIRSTY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TIRED": "TIRED",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TODAY": "TODAY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRAIN": "TRAIN",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUST": "TRUST",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TRUTH": "TRUTH",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/TURN ON": "TURN ON",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/UNDERSTAND": "UNDERSTAND",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WANT": "WANT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WATER": "WATER",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WEAR": "WEAR",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WELCOME": "WELCOME",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHAT": "WHAT",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHERE": "WHERE",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHO": "WHO",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WORRY": "WORRY",
+    "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/YOU": "YOU",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/1.bird": "BIRD",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/10.youareperfect": "YOU ARE PERFECT",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/11.monsoon": "MONSOON",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/12.afternoon": "AFTERNOON",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/13.angry": "ANGRY",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/14.bad": "BAD",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/15.boy": "BOY",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/16.eat": "EAT",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/17.friend": "FRIEND",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/18.drinking": "DRINKING",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/19.girl": "GIRL",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/2.black": "BLACK",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/20.brother": "BROTHER",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/21.good": "GOOD",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/22.father": "FATHER",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/23.evening": "EVENING",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/24.help": "HELP",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/25.mother": "MOTHER",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/26.NAME": "NAME",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/27.Night": "NIGHT",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/28.Music": "MUSIC",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/29.nose": "NOSE",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/3.cat": "CAT",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/30.sleep": "SLEEP",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/31.sit": "SIT",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/32.sorry": "SORRY",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/33.stand": "STAND",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/34.stop": "STOP",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/35.student": "STUDENT",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/36.study": "STUDY",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/37.teacher": "TEACHER",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/38.thankyou": "THANK YOU",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/39.today": "TODAY",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/4.cow": "COW",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/40.tommorow": "TOMORROW",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/41.welcome": "WELCOME",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/42.work": "WORK",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/43.yesterday": "YESTERDAY",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/44.teeth": "TEETH",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/45.hand": "HAND",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/46.write": "WRITE",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/47.umberlla": "UMBRELLA",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/48.ring": "RING",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/5.dog": "DOG",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/50.power": "POWER",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/6.fish": "FISH",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/7.goodmorning": "GOOD MORNING",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/8.grey": "GREY",
+    "dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR- Real Time ISL Dataset/Amrita SLR Dataset/sign project/9.hello": "HELLO"
+  },
+  "excluded": [
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ANY",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GLASS",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/GOT",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/KNOW",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/LIGHT",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/MAKE",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NEED",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NEVER",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/New folder",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/NOW",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/ONWARDS",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/PLANNED",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/SOME MORE",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THERE",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/THIS ONE",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/VERY",
+      "reason": "No ordered image take with at least two frames"
+    },
+    {
+      "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Word_Level/WHEN",
+      "reason": "No ordered image take with at least two frames"
+    }
+  ]
+}

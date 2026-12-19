@@ -194,7 +194,8 @@ def predict_word_sequence(sequence):
 
     if WORD_V2_MODEL_PATH.is_file():
         label, confidence, top_predictions = predict_candidate(sequence, WORD_V2_MODEL_PATH, 49)
-        return clean_word(label), confidence, [(clean_word(word), score) for word, score in top_predictions]
+        return (amrita_english_label(label), confidence,
+                [(amrita_english_label(word), score) for word, score in top_predictions])
 
     model, scaler, classes = load_word_assets()
 
@@ -234,10 +235,21 @@ def predict_word_sequence(sequence):
     ]
 
     return (
-        predicted_word,
+        amrita_english_label(predicted_word),
         float(probabilities[best_index]),
-        top_predictions
+        [(amrita_english_label(label), score) for label, score in top_predictions]
     )
+
+
+def amrita_english_label(label):
+    """Map numbered training folders to the matching English label."""
+    normalized = clean_word(label).casefold()
+    aliases = {
+        "goodmorning": "good morning", "thankyou": "thank you",
+        "tommorow": "tomorrow", "umberlla": "umbrella",
+        "youareperfect": "you are perfect",
+    }
+    return aliases.get(normalized, re.sub(r"\s+", " ", re.sub(r"^\d+\s*\.\s*", "", normalized)))
 
 def predict_word_video(video_path):
 

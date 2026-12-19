@@ -1,0 +1,688 @@
+{
+  "are you free today": {
+    "track": "sentence_0",
+    "gloss": "YOU FREE TODAY",
+    "prompt": "are you free today",
+    "fps": 3.2051282051282053,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you free today/free (5).MP4"
+  },
+  "are you hiding something": {
+    "track": "sentence_1",
+    "gloss": "YOU HIDE SOMETHING",
+    "prompt": "are you hiding something",
+    "fps": 3.947368421052632,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/are you hiding something/MVI_6209.MP4"
+  },
+  "bring water for me": {
+    "track": "sentence_2",
+    "gloss": "BRING WATER ME",
+    "prompt": "bring water for me",
+    "fps": 3.865979381443299,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/bring water for me/bring water for me (8).MP4"
+  },
+  "can i help you": {
+    "track": "sentence_3",
+    "gloss": "I HELP YOU",
+    "prompt": "can i help you",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can i help you/can i help you (2).mp4"
+  },
+  "can you repeat that please": {
+    "track": "sentence_4",
+    "gloss": "YOU REPEAT PLEASE",
+    "prompt": "can you repeat that please",
+    "fps": 12.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/can you repeat that please/can you repeat that please (7).mp4"
+  },
+  "comb your hair": {
+    "track": "sentence_5",
+    "gloss": "COMB YOU HAIR",
+    "prompt": "comb your hair",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/comb your hair/comb your hair (2).mp4"
+  },
+  "congratulations": {
+    "track": "sentence_6",
+    "gloss": "CONGRATULATIIONS",
+    "prompt": "congratulations",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/congratulations/congratulations.mp4"
+  },
+  "could you please talk slower": {
+    "track": "sentence_7",
+    "gloss": "YOU PLEASE TALK SLOWER",
+    "prompt": "could you please talk slower",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/could you please talk slower/could you please talk slower (2).mp4"
+  },
+  "do me a favour": {
+    "track": "sentence_8",
+    "gloss": "DO ME FAVOUR",
+    "prompt": "do me a favour",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do me a favour/do me a favour.mp4"
+  },
+  "do not abuse him": {
+    "track": "sentence_9",
+    "gloss": "DONOT ABUSE HIM",
+    "prompt": "do not abuse him",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not abuse him/do not abuse him (2).mp4"
+  },
+  "do not be stubborn": {
+    "track": "sentence_10",
+    "gloss": "DONOT BE STUBBORN",
+    "prompt": "do not be stubborn",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not be stubborn/do not be stubborn (2).mp4"
+  },
+  "do not hurt me": {
+    "track": "sentence_11",
+    "gloss": "DONOT HURT ME",
+    "prompt": "do not hurt me",
+    "fps": 2.952755905511811,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not hurt me/hurt me (4).MP4"
+  },
+  "do not make me angry": {
+    "track": "sentence_12",
+    "gloss": "DO NOT MAKE ME ANGRY",
+    "prompt": "do not make me angry",
+    "fps": 4.1208791208791204,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not make me angry/me angry (5).MP4"
+  },
+  "do not take it to the heart": {
+    "track": "sentence_13",
+    "gloss": "DO NOT TAKE IT HEART",
+    "prompt": "do not take it to the heart",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not take it to the heart/do not take it to the heart (2).mp4"
+  },
+  "do not worry": {
+    "track": "sentence_14",
+    "gloss": "DO NOT WORRY",
+    "prompt": "do not worry",
+    "fps": 3.605769230769231,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do not worry/worry (4).MP4"
+  },
+  "do you need something": {
+    "track": "sentence_15",
+    "gloss": "DO YOU NEED SOMETHING",
+    "prompt": "do you need something",
+    "fps": 2.678571428571429,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/do you need something/something (3).MP4"
+  },
+  "go and sleep": {
+    "track": "sentence_16",
+    "gloss": "GO SLEEP",
+    "prompt": "go and sleep",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/go and sleep/go and sleep (2).mp4"
+  },
+  "had your food": {
+    "track": "sentence_17",
+    "gloss": "YOUR FOOD",
+    "prompt": "had your food",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/had your food/had your food.mp4"
+  },
+  "he came by train": {
+    "track": "sentence_18",
+    "gloss": "HE CAME TRAIN",
+    "prompt": "he came by train",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he came by train/he came by train.mp4"
+  },
+  "he is going into the room": {
+    "track": "sentence_19",
+    "gloss": "HE GO  INTO  ROOM",
+    "prompt": "he is going into the room",
+    "fps": 2.9296875,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/He is going into the room/room (4).MP4"
+  },
+  "he is on the way": {
+    "track": "sentence_20",
+    "gloss": "HE ON WAY",
+    "prompt": "he is on the way",
+    "fps": 4.1208791208791204,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he is on the way/way (4).MP4"
+  },
+  "he she is my friend": {
+    "track": "sentence_21",
+    "gloss": "HE SHE MY FRIEND",
+    "prompt": "he she is my friend",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he she is my friend/heshe is my friend.mp4"
+  },
+  "he would be coming today": {
+    "track": "sentence_22",
+    "gloss": "HE COMING TODAY",
+    "prompt": "he would be coming today",
+    "fps": 2.840909090909091,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/he would be coming today/today (5).MP4"
+  },
+  "help me": {
+    "track": "sentence_23",
+    "gloss": "HELP ME",
+    "prompt": "help me",
+    "fps": 5.281690140845071,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/help me/help me (5).MP4"
+  },
+  "hi how are you": {
+    "track": "sentence_24",
+    "gloss": "HI HOW YOU",
+    "prompt": "hi how are you",
+    "fps": 4.076086956521739,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/hi how are you/hi how are you (7).MP4"
+  },
+  "how are things": {
+    "track": "sentence_25",
+    "gloss": "HOW THINGS",
+    "prompt": "how are things",
+    "fps": 2.0161290322580645,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how are things/things (4).MP4"
+  },
+  "how can i help you": {
+    "track": "sentence_26",
+    "gloss": "HOW I HELP YOU",
+    "prompt": "how can i help you",
+    "fps": 12.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i help you/how can i help you (1).mp4"
+  },
+  "how can i trust you": {
+    "track": "sentence_27",
+    "gloss": "HOW I TRUST YOU",
+    "prompt": "how can i trust you",
+    "fps": 3.2894736842105265,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how can i trust you/trust (5).MP4"
+  },
+  "how dare you": {
+    "track": "sentence_28",
+    "gloss": "HOW DARE YOU",
+    "prompt": "how dare you",
+    "fps": 3.75,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how dare you/how dare you (2).mp4"
+  },
+  "how old are you": {
+    "track": "sentence_29",
+    "gloss": "HOW OLD YOU",
+    "prompt": "how old are you",
+    "fps": 3.865979381443299,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/how old are you/how old are you (5).MP4"
+  },
+  "i am afraid of that": {
+    "track": "sentence_30",
+    "gloss": "I AFRAID THAT",
+    "prompt": "i am afraid of that",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am afraid of that/i am afraid of that.mp4"
+  },
+  "i am age": {
+    "track": "sentence_31",
+    "gloss": "I (AGE)",
+    "prompt": "i am (age)",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am (age)/i am (age) (6).mp4"
+  },
+  "i am crying": {
+    "track": "sentence_32",
+    "gloss": "I CRY",
+    "prompt": "i am crying",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am crying/i am crying.mp4"
+  },
+  "i am feeling bored": {
+    "track": "sentence_33",
+    "gloss": "I FEELING BORED",
+    "prompt": "i am feeling bored",
+    "fps": 3.151260504201681,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling bored/bored (4).MP4"
+  },
+  "i am feeling cold": {
+    "track": "sentence_34",
+    "gloss": "I FEELING COLD",
+    "prompt": "i am feeling cold",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am feeling cold/i am feeling cold.mp4"
+  },
+  "i am fine thank you sir": {
+    "track": "sentence_35",
+    "gloss": "I FINE. THANK YOU SIR",
+    "prompt": "i am fine. thank you sir",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am fine. thank you sir/i am fine. thank you sir.mp4"
+  },
+  "i am hungry": {
+    "track": "sentence_36",
+    "gloss": "I HUNGRY",
+    "prompt": "i am hungry",
+    "fps": 3.640776699029126,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am hungry/i am hungry   (3).MP4"
+  },
+  "i am in dilemma what to do": {
+    "track": "sentence_37",
+    "gloss": "I IN DILEMMA WHAT TO DO",
+    "prompt": "i am in dilemma what to do",
+    "fps": 2.6595744680851063,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am in dilemma what to do/dilemma (5).MP4"
+  },
+  "i am not really sure": {
+    "track": "sentence_38",
+    "gloss": "I NOT REALLY SURE",
+    "prompt": "i am not really sure",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am not really sure/i am not really sure.mp4"
+  },
+  "i am really grateful": {
+    "track": "sentence_39",
+    "gloss": "I REALLY GRATEFUL",
+    "prompt": "i am really grateful",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am really grateful/i am really grateful (2).mp4"
+  },
+  "i am sitting in the class": {
+    "track": "sentence_40",
+    "gloss": "I SITTING IN THE CLASS",
+    "prompt": "i am sitting in the class",
+    "fps": 2.1186440677966103,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am sitting in the class/sitting (4).MP4"
+  },
+  "i am so sorry to hear that": {
+    "track": "sentence_41",
+    "gloss": "I AM SO SORRY TO HEAR THAT",
+    "prompt": "i am so sorry to hear that",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am so sorry to hear that/i am so sorry to hear that.mp4"
+  },
+  "i am suffering from fever": {
+    "track": "sentence_42",
+    "gloss": "I SUFFERING FROM FEVER",
+    "prompt": "i am suffering from fever",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am suffering from fever/i am suffering from fever.mp4"
+  },
+  "i am tired": {
+    "track": "sentence_43",
+    "gloss": "I TIRED",
+    "prompt": "i am tired",
+    "fps": 5.0675675675675675,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am tired/tired (4).MP4"
+  },
+  "i am very happy": {
+    "track": "sentence_44",
+    "gloss": "I VERY HAPPY",
+    "prompt": "i am very happy",
+    "fps": 3.4090909090909087,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i am very happy/very happy (4).MP4"
+  },
+  "i can not help you there": {
+    "track": "sentence_45",
+    "gloss": "I NOT HELP YOU THERE",
+    "prompt": "i can not help you there",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i can not help you there/i can not help you there (2).mp4"
+  },
+  "i do not agree": {
+    "track": "sentence_46",
+    "gloss": "I DONOT AGREE",
+    "prompt": "i do not agree",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not agree/i do not agree.mp4"
+  },
+  "i do not like it": {
+    "track": "sentence_47",
+    "gloss": "I DO NOT LIKE IT",
+    "prompt": "i do not like it",
+    "fps": 2.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not like it/i do not like it (2).mp4"
+  },
+  "i do not mean it": {
+    "track": "sentence_48",
+    "gloss": "I DO NOT MEAN IT",
+    "prompt": "i do not mean it",
+    "fps": 2.167630057803468,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i do not mean it/mean (5).MP4"
+  },
+  "i enjoyed a lot": {
+    "track": "sentence_49",
+    "gloss": "I ENJOYED A LOT",
+    "prompt": "i enjoyed a lot",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i enjoyed a lot/i enjoyed a lot (2).mp4"
+  },
+  "i got hurt": {
+    "track": "sentence_50",
+    "gloss": "I GOT HURT",
+    "prompt": "i got hurt",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i got hurt/i got hurt.mp4"
+  },
+  "i like you i love you": {
+    "track": "sentence_51",
+    "gloss": "I LIKE YOU I LOVE YOU",
+    "prompt": "i like you i love you",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i like you i love you/i love you (2).mp4"
+  },
+  "i need water": {
+    "track": "sentence_52",
+    "gloss": "I NEED WATER",
+    "prompt": "i need water",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i need water/i need water 2.mp4"
+  },
+  "i promise": {
+    "track": "sentence_53",
+    "gloss": "I PROMISE",
+    "prompt": "i promise",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i promise/i promise (2).mp4"
+  },
+  "i really appreciate it": {
+    "track": "sentence_54",
+    "gloss": "I REALLY APPRECIATE IT",
+    "prompt": "i really appreciate it",
+    "fps": 3.571428571428571,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i really appreciate it/i really appreciate it (3).MP4"
+  },
+  "i somehow got to know about it": {
+    "track": "sentence_55",
+    "gloss": "I SOMEHOW GOT KNOW ABOUT IT",
+    "prompt": "i somehow got to know about it",
+    "fps": 3.0737704918032787,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i somehow got to know about it/somehow (5).MP4"
+  },
+  "i was stopped by some one": {
+    "track": "sentence_56",
+    "gloss": "I STOPPED BY SOMEONE",
+    "prompt": "i was stopped by some one",
+    "fps": 3.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/i was stopped by some one/i was stopped by someone (2).mp4"
+  },
+  "it does not make any difference to me": {
+    "track": "sentence_57",
+    "gloss": "IT DO NOT MAKE ANY DIFFERENCE TO ME",
+    "prompt": "it does not make any difference to me",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/it does not make any difference to me/it does not make any difference to me.mp4"
+  },
+  "it was nice chatting with you": {
+    "track": "sentence_58",
+    "gloss": "IT NICE CHAT WITH YOU",
+    "prompt": "it was nice chatting with you",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/it was nice chatting with you/it was nice chatting with you.mp4"
+  },
+  "let him take time": {
+    "track": "sentence_59",
+    "gloss": "LET HIM TAKE TIME",
+    "prompt": "let him take time",
+    "fps": 4.166666666666667,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/let him take time/time (5).MP4"
+  },
+  "my name is xxxxxxxx": {
+    "track": "sentence_60",
+    "gloss": "MY NAME XXXXXXXX",
+    "prompt": "my name is xxxxxxxx",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/my name is xxxxxxxx/my name is xxxxxxxx (6).mp4"
+  },
+  "nice to meet you": {
+    "track": "sentence_61",
+    "gloss": "NICE MEET YOU",
+    "prompt": "nice to meet you",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/nice to meet you/nice to meet you (7).mp4"
+  },
+  "now onwards he will never hurt you": {
+    "track": "sentence_62",
+    "gloss": "NOW ONWARDS HE NEVER HURT YOU",
+    "prompt": "now onwards he will never hurt you",
+    "fps": 3.75,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/now onwards he will never hurt you/now onwards he will never hurt you.mp4"
+  },
+  "pour some more water into the glass": {
+    "track": "sentence_63",
+    "gloss": "POUR SOME MORE WATER INTO THE GLASS",
+    "prompt": "pour some more water into the glass",
+    "fps": 3.90625,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/pour some more water into the glass/pour (5).MP4"
+  },
+  "prepare the bed": {
+    "track": "sentence_64",
+    "gloss": "PREPARE BED",
+    "prompt": "prepare the bed",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/prepare the bed/prepare the bed (2).mp4"
+  },
+  "serve the food": {
+    "track": "sentence_65",
+    "gloss": "SERVE FOOD",
+    "prompt": "serve the food",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/serve the food/serve the food (2).mp4"
+  },
+  "shall we go outside": {
+    "track": "sentence_66",
+    "gloss": "WE GO OUTSIDE",
+    "prompt": "shall we go outside",
+    "fps": 3.0737704918032787,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/shall we go outside/outside (4).MP4"
+  },
+  "speak softly": {
+    "track": "sentence_67",
+    "gloss": "SPEAK SOFTLY",
+    "prompt": "speak softly",
+    "fps": 12.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/speak softly/speak softly.mp4"
+  },
+  "take care of yourself": {
+    "track": "sentence_68",
+    "gloss": "TAKE CARE OF YOURSELF",
+    "prompt": "take care of yourself",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/take care of yourself/take care of yourself.mp4"
+  },
+  "tell me truth": {
+    "track": "sentence_69",
+    "gloss": "TELL ME TRUTH",
+    "prompt": "tell me truth",
+    "fps": 4.62962962962963,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/tell me truth/truth (4).MP4"
+  },
+  "thank you so much": {
+    "track": "sentence_70",
+    "gloss": "THANK YOU SO MUCH",
+    "prompt": "thank you so much",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/thank you so much/thank you so much (7).mp4"
+  },
+  "that is so kind of you": {
+    "track": "sentence_71",
+    "gloss": "THAT KIND YOU",
+    "prompt": "that is so kind of you",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/that is so kind of you/that is so kind of you.mp4"
+  },
+  "this place is beautiful": {
+    "track": "sentence_72",
+    "gloss": "THIS PLACE BEAUTIFUL",
+    "prompt": "this place is beautiful",
+    "fps": 3.3482142857142856,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/This place is beautiful/beautiful (4).MP4"
+  },
+  "try to understand": {
+    "track": "sentence_73",
+    "gloss": "TRY TO UNDERSTAND",
+    "prompt": "try to understand",
+    "fps": 2.586206896551724,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/try to understand/understand (5).MP4"
+  },
+  "turn on light turn off light": {
+    "track": "sentence_74",
+    "gloss": "TURN ON LIGHT TURN OFF LIGHT",
+    "prompt": "turn on light turn off light",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/turn on light turn off light/turn on lightturn off light.mp4"
+  },
+  "we are all with you": {
+    "track": "sentence_75",
+    "gloss": "WE ALL WITH YOU",
+    "prompt": "we are all with you",
+    "fps": 4.213483146067416,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/we are all with you/MVI_6208.MP4"
+  },
+  "wear the shirt": {
+    "track": "sentence_76",
+    "gloss": "WEAR SHIRT",
+    "prompt": "wear the shirt",
+    "fps": 3.75,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/wear the shirt/shirt (5).MP4"
+  },
+  "what are you doing": {
+    "track": "sentence_77",
+    "gloss": "WHAT YOU DO",
+    "prompt": "what are you doing",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what are you doing/what are you doing (8).mp4"
+  },
+  "what did you tell him": {
+    "track": "sentence_78",
+    "gloss": "WHAT YOU TELL HIM",
+    "prompt": "what did you tell him",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what did you tell him/what did you tell him.mp4"
+  },
+  "what do you do": {
+    "track": "sentence_79",
+    "gloss": "WHAT YOU DO",
+    "prompt": "what do you do",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you do/what do you do (7).mp4"
+  },
+  "what do you think": {
+    "track": "sentence_80",
+    "gloss": "WHAT DO YOU THINK",
+    "prompt": "what do you think",
+    "fps": 3.75,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you think/what do you think (8).mp4"
+  },
+  "what do you want to become": {
+    "track": "sentence_81",
+    "gloss": "WHAT DO YOU WANT BECOME",
+    "prompt": "what do you want to become",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what do you want to become/what do you want to become (2).mp4"
+  },
+  "what happened": {
+    "track": "sentence_82",
+    "gloss": "WHAT HAPPENED",
+    "prompt": "what happened",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what happened/what happened.mp4"
+  },
+  "what is your phone number": {
+    "track": "sentence_83",
+    "gloss": "WHAT YOUR PHONE NUMBER",
+    "prompt": "what is your phone number",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what is your phone number/what is your phone number (8).mp4"
+  },
+  "what you want": {
+    "track": "sentence_84",
+    "gloss": "WHAT YOU WANT",
+    "prompt": "what you want",
+    "fps": 12.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/what you want/what you want (7).mp4"
+  },
+  "when will the train leave": {
+    "track": "sentence_85",
+    "gloss": "WHEN TRAIN LEAVE",
+    "prompt": "when will the train leave",
+    "fps": 3.75,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/when will the train leave/when will the train leave.mp4"
+  },
+  "where are you from": {
+    "track": "sentence_86",
+    "gloss": "WHERE YOU FROM",
+    "prompt": "where are you from",
+    "fps": 3.947368421052632,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/where are you from/where are you from (3).MP4"
+  },
+  "which college school are you from": {
+    "track": "sentence_87",
+    "gloss": "WHICH COLLEGE SCHOOL YOU FROM",
+    "prompt": "which college school are you from",
+    "fps": 2.5167785234899327,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/which collegeschool are you from/college school (3).MP4"
+  },
+  "who are you": {
+    "track": "sentence_88",
+    "gloss": "WHO YOU",
+    "prompt": "who are you",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/who are you/who are you (8).mp4"
+  },
+  "why are you angry": {
+    "track": "sentence_89",
+    "gloss": "WHY YOU ANGRY",
+    "prompt": "why are you angry",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you angry/why are you angry (2).mp4"
+  },
+  "why are you crying": {
+    "track": "sentence_90",
+    "gloss": "WHY YOU CRY",
+    "prompt": "why are you crying",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you crying/why are you crying (2).mp4"
+  },
+  "why are you disappointed": {
+    "track": "sentence_91",
+    "gloss": "WHY YOU DISAPPOINTED",
+    "prompt": "why are you disappointed",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/why are you disappointed/why are you disappointed.mp4"
+  },
+  "you are bad": {
+    "track": "sentence_92",
+    "gloss": "YOU BAD",
+    "prompt": "you are bad",
+    "fps": 12.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are bad/you are bad.mp4"
+  },
+  "you are good": {
+    "track": "sentence_93",
+    "gloss": "YOU GOOD",
+    "prompt": "you are good",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are good/you are good.mp4"
+  },
+  "you are welcome": {
+    "track": "sentence_94",
+    "gloss": "YOU WELCOME",
+    "prompt": "you are welcome",
+    "fps": 7.5,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you are welcome/you are welcome (2).mp4"
+  },
+  "you can do it": {
+    "track": "sentence_95",
+    "gloss": "YOU DO IT",
+    "prompt": "you can do it",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you can do it/you can do it.mp4"
+  },
+  "you do anything i do not care": {
+    "track": "sentence_96",
+    "gloss": "YOU DO ANYTHING, I DO NOT CARE",
+    "prompt": "you do anything, i do not care",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you do anything, i do not care/you do anything, i do not care (2).mp4"
+  },
+  "you need a medicine take this one": {
+    "track": "sentence_97",
+    "gloss": "YOU NEED A MEDICINE, TAKE THIS ONE",
+    "prompt": "you need a medicine, take this one",
+    "fps": 5.0,
+    "source": "dataset/kcmpdxky7p-1/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Videos_Sentence_Level/you need a medicine, take this one/you need a medicine, take this one.mp4"
+  }
+}

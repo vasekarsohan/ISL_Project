@@ -13,6 +13,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 import cv2
+import imageio_ffmpeg
 import numpy as np
 import uvicorn
 
@@ -21,6 +22,7 @@ from signbridge.production.animation import generate_animation
 from signbridge.recognition.sentence import predict_sentence_sequence
 from signbridge.recognition.video import FEATURES, FRAMES
 from signbridge.recognition.word import predict_word_sequence
+from signbridge.recognition.word import amrita_english_label
 from signbridge.web import app
 
 
@@ -50,8 +52,9 @@ def check_http(base, folder, check_ffmpeg):
     assert api(base, "/api/health") == (200, {"status": "ok"})
     status, vocabulary = api(base, "/api/vocabulary")
     assert status == 200 and "water" in vocabulary["words"]
+    assert len(vocabulary["amritaWords"]) == 49, vocabulary["amritaWords"]
     status, reports = api(base, "/api/benchmarks")
-    assert status == 200 and [model["classes"] for model in reports] == [49, 8]
+    assert status == 200 and [model["classes"] for model in reports] == [49, 8, 97]
     for report in reports:
         assert report["clips"] > 0
         assert np.isclose(report["accuracy"], report["correct"] / report["clips"])
@@ -63,6 +66,14 @@ def check_http(base, folder, check_ffmpeg):
         assert len(animation["starts"]) == len(glosses)
         assert any(frame != animation["frames"][0] for frame in animation["frames"][1:])
     assert api(base, "/api/animate", {"text": "bring water", "mode": "word"})[0] == 422
+    assert len(vocabulary["words"]) > 100, "Expanded word vocabulary was not packaged."
+    for word in vocabulary["words"]:
+        status, animation = api(base, "/api/animate", {"text": word, "mode": "word"})
+        assert status == 200, (word, animation)
+        assert len(animation["frames"]) > 2, word
+        assert all(len(frame) == 81 for frame in animation["frames"]), word
+    for word in ("bird", "umbrella", "tomorrow", "good morning", "please", "love"):
+        assert word in vocabulary["words"], word
     assert api(base, "/api/animate", {"text": "Hello!", "mode": "invalid"})[0] == 422
     assert api(base, "/api/animate", {"text": "x" * 401})[0] == 422
     status, animation = api(base, "/api/animate", {"text": "I'm hungry. You are tired."})
@@ -90,13 +101,18 @@ def check_http(base, folder, check_ffmpeg):
 
 
 def check_models():
+    assert amrita_english_label("16.eat") == "eat"
+    assert amrita_english_label("12.afternoon") == "afternoon"
+    assert amrita_english_label("40.tommorow") == "tomorrow"
     landmarks = np.zeros((FRAMES, FEATURES), dtype=np.float32)
     landmarks[:, 0] = 0.5
     word, confidence, candidates = predict_word_sequence(landmarks)
     phrase, alternatives = predict_sentence_sequence(landmarks)
+    full_sentence, full_alternatives = predict_sentence_sequence(landmarks, full_corpus=True)
     assert word and np.isfinite(confidence) and len(candidates) == 3
     assert phrase and len(alternatives) == 3
-    print("Word and phrase model inference passed.")
+    assert full_sentence and len(full_alternatives) == 3
+    print("Word, phrase, and 97-label sentence model inference passed.")
     for word, gloss in WORD_GLOSSES.items():
         animation = generate_animation(word, single_word=True)
         assert animation["glosses"] == ((gloss,),)
@@ -115,7 +131,7 @@ def main():
             parser.error("Live API and FFmpeg checks require backend tests.")
         check_models()
         return
-    check_ffmpeg = which("ffmpeg") is not None
+    check_ffmpeg = which("ffmpeg") is not None or Path(imageio_ffmpeg.get_ffmpeg_exe()).is_file()
     if args.require_ffmpeg and not check_ffmpeg:
         raise RuntimeError("FFmpeg is required to check microphone input.")
 

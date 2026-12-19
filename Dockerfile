@@ -35,8 +35,8 @@ RUN --mount=type=cache,target=/root/.cache/pip \
 
 COPY signbridge/ signbridge/
 COPY models/word/word_motion_v2.joblib models/word/
-COPY models/sentence/sentence_motion_v2.joblib models/sentence/
-COPY data/production/isl_motion.npz data/production/
+COPY models/sentence/sentence_motion_v2.joblib models/sentence/full_corpus_motion_v2.joblib models/sentence/
+COPY data/production/isl_motion.npz data/production/sentence_motion.npz data/production/sentence_prompts.json data/production/word_vocabulary.json data/production/
 COPY reports/model_benchmark/word_results.json reports/model_benchmark/sentence_results.json ./reports/model_benchmark/
 COPY --from=frontend /build/dist frontend/dist/
 

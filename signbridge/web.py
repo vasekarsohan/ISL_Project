@@ -2,21 +2,26 @@
 
 import json
 import logging
+import re
 import subprocess
+from shutil import which
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from time import perf_counter
 from typing import Literal
 
+import imageio_ffmpeg
 import speech_recognition as sr
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from starlette.concurrency import run_in_threadpool
 
-from signbridge.paths import PROJECT_ROOT, REPORTS_DIR
-from signbridge.production.animation import generate_animation
-from signbridge.production.translator import EXAMPLES, WORD_EXAMPLES, WORD_GLOSSES
+from signbridge.paths import AMRITA_CLIPS_DIR, PROJECT_ROOT, REPORTS_DIR
+from signbridge.production.animation import generate_animation, sentence_prompts
+from signbridge.production.intent import suggest_phrase
+from signbridge.speech.text import clean_text
+from signbridge.production.translator import EXAMPLES, WORD_EXAMPLES, WORD_GLOSSES, translate_to_gloss
 from signbridge.recognition.sentence import predict_sentence_video
 from signbridge.recognition.word import predict_word_video
 
@@ -30,6 +35,7 @@ AUDIO_TYPES = {
 
 
 class AnimationRequest(BaseModel):
+    allow_mapping: bool = False
     text: str = Field(min_length=1, max_length=400)
     mode: Literal["word", "phrase"] = "phrase"
 
@@ -41,18 +47,31 @@ def health():
 
 @app.get("/api/vocabulary")
 def vocabulary():
-    return {"words": sorted(WORD_GLOSSES), "wordExamples": WORD_EXAMPLES, "phraseExamples": EXAMPLES}
+    amrita_words = []
+    if AMRITA_CLIPS_DIR.exists():
+        amrita_words = sorted(
+            re.sub(r"^\d+\.", "", folder.name).lower()
+            for folder in AMRITA_CLIPS_DIR.iterdir()
+            if folder.is_dir() and re.sub(r"^\d+\.", "", folder.name).lower() in WORD_GLOSSES
+        )
+    return {"words": sorted(WORD_GLOSSES), "wordExamples": WORD_EXAMPLES, "amritaWords": amrita_words,
+            "phraseExamples": EXAMPLES, "sentences": [entry["prompt"] for entry in sentence_prompts().values()]}
 
 
 @app.get("/api/benchmarks")
 def benchmarks():
     scores = {}
     for kind, name, dataset, classes in (
-        ("word", "Word model", "Amrita SLR", 49), ("sentence", "Phrase model", "ISL-CSLRT", 8),
+        ("word", "Word model", "Amrita SLR", 49),
+        ("sentence", "Phrase model", "ISL-CSLRT", 8),
+        ("fresh_sentence", "Full sentence model", "ISL-CSLRT", 97),
     ):
-        path = REPORTS_DIR / "model_benchmark" / f"{kind}_results.json"
+        report = "results.json" if kind == "fresh_sentence" else f"{kind}_results.json"
+        folder = "fresh_sentence_benchmark" if kind == "fresh_sentence" else "model_benchmark"
+        path = REPORTS_DIR / folder / report
         try:
-            result = json.loads(path.read_text(encoding="utf-8"))["held_out_candidate"]
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            result = payload["models"]["extra_trees"]["test"] if kind == "fresh_sentence" else payload["held_out_candidate"]
         except FileNotFoundError:
             continue
         scores[kind] = {"name": name, "dataset": dataset, "classes": classes, **result}
@@ -61,6 +80,14 @@ def benchmarks():
 
 @app.post("/api/animate")
 def animate(data: AnimationRequest):
+    if data.allow_mapping and data.mode == "phrase":
+        if clean_text(data.text) not in sentence_prompts():
+            try:
+                translate_to_gloss(data.text)
+            except ValueError:
+                suggested = suggest_phrase(data.text)
+                if suggested:
+                    return {"suggestedPhrase": suggested}
     try:
         return generate_animation(data.text, single_word=data.mode == "word")
     except ValueError as error:
@@ -93,7 +120,7 @@ def recognize_video(path, mode):
     if mode == "word":
         label, confidence, candidates = predict_word_video(path)
     else:
-        label, candidates = predict_sentence_video(path)
+        label, candidates = predict_sentence_video(path, full_corpus=mode == "sentence")
         confidence = next((score for name, score in candidates if name == label), None)
     return {
         "text": label, "confidence": confidence, "candidates": candidates,
@@ -102,7 +129,7 @@ def recognize_video(path, mode):
 
 
 @app.post("/api/recognize/{mode}")
-async def recognize(request: Request, mode: Literal["word", "phrase"]):
+async def recognize(request: Request, mode: Literal["word", "phrase", "sentence"]):
     suffix = VIDEO_TYPES.get(media_type(request))
     if suffix is None:
         raise HTTPException(415, "Use a WebM, MP4, or MOV clip.")
@@ -121,7 +148,7 @@ async def recognize(request: Request, mode: Literal["word", "phrase"]):
 def recognize_audio(path, format_name):
     try:
         audio = subprocess.run(
-            ["ffmpeg", "-nostdin", "-v", "error", "-protocol_whitelist", "file,pipe", "-f", format_name,
+            [which("ffmpeg") or imageio_ffmpeg.get_ffmpeg_exe(), "-nostdin", "-v", "error", "-protocol_whitelist", "file,pipe", "-f", format_name,
              "-i", str(path), "-t", "15", "-ac", "1", "-ar", "16000", "-f", "s16le", "pipe:1"],
             capture_output=True, check=True, timeout=15,
         ).stdout

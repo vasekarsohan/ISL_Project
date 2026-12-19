@@ -15,6 +15,7 @@
 !models/word/word_motion_v2.joblib
 !models/sentence/
 !models/sentence/sentence_motion_v2.joblib
+!models/sentence/full_corpus_motion_v2.joblib
 !data/
 !data/production/
 !data/production/isl_motion.npz
@@ -25,3 +26,7 @@
 
 **/__pycache__/
 **/*.py[cod]
+
+!data/production/sentence_prompts.json
+!data/production/sentence_motion.npz
+!data/production/word_vocabulary.json

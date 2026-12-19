@@ -206,6 +206,7 @@ def extract_sentence_frames_sequence(frames):
         )
 
     sequence = []
+    detected_hand_frames = 0
 
     with open_sentence_detectors() as (hands_model, pose_model):
 
@@ -214,7 +215,8 @@ def extract_sentence_frames_sequence(frames):
                 sequence.append(np.zeros(FEATURES, dtype=np.float32))
                 continue
 
-            features, _ = process_frame(frame, hands_model, pose_model)
+            features, details = process_frame(frame, hands_model, pose_model)
+            detected_hand_frames += int(details["any_hand_detected"])
             sequence.append(features)
 
     sequence = np.asarray(
@@ -230,6 +232,12 @@ def extract_sentence_frames_sequence(frames):
     if not np.isfinite(sequence).all():
         raise ValueError(
             "Sentence landmarks contain NaN or infinity."
+        )
+
+    if detected_hand_frames == 0:
+        raise ValueError(
+            "No hands were detected in the sampled sentence clip. Keep both hands and upper body visible, "
+            "move closer to the camera, and record a steady 5–8 second clip."
         )
 
     return sequence
